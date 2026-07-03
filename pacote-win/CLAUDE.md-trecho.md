@@ -2,6 +2,10 @@
 
 ## Uso de skills com aprendizado contínuo
 
+As skills ficam em `./skills`, no caminho indicado por `AI_SKILLS_HOME`, ou na
+junction de usuário `$env:USERPROFILE\.claude\skills`. O hub deve ser
+versionado no git para que a equipe compartilhe as evoluções.
+
 1. **Antes de executar** qualquer tarefa com uma skill: se existir `LEARNINGS.md`
    na pasta da skill, leia-o e aplique as lições ativas. Elas têm prioridade
    sobre o comportamento padrão da skill quando houver conflito.
@@ -28,3 +32,25 @@
 
 5. Nunca registrar segredos/credenciais em lições. Máximo de 25 lições ativas
    por skill; deduplicar sempre.
+
+6. **Comandos do usuário**:
+   - "status das skills" = executar em PowerShell EXATAMENTE:
+
+     ```powershell
+     $RepoRoot = git rev-parse --show-toplevel 2>$null
+     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Sistemas\AI\skills' }
+     Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
+     ```
+
+     Para cada arquivo encontrado, ler a linha que começa com `Nível:` e
+     reportar nível, lições ativas e última evolução. Se o comando não retornar
+     nada, reporte a discrepância, mostre o comando executado e o `$SkillsRoot`
+     resolvido — nunca conclua que não há lições sem confirmar com o comando
+     acima.
+   - "consolide a skill X" = curadoria: dedup, promover maduras (hits >= 3),
+     arquivar mortas, reescrever confusas.
+   - "aprenda com isso" = registrar imediatamente a lição do erro/correção
+     mais recente na skill pertinente.
+
+7. Após registrar ou promover lições, faça commit no hub com mensagem curta em
+   en-US.

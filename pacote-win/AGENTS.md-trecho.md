@@ -2,8 +2,9 @@
 
 ## Skills evolutivas
 
-Este ambiente usa "skills": pastas em `./skills/` (ou `~/.codex/skills/`), cada
-uma com um `SKILL.md` (instruções do domínio) e um `LEARNINGS.md` (lições
+Este ambiente usa "skills": pastas em `./skills/`, no caminho indicado por
+`AI_SKILLS_HOME`, ou na junction de usuário `~/.codex/skills`. Cada skill tem
+um `SKILL.md` (instruções do domínio) e pode ter um `LEARNINGS.md` (lições
 aprendidas por uso). O Codex não carrega skills automaticamente, então:
 
 1. **Seleção**: ao receber uma tarefa, verifique em `skills/` se existe uma
@@ -33,5 +34,25 @@ aprendidas por uso). O Codex não carrega skills automaticamente, então:
 4. Usuário repetiu uma instrução já dada antes = lição não aprendida:
    registre imediatamente.
 
-Observação: mantenha `skills/` versionado no git para que Claude Code e Codex
-compartilhem o MESMO conhecimento (fonte única de verdade).
+5. **Comandos do usuário**:
+   - "status das skills" = executar em PowerShell EXATAMENTE:
+
+     ```powershell
+     $RepoRoot = git rev-parse --show-toplevel 2>$null
+     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Sistemas\AI\skills' }
+     Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
+     ```
+
+     Para cada arquivo encontrado, ler a linha que começa com `Nível:` e
+     reportar nível, lições ativas e última evolução. Se o comando não retornar
+     nada, reporte a discrepância, mostre o comando executado e o `$SkillsRoot`
+     resolvido — nunca conclua que não há lições sem confirmar com o comando
+     acima.
+   - "consolide a skill X" = curadoria: dedup, promover maduras (hits >= 3),
+     arquivar mortas, reescrever confusas.
+   - "aprenda com isso" = registrar imediatamente a lição do erro/correção
+     mais recente na skill pertinente.
+
+6. **Versionamento**: mantenha `skills/` versionado no git para que Claude Code
+   e Codex compartilhem o MESMO conhecimento (fonte única de verdade). Após
+   registrar ou promover lições, faça commit com mensagem curta em en-US.
