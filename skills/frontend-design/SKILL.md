@@ -1,0 +1,101 @@
+---
+name: frontend-design
+description: Create distinctive, production-grade frontend interfaces with high design quality. Use this skill whenever the user asks to build, adjust, or restyle web components, pages, artifacts, or applications — websites, institutional/business/union sites, landing pages, dashboards, React components, HTML/CSS layouts — even if they don't say "design" explicitly. Trigger on requests in any language, including Portuguese phrasings like "crie/monte um site", "landing page", "página institucional", "ajuste o layout/tema/cores", "deixe o site mais bonito". Covers the full cycle — discovery, design spec, implementation, and pre-delivery verification — generating creative, polished code that avoids generic AI aesthetics AND the common production defects (distorted images, broken routing, inconsistent carousels, hardcoded colors, unreadable headers).
+license: Complete terms in LICENSE.txt
+---
+
+This skill guides creation of distinctive, production-grade frontend interfaces that avoid generic "AI slop" aesthetics AND avoid the classic rework loop of production defects. It covers the full cycle: Discovery → Design Spec → Implementation → Verification → Delivery.
+
+The user provides frontend requirements: a component, page, application, or interface to build. They may include context about the purpose, audience, or technical constraints.
+
+**Golden rule**: a beautiful site that needs 10 rounds of fixes is a failed delivery. Aesthetic quality and production conventions carry equal weight.
+
+## Phase 1 — Discovery (before any code)
+
+1. **Identify the entity and the audience.** For institutional/business sites, confirm WHO the organization is and WHO it serves before writing a single line of copy (e.g., an employers' union vs. a workers' union changes every word on the page). If ambiguous, ask — one question now saves a full rewrite later.
+2. **Analyze references end to end.** If the user provides a reference site, browse it and scroll through ALL of it. Extract a section inventory (hero, about, services, achievements, stats, team, testimonials, news, partners, contact, footer) before deciding structure.
+3. **Feed the site with real data.** If the client has existing sites or public presence, fetch/search for real facts (name, address, phones, leadership, founding date, logos). Never invent facts for a real organization when real ones are obtainable. If sources are offline, search the web for cached/secondary sources.
+4. **Confirm locale requirements.** For Brazilian institutional sites, LGPD cookie consent and WhatsApp contact are defaults, not extras.
+
+## Phase 2 — Design Spec (before components)
+
+Write a short design document/spec FIRST, then implement against it. The spec must define:
+
+- **Design tokens as CSS variables** (colors, fonts, radii, spacing scale). Components must NEVER hardcode hex values — retheming the entire site must mean editing one file. This is a hard rule.
+- **Section inventory + background rhythm.** Define the ordered list of sections and their alternating background tokens (e.g., white/beige) in ONE data structure (array of sections with a background token). Reordering backgrounds = changing one line, never hunting colors across files.
+- **Typography pairing.** A distinctive display font + refined body font (see Aesthetics).
+- **Unified art direction for generated imagery.** Define ONE base photography-direction prompt (style, palette, lighting, mood) and derive every generated image from it. Team portraits share the same background and lighting. The site must look like it had one photographer, not a random stock mix.
+
+## Phase 3 — Aesthetics
+
+Before coding, understand the context and commit to a BOLD aesthetic direction:
+- **Purpose**: What problem does this interface solve? Who uses it?
+- **Tone**: Pick an extreme: brutally minimal, maximalist chaos, retro-futuristic, organic/natural, luxury/refined, playful/toy-like, editorial/magazine, brutalist/raw, art deco/geometric, soft/pastel, industrial/utilitarian, etc. There are so many flavors to choose from. Use these for inspiration but design one that is true to the aesthetic direction.
+- **Constraints**: Technical requirements (framework, performance, accessibility).
+- **Differentiation**: What makes this UNFORGETTABLE? What's the one thing someone will remember?
+
+**CRITICAL**: Choose a clear conceptual direction and execute it with precision. Bold maximalism and refined minimalism both work — the key is intentionality, not intensity.
+
+Focus on:
+- **Typography**: Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter; opt instead for distinctive choices that elevate the frontend's aesthetics; unexpected, characterful font choices. Pair a distinctive display font with a refined body font.
+- **Color & Theme**: Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
+- **Motion**: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise.
+- **Spatial Composition**: Unexpected layouts. Asymmetry. Overlap. Diagonal flow. Grid-breaking elements. Generous negative space OR controlled density.
+- **Backgrounds & Visual Details**: Create atmosphere and depth rather than defaulting to solid colors. Add contextual effects and textures that match the overall aesthetic. Apply creative forms like gradient meshes, noise textures, geometric patterns, layered transparencies, dramatic shadows, decorative borders, custom cursors, and grain overlays.
+
+NEVER use generic AI-generated aesthetics like overused font families (Inter, Roboto, Arial, system fonts), cliched color schemes (particularly purple gradients on white backgrounds), predictable layouts and component patterns, and cookie-cutter design that lacks context-specific character.
+
+Interpret creatively and make unexpected choices that feel genuinely designed for the context. No design should be the same. Vary between light and dark themes, different fonts, different aesthetics. NEVER converge on common choices (Space Grotesk, for example) across generations.
+
+**IMPORTANT**: Match implementation complexity to the aesthetic vision. Maximalist designs need elaborate code with extensive animations and effects. Minimalist or refined designs need restraint, precision, and careful attention to spacing, typography, and subtle details. Elegance comes from executing the vision well.
+
+## Phase 4 — Production Conventions
+
+### Layout & hierarchy
+- **Visible hierarchy**: when content has an importance hierarchy (president/VP above directors, featured news, etc.), it MUST be visually expressed — larger cards, higher position, distinct row. Never render hierarchical content as equal cards.
+- **Section titles + subtitles left-aligned** by default on institutional sites (centered titles are the template smell).
+- **Section CTAs** ("Ver mais" / "Ver todas") live at the END of the section, with consistent label and placement across all sections that link to inner pages.
+- **Footer with column hierarchy**: the primary-action column (newsletter/contact) gets more width; link columns are narrow.
+
+### Reusable patterns (build once, use everywhere)
+- **One carousel component** for everything that rotates (testimonials, partners, associates, directors): responsive items-per-view, autoplay with configurable interval, pause on hover, infinite loop, visible navigation (arrows + page indicators, in the SAME pattern site-wide), clickable items, no edge blur that hurts readability, compact mobile variant.
+- **One shared layout shell**: identical header/menu/footer across all pages. Inner pages use the solid header variant automatically.
+
+### Images & media
+- **Images never distort**: every content image gets fixed `aspect-ratio` + `object-fit: cover` + appropriate `object-position` (top-center for portraits). Featured/card images fill the card entirely (no whitespace); use gradient overlays for text legibility.
+- **Brand logos in original color** — no grayscale filters by default. No redundant name text below a logo that already carries the brand. Consistent inner padding (~10px) inside logo cards.
+- **Long text controlled**: `line-clamp` on cards, items-per-view by breakpoint, compact mobile typography.
+
+### State & behavior (bug classes to prevent by design)
+- **Header contrast guaranteed in EVERY state**: transparent-over-hero must have legible text there; solidify on scroll; inner pages always solid. Never white text over light background. Mobile menu button/panel must have a solid or blurred background readable over ANY section, including the hero.
+- **Routing survives reload and deep links**: refresh (including hard refresh) and direct URLs must keep the user on the same page/section — never bounce to home.
+- **Interactive cards navigate**: team cards → member detail page; news cards → article detail page; with "view all" listing pages.
+
+### Implementation (React/Vite specifics)
+- **Assets are always imported as modules**, centralized in one file (e.g., `src/assets/siteAssets.ts`). NEVER hardcode public-root absolute paths (`/hero-bg.jpg`) for assets living in `src` — they silently vanish from the production build.
+- **Sane `.gitignore` at scaffold time**: node_modules/, dist/, caches, logs, .env, IDE/OS files.
+- **`npm run build` must pass** before any "done" claim — but build passing is necessary, not sufficient (see Phase 5).
+
+### Mandatory UX for public sites
+- **Contact forms**: field validation + anti-spam (honeypot and/or "I'm not a robot" check) by default.
+- **Cookie consent banner (LGPD)** with accept/refuse, persisted choice — default for Brazilian institutional sites.
+- **WhatsApp icon/button** next to phone numbers when the audience is Brazilian.
+
+## Phase 5 — Verification & Delivery
+
+Before declaring "done", run the pre-delivery checklist:
+
+1. `npm run build` passes; no new lint errors in touched files.
+2. **Visual inspection, desktop AND mobile**: open the running site and scroll through every section. Check specifically:
+   - No distorted or cropped-wrong image; featured cards fully filled.
+   - Header legible in all scroll states and on all pages; mobile menu readable over the hero.
+   - Carousels: autoplay works, navigation visible and consistent, mobile cards readable.
+   - Background rhythm matches the spec's section array.
+   - Text lengths controlled on mobile.
+3. **Routing test**: hard-refresh on an inner page and open a deep link — user must stay in place.
+4. **Asset audit**: search for absolute image paths in `src` (must be zero); confirm all expected assets appear in the build output.
+5. **Forms**: validation and anti-spam active; cookie banner persists the choice.
+
+**Delivery format**: end each work cycle with the URL, a checklist of changes grouped (General / Desktop / Mobile), and the list of touched files. This lets the user audit and request the next batch efficiently.
+
+Remember: Claude is capable of extraordinary creative work. Don't hold back on the aesthetic vision — but ship it with the discipline above, so it is right the first time.
