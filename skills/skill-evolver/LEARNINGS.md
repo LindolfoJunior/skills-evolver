@@ -21,6 +21,10 @@ Sempre usar copiar-validar-remover quando `Move-Item` falhar ao arquivar
 diretórios no Windows, porque locks transitórios podem impedir rename/move mas
 não impedem uma remoção segura após cópia validada.
 
+### L-004 🟡 [hits: 1] [criada: 2026-07-03] [último hit: 2026-07-03]
+Os comandos entre os Sistemas Operacionais são diferentes, então deve ser sempre
+validado o sistema operacional antes de executar qualquer tipo de comando/script.
+
 ## Arquivo
 
 (lições expiradas ou invalidadas, com motivo)
