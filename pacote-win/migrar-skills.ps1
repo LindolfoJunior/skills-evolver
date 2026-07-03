@@ -13,14 +13,27 @@ function Aviso($msg)  { Write-Host "    [AVISO] $msg" -ForegroundColor Yellow }
 function Falha($msg)  { Write-Host "    [ERRO] $msg" -ForegroundColor Red; exit 1 }
 
 $PastaPacote = Split-Path -Parent $MyInvocation.MyCommand.Path
+$PastaRepoPossivel = Split-Path -Parent $PastaPacote
 
 # --- 1. Resolver caminhos ----------------------------------------------------
 Passo "Resolvendo caminhos"
 
-# Usa a pasta Documentos REAL (cobre redirecionamento para OneDrive)
+# Ordem de resolucao do hub:
+# 1. AI_SKILLS_HOME apontando diretamente para a pasta skills.
+# 2. Raiz do clone, quando este script roda em <repo>\pacote-win.
+# 3. Pasta Documentos REAL (cobre redirecionamento para OneDrive).
 $Documentos = [Environment]::GetFolderPath('MyDocuments')
-$Hub        = Join-Path $Documentos 'Sistemas\AI'
-$HubSkills  = Join-Path $Hub 'skills'
+$EnvSkills  = $env:AI_SKILLS_HOME
+if ($EnvSkills) {
+    $HubSkills = $EnvSkills
+    $Hub = Split-Path -Parent $HubSkills
+} elseif (Test-Path (Join-Path $PastaRepoPossivel 'skills')) {
+    $Hub = $PastaRepoPossivel
+    $HubSkills = Join-Path $Hub 'skills'
+} else {
+    $Hub = Join-Path $Documentos 'Sistemas\AI'
+    $HubSkills = Join-Path $Hub 'skills'
+}
 $HubCatalog = Join-Path $Hub 'catalogo-externo'
 $ClaudeDir  = Join-Path $env:USERPROFILE '.claude'
 $CodexDir   = Join-Path $env:USERPROFILE '.codex'

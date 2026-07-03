@@ -35,7 +35,7 @@ para a pasta `skills` do clone.
      existir, incremente o campo `hits` em vez de duplicar.
    - hits >= 3 → mova a lição para a seção "Regras aprendidas (promovidas)"
      do SKILL.md e atualize o painel de nível do LEARNINGS.md
-     (Júnior 0–4, Pleno 5–14, Sênior 15–29, Especialista 30+ regras promovidas).
+     (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 200+ regras promovidas).
    - Sem erros → não registre nada.
    - Candidatas sem hit há 45 dias → mover para a seção "Arquivo".
 

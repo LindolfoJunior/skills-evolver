@@ -2,20 +2,24 @@
 
 ## O que este pacote faz
 
-Cria a fonte única de verdade em `Documentos\Sistemas\AI\skills`, aponta o
-Claude Code (`%USERPROFILE%\.claude\skills`) e o Codex (`%USERPROFILE%\.codex\skills`)
+Cria ou usa a fonte única de verdade em `skills/`, aponta o Claude Code
+(`%USERPROFILE%\.claude\skills`) e o Codex (`%USERPROFILE%\.codex\skills`)
 para lá via **junctions** (links de pasta do NTFS — não exigem administrador),
 instala a skill-evolver, injeta o protocolo de evolução nos arquivos globais
 (CLAUDE.md e AGENTS.md) e versiona tudo com git.
 
+Quando este pacote está dentro do repositório clonado, o script usa a pasta
+`skills/` do próprio clone. Se quiser apontar para outro lugar, defina
+`AI_SKILLS_HOME` com o caminho completo da pasta `skills`.
+
 ## Como executar
 
-1. Extraia este pacote em qualquer pasta.
+1. Clone o repositório ou extraia este pacote em qualquer pasta.
 2. Feche o Claude Code e o Codex.
 3. Abra o PowerShell (não precisa ser como administrador) e rode:
 
 ```powershell
-cd caminho\da\pasta\extraida
+cd caminho\do\clone\pacote-win
 powershell -ExecutionPolicy Bypass -File .\migrar-skills.ps1
 ```
 
@@ -28,7 +32,7 @@ globais se rodar duas vezes.
 ## Organização sugerida para a sua pasta AI (integrando o que você já criou)
 
 ```
-Documentos\Sistemas\AI\
+<clone-ou-hub>\
 ├── skills\                  ← FONTE ÚNICA (Claude Code + Codex leem daqui)
 ├── skills-arquivadas\       ← skills fora de uso (fora do contexto; use arquivar-skill.ps1)
 ├── catalogo-externo\        ← repositórios de terceiros p/ garimpo (ex.: claude-skills, 764 skills)

@@ -59,12 +59,12 @@ O nível da skill é derivado do número de regras **promovidas** no SKILL.md:
 
 | Nível | Regras promovidas |
 |---|---|
-| 🥉 Júnior | 0–4 |
-| 🥈 Pleno | 5–14 |
-| 🥇 Sênior | 15–29 |
-| 🏆 Especialista | 30+ |
+| 🥉 Júnior | 0–50 |
+| 🥈 Pleno | 51–100 |
+| 🥇 Sênior | 101–200 |
+| 🏆 Especialista | 200+ |
 
-Mantenha a primeira linha do LEARNINGS.md como painel de status:
+Mantenha uma linha de status logo após o título do LEARNINGS.md:
 `Nível: Pleno (7 regras promovidas) · Lições ativas: 12 · Última evolução: 2026-07-03`
 
 Quando uma skill subir de nível, informe ao usuário: "🎉 A skill react-expert subiu para Pleno."
@@ -101,7 +101,15 @@ useState puro perde tudo; oferecer hook useSessionState como padrão.
 
 ## Comandos que o usuário pode usar
 
-- **"status das skills"** → liste cada skill evoluível com nível, lições ativas e última evolução.
+- **"status das skills"** → resolva o hub sem caminho absoluto de máquina e liste cada skill evoluível com nível, lições ativas e última evolução:
+
+```powershell
+$RepoRoot = git rev-parse --show-toplevel 2>$null
+$SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Sistemas\AI\skills' }
+Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
+```
+
+Se não retornar nada, reporte o `$SkillsRoot` resolvido e a discrepância; nunca conclua que não há lições a partir de uma busca falha.
 - **"promova a lição X"** / **"essa lição está errada"** → promoção/invalidação manual (usuário sempre tem a palavra final).
 - **"consolide a skill X"** → revisão geral: dedup, promoção das maduras, arquivamento das mortas, reescrita das confusas.
 

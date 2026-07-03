@@ -1,3 +1,6 @@
 Thumbs.db
 desktop.ini
 *.bak
+*.bak-*
+*.zip
+AI_OLD/

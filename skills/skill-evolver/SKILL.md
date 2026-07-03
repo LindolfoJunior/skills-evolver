@@ -59,10 +59,10 @@ O nível da skill é derivado do número de regras **promovidas** no SKILL.md:
 
 | Nível | Regras promovidas |
 |---|---|
-| 🥉 Júnior | 0–4 |
-| 🥈 Pleno | 5–14 |
-| 🥇 Sênior | 15–29 |
-| 🏆 Especialista | 30+ |
+| 🥉 Júnior | 0–50 |
+| 🥈 Pleno | 51–100 |
+| 🥇 Sênior | 101–200 |
+| 🏆 Especialista | 200+ |
 
 Mantenha uma linha de status logo após o título do LEARNINGS.md:
 `Nível: Pleno (7 regras promovidas) · Lições ativas: 12 · Última evolução: 2026-07-03`
