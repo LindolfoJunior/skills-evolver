@@ -4,10 +4,76 @@ Quick validation script for skills - minimal version
 """
 
 import sys
-import os
 import re
-import yaml
 from pathlib import Path
+
+try:
+    import yaml
+except ModuleNotFoundError:
+    yaml = None
+
+
+class FrontmatterParseError(Exception):
+    """Raised when SKILL.md frontmatter cannot be parsed."""
+
+
+def _strip_scalar(value):
+    value = value.strip()
+    if len(value) >= 2 and value[0] == value[-1] and value[0] in ("'", '"'):
+        return value[1:-1]
+    return value
+
+
+def _parse_simple_frontmatter(frontmatter_text):
+    """Parse the simple top-level YAML shape used by skill frontmatter."""
+    lines = frontmatter_text.splitlines()
+    frontmatter = {}
+    i = 0
+
+    while i < len(lines):
+        line = lines[i]
+        stripped = line.strip()
+        if not stripped or stripped.startswith("#"):
+            i += 1
+            continue
+        if line.startswith((" ", "\t")):
+            i += 1
+            continue
+
+        match = re.match(r"^([A-Za-z0-9_-]+):(?:\s*(.*))?$", line)
+        if not match:
+            raise FrontmatterParseError(f"Invalid frontmatter line: {line}")
+
+        key, value = match.group(1), match.group(2) or ""
+        value = value.strip()
+
+        if value in ("|", "|-", ">", ">-"):
+            continuation = []
+            i += 1
+            while i < len(lines) and (
+                lines[i].startswith("  ") or lines[i].startswith("\t")
+            ):
+                continuation.append(lines[i].strip())
+                i += 1
+            separator = "\n" if value.startswith("|") else " "
+            frontmatter[key] = separator.join(continuation)
+            continue
+
+        frontmatter[key] = _strip_scalar(value) if value else {}
+        i += 1
+
+    return frontmatter
+
+
+def _parse_frontmatter(frontmatter_text):
+    if yaml is not None:
+        try:
+            return yaml.safe_load(frontmatter_text)
+        except yaml.YAMLError as e:
+            raise FrontmatterParseError(f"Invalid YAML in frontmatter: {e}") from e
+
+    return _parse_simple_frontmatter(frontmatter_text)
+
 
 def validate_skill(skill_path):
     """Basic validation of a skill"""
@@ -19,12 +85,12 @@ def validate_skill(skill_path):
         return False, "SKILL.md not found"
 
     # Read and validate frontmatter
-    content = skill_md.read_text()
+    content = skill_md.read_text(encoding="utf-8")
     if not content.startswith('---'):
         return False, "No YAML frontmatter found"
 
     # Extract frontmatter
-    match = re.match(r'^---\n(.*?)\n---', content, re.DOTALL)
+    match = re.match(r'^---\r?\n(.*?)\r?\n---', content, re.DOTALL)
     if not match:
         return False, "Invalid frontmatter format"
 
@@ -32,11 +98,11 @@ def validate_skill(skill_path):
 
     # Parse YAML frontmatter
     try:
-        frontmatter = yaml.safe_load(frontmatter_text)
+        frontmatter = _parse_frontmatter(frontmatter_text)
         if not isinstance(frontmatter, dict):
             return False, "Frontmatter must be a YAML dictionary"
-    except yaml.YAMLError as e:
-        return False, f"Invalid YAML in frontmatter: {e}"
+    except FrontmatterParseError as e:
+        return False, str(e)
 
     # Define allowed properties
     ALLOWED_PROPERTIES = {'name', 'description', 'license', 'allowed-tools', 'metadata', 'compatibility'}
