@@ -8,7 +8,7 @@ equipe.
 ```text
 .
 ├── skills/          # Fonte única das skills e dos LEARNINGS.md
-├── pacote-win/      # Scripts auxiliares para instalação local no Windows
+├── scripts/         # Scripts pequenos de setup local
 ├── AGENTS.md        # Regras para Codex
 └── CLAUDE.md        # Regras para Claude Code
 ```
@@ -22,14 +22,17 @@ equipe.
    este hub:
 
 ```powershell
-cd caminho\do\clone\pacote-win
-powershell -ExecutionPolicy Bypass -File .\migrar-skills.ps1
+cd caminho\do\clone
+powershell -ExecutionPolicy Bypass -File .\scripts\setup-windows.ps1
 ```
 
 O script cria junctions em:
 
 - `$env:USERPROFILE\.claude\skills`
 - `$env:USERPROFILE\.codex\skills`
+
+Ele não copia nem duplica skills: as ferramentas passam a ler diretamente a
+pasta `skills/` deste repositório.
 
 ## Status das skills
 

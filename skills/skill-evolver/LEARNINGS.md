@@ -1,5 +1,5 @@
 # Learnings — skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 2 · Última evolução: 2026-07-03
+Nível: Júnior (0 regras promovidas) · Lições ativas: 3 · Última evolução: 2026-07-03
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -15,6 +15,11 @@ máquina quebram colaboração da equipe.
 Sempre usar `rg --files` para buscas de higiene em hubs grandes de skills,
 porque varreduras recursivas com `Get-ChildItem` podem estourar tempo e gerar
 retrabalho desnecessário.
+
+### L-003 🟡 [hits: 1] [criada: 2026-07-03] [último hit: 2026-07-03]
+Sempre usar copiar-validar-remover quando `Move-Item` falhar ao arquivar
+diretórios no Windows, porque locks transitórios podem impedir rename/move mas
+não impedem uma remoção segura após cópia validada.
 
 ## Arquivo
 
