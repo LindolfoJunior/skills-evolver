@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 0 | ativas: 2 | ultima evolucao: 2026-07-06
+Nivel: Junior | promovidas: 0 | ativas: 3 | ultima evolucao: 2026-07-06
 
 ## Licoes ativas
 
@@ -13,6 +13,11 @@ Nivel: Junior | promovidas: 0 | ativas: 2 | ultima evolucao: 2026-07-06
   hits: 1
   last_seen: 2026-07-06
   regra: "Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile."
+
+- id: L-003
+  hits: 1
+  last_seen: 2026-07-06
+  regra: "Sempre preservar telas existentes da jornada quando adicionar um template interno, porque o painel novo deve entrar depois do fluxo atual e nao substituir a etapa de login."
 
 ## Regras aprendidas (promovidas)
 
