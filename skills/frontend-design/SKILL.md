@@ -10,6 +10,10 @@ The user provides frontend requirements: a component, page, application, or inte
 
 **Golden rule**: a beautiful site that needs 10 rounds of fixes is a failed delivery. Aesthetic quality and production conventions carry equal weight.
 
+## Regras aprendidas (promovidas)
+
+- Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile.
+
 ## Phase 1 — Discovery (before any code)
 
 1. **Identify the entity and the audience.** For institutional/business sites, confirm WHO the organization is and WHO it serves before writing a single line of copy (e.g., an employers' union vs. a workers' union changes every word on the page). If ambiguous, ask — one question now saves a full rewrite later.
