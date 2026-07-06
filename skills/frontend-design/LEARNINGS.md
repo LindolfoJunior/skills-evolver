@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 0 | ativas: 3 | ultima evolucao: 2026-07-06
+Nivel: Junior | promovidas: 0 | ativas: 4 | ultima evolucao: 2026-07-06
 
 ## Licoes ativas
 
@@ -10,7 +10,7 @@ Nivel: Junior | promovidas: 0 | ativas: 3 | ultima evolucao: 2026-07-06
   regra: "Sempre validar telas de login desktop em uma viewport baixa real (ex.: 1900x900 com ~889px uteis) antes de finalizar, porque cards e heroes grandes podem cortar conteudo critico."
 
 - id: L-002
-  hits: 1
+  hits: 2
   last_seen: 2026-07-06
   regra: "Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile."
 
@@ -18,6 +18,11 @@ Nivel: Junior | promovidas: 0 | ativas: 3 | ultima evolucao: 2026-07-06
   hits: 1
   last_seen: 2026-07-06
   regra: "Sempre preservar telas existentes da jornada quando adicionar um template interno, porque o painel novo deve entrar depois do fluxo atual e nao substituir a etapa de login."
+
+- id: L-004
+  hits: 1
+  last_seen: 2026-07-06
+  regra: "Sempre usar estado de grupo unico em accordions de menu interno quando a navegacao representa a pagina ativa, porque multiplos grupos abertos criam ruido e escondem o contexto operacional."
 
 ## Regras aprendidas (promovidas)
 
