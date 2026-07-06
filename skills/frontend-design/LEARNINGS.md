@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 3 | ultima evolucao: 2026-07-06
+Nivel: Junior | promovidas: 1 | ativas: 4 | ultima evolucao: 2026-07-06
 
 ## Licoes ativas
 
@@ -18,6 +18,11 @@ Nivel: Junior | promovidas: 1 | ativas: 3 | ultima evolucao: 2026-07-06
   hits: 2
   last_seen: 2026-07-06
   regra: "Sempre usar estado de grupo unico em accordions de menu interno quando a navegacao representa a pagina ativa, porque multiplos grupos abertos criam ruido e escondem o contexto operacional."
+
+- id: L-005
+  hits: 1
+  last_seen: 2026-07-06
+  regra: "Sempre inicializar accordions de sidebar com estado de expansao vazio e renderizar filhos apenas quando abertos, porque CSS com display pode anular hidden e mostrar submenus."
 
 ## Regras aprendidas (promovidas)
 
