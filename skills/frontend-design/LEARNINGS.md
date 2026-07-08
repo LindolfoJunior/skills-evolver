@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 7 | ultima evolucao: 2026-07-08
+Nivel: Junior | promovidas: 1 | ativas: 8 | ultima evolucao: 2026-07-08
 
 ## Licoes ativas
 
@@ -39,6 +39,11 @@ Nivel: Junior | promovidas: 1 | ativas: 7 | ultima evolucao: 2026-07-08
   last_seen: 2026-07-08
   regra: "Nunca substituir fotos institucionais por ilustracoes quando o pedido for imagem de segmento real; usar fotografias reais com pessoas trabalhando, porque arte gerada pode parecer infantil e quebrar a credibilidade."
 
+- id: L-009
+  hits: 1
+  last_seen: 2026-07-08
+  regra: "Nunca usar imagens proprietarias enviadas como referencia no asset final; tratar como briefing visual e gerar/adquirir substitutos originais, porque o site precisa de uso seguro em producao."
+
 ## Regras aprendidas (promovidas)
 
 - id: L-002
@@ -47,5 +52,6 @@ Nivel: Junior | promovidas: 1 | ativas: 7 | ultima evolucao: 2026-07-08
   regra: "Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile."
 
 ## Arquivo
+
 
 
