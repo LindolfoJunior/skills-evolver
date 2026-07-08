@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 5 | ultima evolucao: 2026-07-06
+Nivel: Junior | promovidas: 1 | ativas: 6 | ultima evolucao: 2026-07-08
 
 ## Licoes ativas
 
@@ -29,6 +29,11 @@ Nivel: Junior | promovidas: 1 | ativas: 5 | ultima evolucao: 2026-07-06
   last_seen: 2026-07-06
   regra: "Sempre fazer clique em item pai de sidebar recolhida expandir a sidebar e abrir o grupo clicado, porque alternar apenas o accordion mantem os filhos invisiveis no modo icon-only."
 
+- id: L-007
+  hits: 1
+  last_seen: 2026-07-08
+  regra: "Sempre validar scripts geradores de assets com uma execucao completa antes de considerar a troca finalizada, porque erro parcial pode deixar o conjunto de imagens incompleto."
+
 ## Regras aprendidas (promovidas)
 
 - id: L-002
@@ -37,3 +42,4 @@ Nivel: Junior | promovidas: 1 | ativas: 5 | ultima evolucao: 2026-07-06
   regra: "Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile."
 
 ## Arquivo
+
