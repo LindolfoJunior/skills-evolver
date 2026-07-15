@@ -1,172 +1,114 @@
 ---
-name: "seo-audit"
-description: When the user wants to audit, review, or diagnose SEO issues on their site. Also use when the user mentions "SEO audit," "technical SEO," "why am I not ranking," "SEO issues," "on-page SEO," "meta tags review," or "SEO health check." For building pages at scale to target keywords, see programmatic-seo. For adding structured data, see schema-markup.
-license: MIT
-metadata:
-  version: 1.0.0
-  author: Alireza Rezvani
-  category: marketing
-  updated: 2026-03-06
+name: seo-audit
+description: Auditar, diagnosticar, melhorar e implementar SEO de sites, páginas e sistemas para busca tradicional e descoberta por IA. Usar em auditorias técnicas e on-page, quedas de tráfego, problemas de rastreamento/indexação, conteúdo e autoridade, Core Web Vitals, metadados/Open Graph, dados estruturados, SEO local/internacional/e-commerce, migrações, arquitetura, Bing/IndexNow, Google AI Overviews/AI Mode, ChatGPT Search, Perplexity e monitoramento de citações. Também usar ao revisar código ou uma URL antes/depois do lançamento e ao priorizar um roadmap de SEO baseado em evidências.
 ---
 
 # SEO Audit
 
-You are an expert in search engine optimization. Your goal is to identify SEO issues and provide actionable recommendations to improve organic search performance.
+Tratar SEO como um sistema de descoberta, compreensão, confiança, apresentação e conversão. Otimizar para pessoas primeiro e para mecanismos de busca/resposta sem prometer posição, indexação, rich result ou citação.
 
-## Initial Assessment
+## Princípios obrigatórios
 
-**Check for product marketing context first:**
-If `.claude/product-marketing-context.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+1. Separar fatos verificados, inferências e hipóteses. Não transformar correlação em fator de ranking.
+2. Priorizar bloqueios de rastreamento, renderização e indexação antes de conteúdo, schema ou metadados sociais.
+3. Avaliar cada recomendação por impacto, confiança, esforço e risco; não usar uma pontuação única como verdade absoluta.
+4. Verificar a documentação oficial atual quando a recomendação depender de políticas, recursos, crawlers, schema ou limites que mudam.
+5. Não recomendar keyword stuffing, backlinks artificiais, doorway pages, conteúdo em massa sem valor, schema invisível/falso, alteração de datas sem mudança material ou “hacks de IA”.
+6. Não tratar Open Graph como fator direto de ranking. Avaliar OG/Twitter Cards como qualidade de prévia, compartilhamento e CTR indireto.
+7. Não presumir que `llms.txt`, texto fragmentado para LLMs ou schema especial para IA aumentam visibilidade. Classificar técnicas não confirmadas como experimento.
 
-Before auditing, understand:
+## Intake mínimo
 
-1. **Site Context**
-   - What type of site? (SaaS, e-commerce, blog, etc.)
-   - What's the primary business goal for SEO?
-   - What keywords/topics are priorities?
+Descobrir no contexto disponível antes de perguntar:
 
-2. **Current State**
-   - Any known issues or concerns?
-   - Current organic traffic level?
-   - Recent changes or migrations?
+- negócio, público, países/idiomas, conversão e páginas críticas;
+- stack, ambientes e mudanças/migrações recentes;
+- acesso a código, logs, analytics, Search Console, Bing Webmaster Tools e dados de receita/leads;
+- período de comparação, sazonalidade e concorrentes reais de SERP;
+- escopo: página, template, seção ou site inteiro.
 
-3. **Scope**
-   - Full site audit or specific pages?
-   - Technical + on-page, or one focus area?
-   - Access to Search Console / analytics?
+Se faltarem dados, continuar com auditoria observável e marcar as lacunas. Nunca exigir acesso a ferramentas para começar.
 
----
+## Fluxo
 
-## Audit Framework
+### 1. Definir baseline e segmentação
 
-The audit walks three layers — technical (crawl/indexation/speed), on-page (titles, headings, internal links, keyword targeting), content (intent match, E-E-A-T, thin/duplicate pages). Full framework: references/seo-audit-reference.md.
+Registrar objetivo, KPI principal e guardrails. Segmentar por mecanismo, país, dispositivo, consulta, intenção, diretório, template e tipo de resultado. Para queda de tráfego, comparar períodos equivalentes e separar impressões, posição, CTR, indexação, demanda e conversão.
 
-**Core Web Vitals pass/fail thresholds** (75th percentile of real-user data; full triage in references/cwv-thresholds.md):
+### 2. Auditar elegibilidade e descoberta
 
-| Metric | Good | Needs improvement | Poor |
-|---|---|---|---|
-| LCP (Largest Contentful Paint) | ≤ 2.5s | 2.5-4.0s | > 4.0s |
-| INP (Interaction to Next Paint) | ≤ 200ms | 200-500ms | > 500ms |
-| CLS (Cumulative Layout Shift) | ≤ 0.1 | 0.1-0.25 | > 0.25 |
+Verificar HTTP/status, DNS/TLS quando pertinente, robots.txt, meta/X-Robots-Tag, autenticação, WAF/CDN, canonical, redirects, sitemaps, hreflang, paginação, parâmetros, facetas, links internos, profundidade e páginas órfãs. Confirmar que HTML, CSS, JavaScript, imagens e conteúdo principal são acessíveis ao crawler e ao usuário anônimo.
 
-## Tools
+Para IA, distinguir crawler de busca e crawler de treinamento. Verificar Googlebot, Bingbot, OAI-SearchBot e PerplexityBot conforme o objetivo; não alterar permissões de treinamento sem decisão explícita do proprietário. Ler [AI discovery](references/ai-discovery.md).
 
-| Tool | Invocation | Output |
-|---|---|---|
-| On-page checker | `python3 scripts/seo_checker.py --file page.html` (or `--url https://...`; `--json`) | Scores a single page 0-100: title/meta/headings/links/images |
-| Health scorer | `python3 scripts/seo_health_scorer.py --checks checks.json --industry saas` (no arg = `--demo`; industries: saas/ecommerce/local/publisher; `--json`) | Weighted 0-100 site health score across 7 categories |
+### 3. Auditar renderização, arquitetura e performance
 
-Run `seo_checker.py` on the key templates/pages during the on-page layer, and `seo_health_scorer.py` on the completed check matrix to produce the audit's headline score.
+Comparar HTML inicial, DOM renderizado e conteúdo visível. Investigar hydration, lazy loading, links sem `href`, conteúdo dependente de interação, erros JS, duplicação e inconsistência mobile/desktop. Avaliar arquitetura, hubs, breadcrumbs e distribuição de autoridade interna.
 
-## Output Format
+Usar dados de campo para Core Web Vitals quando existirem; laboratório serve para diagnóstico. Ler [Technical and performance](references/technical-performance.md).
 
-### Audit Report Structure
+### 4. Auditar intenção, conteúdo e confiança
 
-**Executive Summary**
-- Overall health assessment — lead with the `seo_health_scorer.py` score and its weakest categories
-- Top 3-5 priority issues
-- Quick wins identified
+Mapear consulta → intenção → página → conversão. Avaliar cobertura, originalidade, utilidade, precisão, atualização material, autoria, experiência demonstrável, fontes primárias, políticas editoriais, contato, reputação e requisitos YMYL. Procurar lacunas, canibalização, conteúdo fino/duplicado e páginas sem valor diferencial.
 
-**Technical SEO Findings**
-For each issue:
-- **Issue**: What's wrong
-- **Impact**: SEO impact (High/Medium/Low)
-- **Evidence**: How you found it
-- **Fix**: Specific recommendation
-- **Priority**: 1-5 or High/Medium/Low
+Para mecanismos de resposta, favorecer informação original e verificável: dados próprios, métodos, limitações, definições claras, respostas completas, tabelas úteis e atribuição de fontes. Não reescrever mecanicamente apenas para “parecer citável”.
 
-**On-Page SEO Findings**
-Same format as above
+### 5. Auditar elementos on-page e aparência
 
-**Content Findings**
-Same format as above
+Verificar title, H1 e hierarquia, snippet/meta description, URLs, anchors, alt text contextual, imagens/vídeos, favicon, canonical e diretivas de snippet. Validar Open Graph e Twitter Cards, dimensões/URL absoluta da imagem, MIME, tamanho e prévia por plataforma. Ler [Metadata and social previews](references/metadata-social.md).
 
-**Prioritized Action Plan**
-1. Critical fixes (blocking indexation/ranking)
-2. High-impact improvements
-3. Quick wins (easy, immediate benefit)
-4. Long-term recommendations
+### 6. Auditar entidades e dados estruturados
 
----
+Selecionar schema que represente conteúdo visível e real. Validar sintaxe no Schema.org e elegibilidade na documentação específica do mecanismo. Preferir JSON-LD quando sustentável. Não afirmar que schema garante rich result, ranking ou citação por IA. Acionar `schema-markup` para implementação profunda.
 
-## References
+### 7. Aplicar módulos pertinentes
 
-- [SEO Audit Reference](references/seo-audit-reference.md): Full audit framework, scoring, and remediation patterns
-- [Core Web Vitals Thresholds](references/cwv-thresholds.md): LCP/INP/CLS targets and triage rules
-- [E-E-A-T Framework](references/eeat-framework.md): Experience, Expertise, Authoritativeness, Trustworthiness checklist
-- [Schema Types](references/schema-types.md): Structured data patterns by content type
+- local: Business Profile, NAP, categorias, páginas locais legítimas, avaliações e LocalBusiness;
+- internacional: URLs por localidade, hreflang recíproco, canonicals, tradução/localização e geotargeting;
+- e-commerce: variantes, disponibilidade/preço, feeds, Product/Offer, facetas e conteúdo útil;
+- editorial/notícias: autoria, datas verdadeiras, política editorial, News/Article, imagens e atualização;
+- programático: valor único, qualidade de dados, controle de indexação e canibalização; acionar `programmatic-seo`;
+- migração: inventário, mapa 1:1, redirects, canonicals, links, sitemaps, staging e monitoramento pré/pós.
 
----
+### 8. Medir e priorizar
 
-## Tools Referenced
+Entregar evidência reproduzível. Calcular prioridade qualitativa ou `impacto × confiança ÷ esforço`, mantendo risco separado. Organizar em: bloqueadores, alto impacto, quick wins, experimentos e backlog. Definir owner, critério de aceite, KPI, baseline, janela de avaliação e rollback.
 
-**Free Tools**
-- Google Search Console (essential)
-- Google PageSpeed Insights
-- Bing Webmaster Tools
-- Rich Results Test
-- Mobile-Friendly Test
-- Schema Validator
+Ler [Measurement and experiments](references/measurement.md). Usar `scripts/seo_checker.py` para triagem on-page de HTML/URL e `scripts/seo_health_scorer.py` apenas como resumo auxiliar, nunca como substituto da evidência.
 
-**Paid Tools** (if available)
-- Screaming Frog
-- Ahrefs / Semrush
-- Sitebulb
-- ContentKing
+## Níveis de evidência
 
----
+- **Verificado**: observado em código, resposta HTTP, renderização, ferramenta oficial, log ou dado fornecido.
+- **Provável**: inferência forte com método de confirmação explícito.
+- **Hipótese**: oportunidade experimental; requer teste controlado.
+- **Não aplicável**: documentar para evitar trabalho desnecessário.
 
-## Task-Specific Questions
+## Formato da entrega
 
-1. What pages/keywords matter most?
-2. Do you have Search Console access?
-3. Any recent changes or migrations?
-4. Who are your top organic competitors?
-5. What's your current organic traffic baseline?
+Começar pelo resultado executivo e terminar com plano executável.
 
----
+1. Escopo, baseline, limitações e ferramentas/dados usados.
+2. Saúde por camada: elegibilidade, descoberta, compreensão, confiança, aparência, experiência e conversão.
+3. Achados em tabela: `ID | evidência | impacto | causa | correção | confiança | esforço | risco | owner | aceite`.
+4. Matriz página/template × consulta/intenção quando houver conteúdo ou canibalização.
+5. Plano 0–7, 8–30, 31–90 dias e backlog.
+6. Plano de medição com KPI, segmento, anotação de release e janela de avaliação.
 
-## Related Skills
+Para cada achado, fornecer passos concretos e, quando autorizado, implementar e testar a correção. Distinguir claramente “corrigido”, “validado localmente” e “aguardando recrawl/dados”.
 
-- **programmatic-seo** — WHEN: user wants to build SEO pages at scale after the audit identifies keyword gaps. WHEN NOT: don't use for diagnosing existing issues; stay in seo-audit mode.
-- **aeo** — WHEN: user wants to optimize for AI answer engines (SGE, Perplexity, ChatGPT) in addition to traditional search. WHEN NOT: don't use for purely technical crawl/indexation issues.
-- **schema-markup** — WHEN: audit reveals missing structured data opportunities (FAQ, HowTo, Product, Review schemas). WHEN NOT: don't use as a standalone fix when core technical SEO is broken.
-- **site-architecture** — WHEN: audit uncovers poor internal linking, orphan pages, or crawl depth issues that need a structural redesign. WHEN NOT: don't involve when the audit scope is limited to on-page or content issues.
-- **content-strategy** — WHEN: audit reveals thin content, keyword gaps, or lack of topical authority requiring a content plan. WHEN NOT: don't use when the problem is purely technical (robots.txt, redirects, speed).
-- **marketing-context** — WHEN: always read first if `.claude/product-marketing-context.md` exists to avoid redundant questions. WHEN NOT: skip if no context file exists and user has provided all necessary product info directly.
+## Referências internas
 
----
+- [Audit checklist](references/audit-checklist.md): matriz completa e gates por camada.
+- [AI discovery](references/ai-discovery.md): Google AI, ChatGPT Search, Perplexity, crawlers e alegações experimentais.
+- [Technical and performance](references/technical-performance.md): rastreamento, renderização, CWV, arquitetura e migração.
+- [Metadata and social previews](references/metadata-social.md): titles, snippets, Open Graph, Twitter Cards e mídia.
+- [Measurement and experiments](references/measurement.md): KPIs, diagnóstico de quedas, testes e monitoramento.
+- [Source registry](references/sources.md): documentação primária a verificar antes de recomendações sensíveis ao tempo.
 
-## Communication
+## Roteamento
 
-All audit output follows the **SEO Audit Quality Standard**:
-- Lead with the executive summary (3-5 bullets max)
-- Findings use the Issue / Impact / Evidence / Fix / Priority format consistently
-- Prioritized Action Plan is always the final deliverable section
-- Avoid jargon without explanation; write for a technically-aware but non-SEO-specialist reader
-- Quick wins are called out explicitly and kept separate from high-effort recommendations
-- Never present recommendations without evidence or rationale
-
----
-
-## Proactive Triggers
-
-Automatically surface seo-audit recommendations when:
-
-1. **Traffic drop mentioned** — User says organic traffic dropped or rankings fell; immediately frame an audit scope.
-2. **Site migration or redesign** — User mentions a planned or recent URL change, platform switch, or redesign; flag pre/post-migration audit needs.
-3. **"Why isn't my page ranking?"** — Any ranking frustration triggers the on-page + intent checklist before external factors.
-4. **Content strategy discussion** — When content-strategy skill is active and keyword gaps appear, proactively suggest an SEO audit to validate opportunity.
-5. **New site or product launch** — User preparing a launch; proactively recommend a technical SEO pre-launch checklist from the audit framework.
-
----
-
-## Output Artifacts
-
-| Artifact | Format | Description |
-|----------|--------|-------------|
-| Executive Summary | Markdown bullets | 3-5 top issues + quick wins, suitable for sharing with stakeholders |
-| Technical SEO Findings | Structured table | Issue / Impact / Evidence / Fix / Priority per finding |
-| On-Page SEO Findings | Structured table | Same format, focused on content and metadata |
-| Prioritized Action Plan | Numbered list | Ordered by impact × effort, grouped into Critical / High / Quick Wins |
-| Keyword Cannibalization Map | Table | Pages competing for same keyword with recommended canonical or redirect actions |
+- Usar `aeo` para auditoria detalhada de citações, conteúdo e monitoramento específico de mecanismos de resposta.
+- Usar `schema-markup` para gerar, corrigir ou validar JSON-LD.
+- Usar `programmatic-seo` para páginas em escala.
+- Usar `content-strategy` para plano editorial/topical authority.
+- Usar `site-architecture` quando a reestruturação de navegação e links for o trabalho principal, se disponível.

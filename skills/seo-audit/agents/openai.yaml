@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Audit & AI Discovery"
+  short_description: "Auditoria SEO completa para busca e IA"
+  default_prompt: "Use $seo-audit para auditar e priorizar melhorias de SEO tradicional e descoberta por IA neste site."
