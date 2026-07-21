@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 11 | ultima evolucao: 2026-07-21
+Nivel: Junior | promovidas: 1 | ativas: 12 | ultima evolucao: 2026-07-21
 
 ## Licoes ativas
 
@@ -58,6 +58,11 @@ Nivel: Junior | promovidas: 1 | ativas: 11 | ultima evolucao: 2026-07-21
   hits: 1
   last_seen: 2026-07-21
   regra: "Sempre separar master, estrutura de pagina e stylesheet quando uma jornada de autenticacao atende multiplos perfis, porque cada tela deve variar apenas conteudo, imagem e endpoints sem duplicar layout ou CSS."
+
+- id: L-013
+  hits: 1
+  last_seen: 2026-07-21
+  regra: "Sempre inspecionar e seguir o diretorio de assets adotado pelo projeto Laravel antes de criar CSS ou JavaScript, porque a convencao local pode usar storage/app/public em vez de public diretamente."
 
 ## Regras aprendidas (promovidas)
 
