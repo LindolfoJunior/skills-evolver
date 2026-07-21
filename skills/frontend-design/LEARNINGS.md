@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 10 | ultima evolucao: 2026-07-21
+Nivel: Junior | promovidas: 1 | ativas: 11 | ultima evolucao: 2026-07-21
 
 ## Licoes ativas
 
@@ -53,6 +53,11 @@ Nivel: Junior | promovidas: 1 | ativas: 10 | ultima evolucao: 2026-07-21
   hits: 1
   last_seen: 2026-07-21
   regra: "Sempre priorizar o manual oficial da marca sobre mockups e cores amostradas quando referencias visuais divergirem, porque somente o manual define os tokens normativos."
+
+- id: L-012
+  hits: 1
+  last_seen: 2026-07-21
+  regra: "Sempre separar master, estrutura de pagina e stylesheet quando uma jornada de autenticacao atende multiplos perfis, porque cada tela deve variar apenas conteudo, imagem e endpoints sem duplicar layout ou CSS."
 
 ## Regras aprendidas (promovidas)
 
