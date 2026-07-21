@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 8 | ultima evolucao: 2026-07-08
+Nivel: Junior | promovidas: 1 | ativas: 9 | ultima evolucao: 2026-07-21
 
 ## Licoes ativas
 
@@ -43,6 +43,11 @@ Nivel: Junior | promovidas: 1 | ativas: 8 | ultima evolucao: 2026-07-08
   hits: 1
   last_seen: 2026-07-08
   regra: "Nunca usar imagens proprietarias enviadas como referencia no asset final; tratar como briefing visual e gerar/adquirir substitutos originais, porque o site precisa de uso seguro em producao."
+
+- id: L-010
+  hits: 1
+  last_seen: 2026-07-21
+  regra: "Sempre fazer templates PDF consumirem os mesmos tokens globais de cor e tipografia das telas, porque documentos e sistema precisam preservar uma unica identidade visual."
 
 ## Regras aprendidas (promovidas)
 
