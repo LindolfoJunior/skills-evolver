@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 9 | ultima evolucao: 2026-07-21
+Nivel: Junior | promovidas: 1 | ativas: 10 | ultima evolucao: 2026-07-21
 
 ## Licoes ativas
 
@@ -48,6 +48,11 @@ Nivel: Junior | promovidas: 1 | ativas: 9 | ultima evolucao: 2026-07-21
   hits: 1
   last_seen: 2026-07-21
   regra: "Sempre fazer templates PDF consumirem os mesmos tokens globais de cor e tipografia das telas, porque documentos e sistema precisam preservar uma unica identidade visual."
+
+- id: L-011
+  hits: 1
+  last_seen: 2026-07-21
+  regra: "Sempre priorizar o manual oficial da marca sobre mockups e cores amostradas quando referencias visuais divergirem, porque somente o manual define os tokens normativos."
 
 ## Regras aprendidas (promovidas)
 
