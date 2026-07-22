@@ -5,8 +5,8 @@ Nivel: Junior | promovidas: 1 | ativas: 12 | ultima evolucao: 2026-07-21
 ## Licoes ativas
 
 - id: L-001
-  hits: 1
-  last_seen: 2026-07-06
+  hits: 2
+  last_seen: 2026-07-22
   regra: "Sempre validar telas de login desktop em uma viewport baixa real (ex.: 1900x900 com ~889px uteis) antes de finalizar, porque cards e heroes grandes podem cortar conteudo critico."
 
 - id: L-003
