@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 12 | ultima evolucao: 2026-07-21
+Nivel: Junior | promovidas: 1 | ativas: 13 | ultima evolucao: 2026-07-22
 
 ## Licoes ativas
 
@@ -63,6 +63,11 @@ Nivel: Junior | promovidas: 1 | ativas: 12 | ultima evolucao: 2026-07-21
   hits: 1
   last_seen: 2026-07-21
   regra: "Sempre inspecionar e seguir o diretorio de assets adotado pelo projeto Laravel antes de criar CSS ou JavaScript, porque a convencao local pode usar storage/app/public em vez de public diretamente."
+
+- id: L-014
+  hits: 1
+  last_seen: 2026-07-22
+  regra: "Sempre centralizar verticalmente o conjunto completo de acesso em paineis altos de login, mantendo compactacao por altura, porque alinhar o formulario ao topo desequilibra o card em desktops."
 
 ## Regras aprendidas (promovidas)
 
