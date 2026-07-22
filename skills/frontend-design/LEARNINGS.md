@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 13 | ultima evolucao: 2026-07-22
+Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
 
 ## Licoes ativas
 
@@ -68,6 +68,11 @@ Nivel: Junior | promovidas: 1 | ativas: 13 | ultima evolucao: 2026-07-22
   hits: 1
   last_seen: 2026-07-22
   regra: "Sempre centralizar verticalmente o conjunto completo de acesso em paineis altos de login, mantendo compactacao por altura, porque alinhar o formulario ao topo desequilibra o card em desktops."
+
+- id: L-015
+  hits: 1
+  last_seen: 2026-07-22
+  regra: "Sempre manter o hero de autenticacao livre de textos e ornamentos no template quando a comunicacao puder vir no asset, porque a equipe consegue trocar a imagem sem depender de alteracao de codigo."
 
 ## Regras aprendidas (promovidas)
 
