@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 3 | ativas: 13 | ultima evolucao: 2026-07-23
+Nivel: Junior | promovidas: 4 | ativas: 12 | ultima evolucao: 2026-07-23
 
 ## Licoes ativas
 
@@ -13,11 +13,6 @@ Nivel: Junior | promovidas: 3 | ativas: 13 | ultima evolucao: 2026-07-23
   hits: 2
   last_seen: 2026-07-22
   regra: "Sempre validar telas de login desktop em uma viewport baixa real (ex.: 1900x900 com ~889px uteis) antes de finalizar, porque cards e heroes grandes podem cortar conteudo critico."
-
-- id: L-003
-  hits: 1
-  last_seen: 2026-07-06
-  regra: "Sempre preservar telas existentes da jornada quando adicionar um template interno, porque o painel novo deve entrar depois do fluxo atual e nao substituir a etapa de login."
 
 - id: L-004
   hits: 2
@@ -80,6 +75,11 @@ Nivel: Junior | promovidas: 3 | ativas: 13 | ultima evolucao: 2026-07-23
   regra: "Sempre manter o hero de autenticacao livre de textos e ornamentos no template quando a comunicacao puder vir no asset, porque a equipe consegue trocar a imagem sem depender de alteracao de codigo."
 
 ## Regras aprendidas (promovidas)
+
+- id: L-003
+  hits: 3
+  promoted_at: 2026-07-23
+  regra: "Sempre manter exemplos de redesign em validacao integralmente no namespace isolado indicado, incluindo views, estilos e assets, sem modificar telas, rotas ou arquivos do projeto principal antes da autorizacao de implantacao."
 
 - id: L-018
   hits: 3

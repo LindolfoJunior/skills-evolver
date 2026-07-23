@@ -12,6 +12,7 @@ The user provides frontend requirements: a component, page, application, or inte
 
 ## Regras aprendidas (promovidas)
 
+- Sempre manter exemplos de redesign em validação integralmente no namespace isolado indicado, incluindo views, estilos e assets, sem modificar telas, rotas ou arquivos do projeto principal antes da autorização de implantação.
 - Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile.
 - Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais em cada estado da sidebar, porque regras genéricas de imagem podem cortar ou sobrepor a marca.
 - Sempre calcular a reserva horizontal da topbar a partir da largura total e do deslocamento externo de controles da sidebar, porque considerar apenas o botão ainda deixa o título visualmente apertado.
