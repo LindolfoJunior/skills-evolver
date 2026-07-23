@@ -10,9 +10,9 @@ Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
   regra: "Sempre validar no breakpoint móvel real os controles que dependem de JavaScript e oferecer fallback nativo para menu e perfil, porque um bundle em cache ou indisponível deixa a navegação totalmente inoperante."
 
 - id: L-017
-  hits: 1
+  hits: 2
   last_seen: 2026-07-23
-  regra: "Sempre revisar separadamente contraste, logos e badges no tema escuro, porque tokens adequados no tema claro podem reduzir a legibilidade e deformar a marca em superfícies escuras."
+  regra: "Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais, porque tokens adequados no tema claro ou SVGs com dependências externas podem reduzir a legibilidade ou não renderizar a marca."
 
 - id: L-001
   hits: 2
