@@ -1,6 +1,6 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
+Nivel: Junior | promovidas: 2 | ativas: 13 | ultima evolucao: 2026-07-23
 
 ## Licoes ativas
 
@@ -8,11 +8,6 @@ Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
   hits: 2
   last_seen: 2026-07-23
   regra: "Sempre validar no breakpoint móvel real os controles que dependem de JavaScript e oferecer fallback nativo para menu e perfil, porque um bundle em cache ou indisponível deixa a navegação totalmente inoperante."
-
-- id: L-017
-  hits: 2
-  last_seen: 2026-07-23
-  regra: "Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais, porque tokens adequados no tema claro ou SVGs com dependências externas podem reduzir a legibilidade ou não renderizar a marca."
 
 - id: L-001
   hits: 2
@@ -85,6 +80,11 @@ Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
   regra: "Sempre manter o hero de autenticacao livre de textos e ornamentos no template quando a comunicacao puder vir no asset, porque a equipe consegue trocar a imagem sem depender de alteracao de codigo."
 
 ## Regras aprendidas (promovidas)
+
+- id: L-017
+  hits: 3
+  promoted_at: 2026-07-23
+  regra: "Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais em cada estado da sidebar, porque regras genéricas de imagem podem cortar ou sobrepor a marca."
 
 - id: L-002
   hits: 3

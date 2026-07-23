@@ -13,6 +13,7 @@ The user provides frontend requirements: a component, page, application, or inte
 ## Regras aprendidas (promovidas)
 
 - Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile.
+- Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais em cada estado da sidebar, porque regras genéricas de imagem podem cortar ou sobrepor a marca.
 
 ## Phase 1 — Discovery (before any code)
 
