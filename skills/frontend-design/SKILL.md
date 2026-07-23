@@ -14,7 +14,7 @@ The user provides frontend requirements: a component, page, application, or inte
 
 - Sempre manter exemplos de redesign em validação integralmente no namespace isolado indicado, incluindo views, estilos e assets, sem modificar telas, rotas ou arquivos do projeto principal antes da autorização de implantação.
 - Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile.
-- Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais em cada estado da sidebar, porque regras genéricas de imagem podem cortar ou sobrepor a marca.
+- Sempre revisar contraste, logos, labels e badges no tema escuro usando tokens semânticos de texto (`ink`/`on-brand`), nunca presumindo que um token visual como `white` continua branco, e validar variantes como arquivos públicos reais.
 - Sempre calcular a reserva horizontal da topbar a partir da largura total e do deslocamento externo de controles da sidebar, porque considerar apenas o botão ainda deixa o título visualmente apertado.
 
 ## Phase 1 — Discovery (before any code)
