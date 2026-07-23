@@ -1,8 +1,13 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 2 | ativas: 13 | ultima evolucao: 2026-07-23
+Nivel: Junior | promovidas: 2 | ativas: 14 | ultima evolucao: 2026-07-23
 
 ## Licoes ativas
+
+- id: L-018
+  hits: 1
+  last_seen: 2026-07-23
+  regra: "Sempre alinhar a altura efetiva da topbar e do cabeçalho da sidebar após aplicar refinamentos de shell, porque uma sobrescrita em apenas um deles cria uma quebra visual e desloca controles de borda."
 
 - id: L-016
   hits: 2
