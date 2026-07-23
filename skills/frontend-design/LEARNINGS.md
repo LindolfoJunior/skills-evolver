@@ -1,13 +1,8 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 2 | ativas: 14 | ultima evolucao: 2026-07-23
+Nivel: Junior | promovidas: 3 | ativas: 13 | ultima evolucao: 2026-07-23
 
 ## Licoes ativas
-
-- id: L-018
-  hits: 2
-  last_seen: 2026-07-23
-  regra: "Sempre alinhar a altura efetiva da topbar e do cabeçalho da sidebar após aplicar refinamentos de shell, porque uma sobrescrita em apenas um deles cria uma quebra visual e desloca controles de borda."
 
 - id: L-016
   hits: 2
@@ -85,6 +80,11 @@ Nivel: Junior | promovidas: 2 | ativas: 14 | ultima evolucao: 2026-07-23
   regra: "Sempre manter o hero de autenticacao livre de textos e ornamentos no template quando a comunicacao puder vir no asset, porque a equipe consegue trocar a imagem sem depender de alteracao de codigo."
 
 ## Regras aprendidas (promovidas)
+
+- id: L-018
+  hits: 3
+  promoted_at: 2026-07-23
+  regra: "Sempre calcular a reserva horizontal da topbar a partir da largura total e do deslocamento externo de controles da sidebar, porque considerar apenas o botão ainda deixa o título visualmente apertado."
 
 - id: L-017
   hits: 3
