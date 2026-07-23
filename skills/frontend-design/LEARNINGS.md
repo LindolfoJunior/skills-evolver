@@ -87,7 +87,7 @@ Nivel: Junior | promovidas: 3 | ativas: 13 | ultima evolucao: 2026-07-23
   regra: "Sempre calcular a reserva horizontal da topbar a partir da largura total e do deslocamento externo de controles da sidebar, porque considerar apenas o botão ainda deixa o título visualmente apertado."
 
 - id: L-017
-  hits: 5
+  hits: 6
   promoted_at: 2026-07-23
   regra: "Sempre revisar separadamente contraste, logos e badges no tema escuro e validar variantes como arquivos públicos reais em cada estado da sidebar, porque regras genéricas de imagem podem cortar ou sobrepor a marca."
 
