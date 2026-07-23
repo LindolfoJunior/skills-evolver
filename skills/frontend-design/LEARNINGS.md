@@ -1,8 +1,13 @@
 # LEARNINGS - frontend-design
 
-Nivel: Junior | promovidas: 4 | ativas: 12 | ultima evolucao: 2026-07-23
+Nivel: Junior | promovidas: 4 | ativas: 13 | ultima evolucao: 2026-07-23
 
 ## Licoes ativas
+
+- id: L-019
+  hits: 1
+  last_seen: 2026-07-23
+  regra: "Nunca atribuir variaveis de layout dentro de sections Blade para sobrescrever uma topbar quando a view usa helpers locais, porque a avaliacao das sections pode alterar o escopo de renderizacao; prefira um contrato explicito do layout ou ajuste DOM isolado no prototipo."
 
 - id: L-016
   hits: 2
