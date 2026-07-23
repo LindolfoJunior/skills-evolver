@@ -5,7 +5,7 @@ Nivel: Junior | promovidas: 1 | ativas: 14 | ultima evolucao: 2026-07-22
 ## Licoes ativas
 
 - id: L-016
-  hits: 1
+  hits: 2
   last_seen: 2026-07-23
   regra: "Sempre validar no breakpoint móvel real os controles que dependem de JavaScript e oferecer fallback nativo para menu e perfil, porque um bundle em cache ou indisponível deixa a navegação totalmente inoperante."
 
