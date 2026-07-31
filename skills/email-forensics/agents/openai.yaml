@@ -1,0 +1,4 @@
+interface:
+  display_name: "Email Forensics"
+  short_description: "Análise forense técnica e probatória de e-mails"
+  default_prompt: "Use $email-forensics para preservar, autenticar, correlacionar e documentar evidências de um e-mail suspeito."
