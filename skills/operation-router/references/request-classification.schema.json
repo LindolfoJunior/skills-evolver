@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "request-classification.schema.json",
+  "title": "Request Classification",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["objective", "primary_domain", "secondary_domains", "intents", "artifacts", "risk", "action_authority", "freshness", "human_gates", "route"],
+  "properties": {
+    "objective": { "type": "string", "minLength": 1 },
+    "primary_domain": { "enum": ["engineering", "administrative", "legal", "ai-governance"] },
+    "secondary_domains": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": { "enum": ["engineering", "administrative", "legal", "ai-governance"] }
+    },
+    "intents": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": { "enum": ["answer", "research", "analyze", "draft", "review", "diagnose", "change", "monitor", "external-action"] }
+    },
+    "artifacts": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "risk": { "enum": ["low", "medium", "high", "critical"] },
+    "action_authority": { "enum": ["read-only", "local-change", "external-action"] },
+    "freshness": { "enum": ["stable", "verify-current", "provided-sources-only"] },
+    "human_gates": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["coordinator", "specialists", "workflow"],
+      "properties": {
+        "coordinator": { "type": "string", "minLength": 1 },
+        "specialists": { "type": "array", "uniqueItems": true, "items": { "type": "string", "minLength": 1 } },
+        "workflow": { "type": ["string", "null"] }
+      }
+    }
+  }
+}

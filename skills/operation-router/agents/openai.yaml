@@ -1,0 +1,4 @@
+interface:
+  display_name: "Operation Router"
+  short_description: "Route requests by domain, intent, and risk"
+  default_prompt: "Use $operation-router to classify this request and select the appropriate workflow."

@@ -1,0 +1,20 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "handoff.schema.json",
+  "title": "Workflow Handoff",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["workflow_id", "step_id", "task", "constraints", "upstream_artifacts", "expected_artifacts", "quality_gates", "open_questions", "budget_tokens", "timeout_seconds"],
+  "properties": {
+    "workflow_id": { "type": "string", "minLength": 1 },
+    "step_id": { "type": "string", "minLength": 1 },
+    "task": { "type": "string", "minLength": 1 },
+    "constraints": { "type": "array", "items": { "type": "string" } },
+    "upstream_artifacts": { "type": "array", "items": { "type": "string" } },
+    "expected_artifacts": { "type": "array", "items": { "type": "string" } },
+    "quality_gates": { "type": "array", "items": { "type": "string" } },
+    "open_questions": { "type": "array", "items": { "type": "string" } },
+    "budget_tokens": { "type": ["integer", "null"], "minimum": 1 },
+    "timeout_seconds": { "type": ["integer", "null"], "minimum": 1 }
+  }
+}

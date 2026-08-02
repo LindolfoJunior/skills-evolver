@@ -1,0 +1,4 @@
+interface:
+  display_name: "Engineering Workflow"
+  short_description: "Plan and govern software engineering work"
+  default_prompt: "Use $engineering-workflow to plan and execute this software engineering request."

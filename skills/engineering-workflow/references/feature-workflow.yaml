@@ -1,0 +1,58 @@
+name: feature
+pattern: orchestrator
+
+stages:
+  - id: inspect
+    capability: codebase-analysis
+    depends_on: []
+    outputs:
+      - affected-components
+      - repository-constraints
+      - available-quality-gates
+
+  - id: define-acceptance
+    capability: product-requirements
+    depends_on:
+      - inspect
+    outputs:
+      - acceptance-criteria
+
+  - id: design
+    capability: technical-design
+    depends_on:
+      - inspect
+      - define-acceptance
+    outputs:
+      - implementation-plan
+      - interface-decisions
+
+  - id: implement
+    capability: implementation
+    depends_on:
+      - design
+    outputs:
+      - changed-files
+      - implementation-notes
+
+  - id: validate
+    capability: testing
+    depends_on:
+      - implement
+    outputs:
+      - command-results
+      - limitations
+
+  - id: review
+    capability: independent-review
+    depends_on:
+      - validate
+    outputs:
+      - prioritized-findings
+      - approval-status
+
+completion:
+  require:
+    - acceptance-criteria-addressed
+    - applicable-quality-gates-passed
+    - material-review-findings-resolved
+    - residual-risks-reported
