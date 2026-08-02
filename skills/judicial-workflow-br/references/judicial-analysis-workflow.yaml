@@ -1,0 +1,68 @@
+name: judicial-analysis-br
+pattern: sequential-with-evaluator
+
+stages:
+  - id: intake
+    outputs:
+      - jurisdiction-and-case-context
+      - requested-artifact
+      - source-cutoff
+      - urgency-and-deadline-request
+
+  - id: inventory
+    depends_on:
+      - intake
+    outputs:
+      - source-inventory
+      - missing-or-unreadable-materials
+
+  - id: structure-record
+    depends_on:
+      - inventory
+    outputs:
+      - procedural-chronology
+      - parties-and-positions
+      - evidence-map
+      - operative-orders
+
+  - id: legal-research
+    depends_on:
+      - structure-record
+    outputs:
+      - verified-primary-sources
+      - unresolved-legal-questions
+      - freshness-limitations
+
+  - id: analyze
+    depends_on:
+      - structure-record
+      - legal-research
+    outputs:
+      - issue-analysis
+      - contested-facts
+      - risks-and-options
+      - explicit-inferences
+
+  - id: draft
+    depends_on:
+      - analyze
+    outputs:
+      - requested-artifact-draft
+      - source-manifest
+      - uncertainty-and-missing-inputs
+
+  - id: qualified-review
+    depends_on:
+      - draft
+    outputs:
+      - review-findings
+      - deadline-status
+      - approval-status
+
+completion:
+  require:
+    - every-material-claim-traceable
+    - allegations-and-facts-separated
+    - current-authorities-verified-or-limited
+    - human-gates-reported
+    - no-external-action-without-authorization

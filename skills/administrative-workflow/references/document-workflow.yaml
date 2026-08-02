@@ -1,0 +1,48 @@
+name: administrative-document
+pattern: sequential
+
+stages:
+  - id: intake
+    outputs:
+      - purpose
+      - audience
+      - confirmed-facts
+      - missing-inputs
+      - artifact-format
+      - approval-owner
+
+  - id: draft
+    depends_on:
+      - intake
+    outputs:
+      - content-draft
+      - assumptions-and-placeholders
+
+  - id: produce
+    depends_on:
+      - draft
+    outputs:
+      - formatted-artifact
+      - source-manifest
+
+  - id: validate
+    depends_on:
+      - produce
+    outputs:
+      - factual-review
+      - formatting-review
+      - file-integrity-result
+
+  - id: approve
+    depends_on:
+      - validate
+    outputs:
+      - approval-status
+      - authorized-external-action
+
+completion:
+  require:
+    - no-unmarked-invented-facts
+    - applicable-quality-gates-passed
+    - status-reported-accurately
+    - external-action-separately-authorized

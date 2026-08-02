@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Governance Workflow"
+  short_description: "Govern skills, agents, workflows, and evaluations"
+  default_prompt: "Use $ai-governance-workflow to plan and govern this AI capability change."

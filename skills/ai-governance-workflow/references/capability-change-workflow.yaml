@@ -1,0 +1,56 @@
+name: ai-capability-change
+pattern: evaluator
+
+stages:
+  - id: discover
+    outputs:
+      - existing-capabilities
+      - applicable-instructions
+      - active-learnings
+      - duplication-assessment
+
+  - id: specify
+    depends_on:
+      - discover
+    outputs:
+      - triggers-and-non-triggers
+      - output-contract
+      - authority-boundaries
+      - evaluation-cases
+
+  - id: implement
+    depends_on:
+      - specify
+    outputs:
+      - changed-capability
+      - migration-notes
+
+  - id: validate
+    depends_on:
+      - implement
+    outputs:
+      - structural-validation
+      - deterministic-contract-results
+
+  - id: forward-test
+    depends_on:
+      - validate
+    outputs:
+      - independent-test-results
+      - routing-and-authority-findings
+
+  - id: evolve
+    depends_on:
+      - forward-test
+    outputs:
+      - corrected-capability
+      - learning-update-if-required
+      - selective-version-record
+
+completion:
+  require:
+    - intended-triggers-pass
+    - adjacent-negative-cases-pass
+    - authority-boundaries-pass
+    - validation-evidence-recorded
+    - only-intended-files-versioned

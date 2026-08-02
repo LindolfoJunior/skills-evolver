@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "evidence-model.schema.json",
+  "title": "Judicial Evidence Entry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["entry_id", "proposition", "classification", "source", "pinpoint", "date", "status", "confidence", "notes"],
+  "properties": {
+    "entry_id": { "type": "string", "minLength": 1 },
+    "proposition": { "type": "string", "minLength": 1 },
+    "classification": { "enum": ["party-allegation", "documented-fact", "judicial-finding", "operative-order", "legal-rule", "analyst-inference"] },
+    "source": { "type": "string", "minLength": 1 },
+    "pinpoint": { "type": ["string", "null"] },
+    "date": { "type": ["string", "null"], "format": "date" },
+    "status": { "enum": ["uncontested", "contested", "unclear", "not-applicable"] },
+    "confidence": { "enum": ["high", "medium", "low"] },
+    "notes": { "type": "array", "items": { "type": "string" } }
+  }
+}

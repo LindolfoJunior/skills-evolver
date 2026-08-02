@@ -1,0 +1,4 @@
+interface:
+  display_name: "Administrative Workflow"
+  short_description: "Coordinate business documents and processes"
+  default_prompt: "Use $administrative-workflow to plan and produce this administrative deliverable."

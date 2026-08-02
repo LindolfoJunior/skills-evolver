@@ -3,9 +3,9 @@
 | Primary domain | Typical signals | Default route | Mandatory additions |
 |---|---|---|---|
 | `engineering` | Code, repository, API, database, UI, infrastructure, deployment, incident | `engineering-workflow` for changes; direct technical skill for bounded questions or reviews | Repository rules and executable quality gates |
-| `administrative` | Office document, memorandum, letter, report, procedure, internal communication | Relevant document or business-operations skill | Fact and formatting review; approval before external delivery |
-| `legal` | Lawsuit, court record, judgment, petition, precedent, deadline, legal opinion, contract | Relevant legal, contract, research, and document skills | Source traceability and qualified human review |
-| `ai-governance` | Skill, agent, prompt policy, evaluation, orchestration, knowledge hub | Relevant agent, skill, workflow, evaluation, or knowledge skill | Validation and learning protocol |
+| `administrative` | Office document, memorandum, letter, report, procedure, internal communication | `administrative-workflow` for coordinated work; direct document skill for bounded production | Fact and formatting review; approval before external delivery |
+| `legal` | Brazilian lawsuit, court record, judgment, petition, precedent, deadline, legal opinion | `judicial-workflow-br`; add contract or document skills as specialists | Source traceability and qualified human review |
+| `ai-governance` | Skill, agent, prompt policy, evaluation, orchestration, knowledge hub | `ai-governance-workflow` for reusable changes; direct specialist skill for bounded work | Validation, independent evaluation, and learning protocol |
 
 ## Intent
 

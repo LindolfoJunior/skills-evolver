@@ -1,0 +1,4 @@
+interface:
+  display_name: "Judicial Workflow BR"
+  short_description: "Govern Brazilian judicial analysis workflows"
+  default_prompt: "Use $judicial-workflow-br to analyze these Brazilian judicial materials with traceability and human review."
