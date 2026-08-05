@@ -1,8 +1,8 @@
 # docker-development - LEARNINGS
 
 Nível: Júnior
-Lições ativas: 3
-Última evolução: 2026-08-01
+Lições ativas: 5
+Última evolução: 2026-08-05
 
 ## Lições ativas
 
@@ -17,9 +17,19 @@ Lições ativas: 3
   rule: "Sempre validar build/lint/smoke dentro dos containers quando o projeto tiver Compose, porque o ambiente local pode divergir do runtime usado em produção."
 
 - id: L-003
-  hits: 1
-  last_seen: 2026-08-01
+  hits: 2
+  last_seen: 2026-08-05
   rule: "Sempre direcione caches e fixtures de teste ao volume de saída e valide sintaxe em memória quando o workspace for somente leitura, porque compileall e pytest tentam gravar no código-fonte."
+
+- id: L-004
+  hits: 1
+  last_seen: 2026-08-05
+  rule: "Sempre desative binding posicional em wrappers PowerShell que combinam opções array com ValueFromRemainingArguments, porque o comando pode ser capturado como valor de uma opção."
+
+- id: L-005
+  hits: 1
+  last_seen: 2026-08-05
+  rule: "Sempre valide se overrides de executável por variável de ambiente ainda resolvem antes de invocá-los, porque ambientes persistentes podem apontar para runtimes removidos."
 
 ## Regras aprendidas (promovidas)
 
