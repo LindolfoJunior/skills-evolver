@@ -1,0 +1,7 @@
+interface:
+  display_name: "Localization Toolkit"
+  short_description: "Audit and improve app localization"
+  default_prompt: "Use $localization-toolkit to audit my app's locale files and hard-coded UI strings."
+
+policy:
+  allow_implicit_invocation: true

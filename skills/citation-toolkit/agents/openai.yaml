@@ -1,0 +1,7 @@
+interface:
+  display_name: "Citation Toolkit"
+  short_description: "Format and validate academic references"
+  default_prompt: "Use $citation-toolkit to convert this bibliography to APA and flag uncertain fields."
+
+policy:
+  allow_implicit_invocation: true
