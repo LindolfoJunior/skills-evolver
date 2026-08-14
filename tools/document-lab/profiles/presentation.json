@@ -1,0 +1,20 @@
+{
+  "name": "presentation-baseline",
+  "version": "1.0",
+  "description": "Technical baseline for presentation QA. Domain skills may extend it.",
+  "fail_on": ["critical", "high"],
+  "checks": {
+    "min_slides": 3,
+    "max_slides": 30,
+    "max_words_per_slide": 90,
+    "require_visual_element": true,
+    "image_only_severity": "low",
+    "placeholder_terms": [
+      "lorem ipsum",
+      "xxxx",
+      "insert text",
+      "placeholder",
+      "clique para adicionar"
+    ]
+  }
+}

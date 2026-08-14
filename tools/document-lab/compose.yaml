@@ -1,0 +1,83 @@
+services:
+  worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: document-lab:0.2.0
+    init: true
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      HOME: /tmp/document-lab
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+    volumes:
+      - type: bind
+        source: ${DOCUMENT_LAB_INPUT:-.}
+        target: /input
+        read_only: true
+      - type: bind
+        source: ${DOCUMENT_LAB_OUTPUT:-./.document-lab}
+        target: /output
+      - type: bind
+        source: ${DOCUMENT_LAB_WORKSPACE:-.}
+        target: /workspace
+        read_only: true
+    network_mode: none
+    tmpfs:
+      - /tmp:size=512m,mode=1777
+    mem_limit: 2g
+    cpus: 2.0
+
+  test-runner:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: document-lab:0.2.0
+    init: true
+    entrypoint: []
+    command: ["sleep", "infinity"]
+    working_dir: /workspace
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    environment:
+      HOME: /home/documentlab
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+      PATH: /home/documentlab/.local/bin:/usr/local/bin:/usr/bin:/bin
+      PIP_CACHE_DIR: /home/documentlab/.cache/pip
+      NPM_CONFIG_CACHE: /home/documentlab/.cache/npm
+      NPM_CONFIG_PREFIX: /home/documentlab/.local
+      PYTHONDONTWRITEBYTECODE: "1"
+      DOCUMENT_LAB_OUTPUT: /output
+    volumes:
+      - type: bind
+        source: ${DOCUMENT_LAB_WORKSPACE:-../..}
+        target: /workspace
+        read_only: true
+      - type: bind
+        source: ${DOCUMENT_LAB_OUTPUT:-../../work/.document-lab}
+        target: /output
+      - type: volume
+        source: test-runner-home
+        target: /home/documentlab
+    tmpfs:
+      - /tmp:size=1g,mode=1777
+    healthcheck:
+      test: ["CMD", "python", "-c", "import document_lab, pytest; print(document_lab.__version__)"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+      start_period: 20s
+    mem_limit: 4g
+    cpus: 4.0
+    restart: unless-stopped
+
+volumes:
+  test-runner-home:

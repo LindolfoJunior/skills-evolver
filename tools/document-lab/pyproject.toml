@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "document-lab"
+version = "0.2.0"
+description = "Reproducible document inspection, rendering, and QA orchestration"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+document-lab = "document_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["document_lab*"]
