@@ -21,6 +21,23 @@ junction/symlink:
 Para clones fora da raiz padrão, defina `AI_SKILLS_HOME` apontando diretamente
 para a pasta `skills` do clone.
 
+## Inventário de skills
+
+O catálogo de todas as skills do hub — categorizado por tipo, com skill,
+arquivo principal (`skills/<pasta>/SKILL.md`) e objetivo de cada uma — vive em
+`docs/skills-inventory/` (`skills_catalog.html` interativo, mais
+`skills_inventory.md`, `.csv` e `.json`).
+
+**Regra obrigatória:** sempre que uma skill nova for promovida ao hub (nova
+pasta com `SKILL.md` adicionada em `./skills/`), ou uma skill existente for
+removida ou renomeada, atualize os quatro arquivos de
+`docs/skills-inventory/` antes de concluir a tarefa — liste as pastas de
+`skills/*/SKILL.md`, extraia `name`/`description` do frontmatter, condense o
+objetivo em pt-BR, classifique na categoria de tipo já usada no inventário (ou
+crie uma nova categoria só se nenhuma existente couber) e regrave os quatro
+arquivos mantendo a mesma estrutura. Não deixe o inventário desatualizado —
+ele é a fonte de consulta rápida de "o que existe no hub".
+
 # === PROTOCOLO DE EVOLUÇÃO DE SKILLS ===
 
 1. **Antes de executar**: ao usar uma skill, se existir `LEARNINGS.md` na
