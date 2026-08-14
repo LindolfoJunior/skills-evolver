@@ -1,0 +1,4 @@
+interface:
+  display_name: "Map Integration"
+  short_description: "Design secure map and location features"
+  default_prompt: "Use the map integration workflow to select an architecture and implement these location features safely."

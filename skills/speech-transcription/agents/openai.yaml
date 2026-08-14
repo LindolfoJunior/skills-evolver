@@ -1,0 +1,4 @@
+interface:
+  display_name: "Speech Transcription"
+  short_description: "Build private reliable speech-to-text workflows"
+  default_prompt: "Use the speech transcription workflow to design or review this audio-to-text feature."

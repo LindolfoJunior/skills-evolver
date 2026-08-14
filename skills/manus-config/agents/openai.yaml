@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manus Config"
+  short_description: "Safely manage Manus configuration"
+  default_prompt: "Use the Manus Config skill to inspect or change this Manus configuration through its native approval flow."

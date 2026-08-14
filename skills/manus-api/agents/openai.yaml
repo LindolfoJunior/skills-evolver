@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manus API"
+  short_description: "Build secure Manus API v2 integrations"
+  default_prompt: "Use the Manus API skill to design or review this integration against the live v2 documentation."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manus WebDev Data API"
+  short_description: "Use managed Manus WebDev data sources"
+  default_prompt: "Use the Manus WebDev Data API adapter to discover and safely integrate the required data source."

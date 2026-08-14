@@ -1,0 +1,4 @@
+interface:
+  display_name: "TTS Prompter"
+  short_description: "Prepare clear expressive speech prompts"
+  default_prompt: "Use the TTS prompting framework to prepare direction and exact spoken text for this request."

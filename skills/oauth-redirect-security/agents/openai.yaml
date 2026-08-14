@@ -1,0 +1,4 @@
+interface:
+  display_name: "OAuth Redirect Security"
+  short_description: "Secure OAuth callbacks and return URLs"
+  default_prompt: "Use the OAuth redirect security workflow to design or review this authentication flow."

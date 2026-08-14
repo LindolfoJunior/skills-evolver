@@ -1,0 +1,4 @@
+interface:
+  display_name: "Music Prompter"
+  short_description: "Craft structured music-generation prompts"
+  default_prompt: "Use the music prompting framework to turn this brief into a provider-appropriate generation prompt."

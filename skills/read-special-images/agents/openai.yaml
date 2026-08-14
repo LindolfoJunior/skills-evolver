@@ -1,0 +1,4 @@
+interface:
+  display_name: "Read Special Images"
+  short_description: "Read oversized and text-dense images reliably"
+  default_prompt: "Use the special-image workflow to inspect this image at a reliable scale and preserve reading order."

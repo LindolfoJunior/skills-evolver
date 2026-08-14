@@ -1,0 +1,4 @@
+interface:
+  display_name: "Manus WebDev Owner Notifications"
+  short_description: "Send safe Manus project-owner alerts"
+  default_prompt: "Use the Manus WebDev owner notification adapter to deliver this operational alert safely."
