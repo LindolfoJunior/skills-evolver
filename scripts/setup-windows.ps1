@@ -29,7 +29,9 @@ Write-Host "    $SkillsRoot"
 
 $Links = @(
     @{ Name = 'Claude Code'; Dir = (Join-Path $env:USERPROFILE '.claude'); Link = (Join-Path $env:USERPROFILE '.claude\skills') },
-    @{ Name = 'Codex'; Dir = (Join-Path $env:USERPROFILE '.codex'); Link = (Join-Path $env:USERPROFILE '.codex\skills') }
+    @{ Name = 'Codex'; Dir = (Join-Path $env:USERPROFILE '.codex'); Link = (Join-Path $env:USERPROFILE '.codex\skills') },
+    @{ Name = 'Kimi Code'; Dir = (Join-Path $env:USERPROFILE '.kimi-code'); Link = (Join-Path $env:USERPROFILE '.kimi-code\skills') },
+    @{ Name = 'Qwen'; Dir = (Join-Path $env:USERPROFILE '.qwen'); Link = (Join-Path $env:USERPROFILE '.qwen\skills') }
 )
 
 foreach ($Item in $Links) {
@@ -60,4 +62,4 @@ foreach ($Item in $Links) {
 }
 
 Write-Step "Done"
-Write-Host "Restart Claude Code/Codex before checking the shared skills."
+Write-Host "Restart Claude Code/Codex/Kimi Code/Qwen before checking the shared skills."

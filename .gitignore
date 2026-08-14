@@ -3,3 +3,12 @@ desktop.ini
 *.bak
 *.bak-*
 *.zip
+
+# Local demand workspace: inputs, drafts, deliverables and task-only scripts.
+/work/
+
+# Local scratch files and generated caches.
+/.tmp/
+**/node_modules/
+**/__pycache__/
+*.py[cod]
