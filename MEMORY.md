@@ -2,6 +2,32 @@
 
 Atualizado em: 2026-08-20 (ver também "Incorporações da sessão de 2026-08-20" abaixo)
 
+## Incorporações Manus da sessão de 2026-08-20 (projeto Laravel + React)
+
+Segunda rodada da mesma sessão, repetindo o processo com o pacote Manus (`work/skill-manus/`). Analisadas as 7 skills com maior aderência a um projeto Laravel + React (site + sistema); deixadas de fora deliberadamente por não serem núcleo do projeto: `finance-pro-playbooks`, `game-dev`, `gws-best-practices`, `manus-pptx`, `typst-pdf-maker`, `skill-creator`, `webdev-readme-mobile`, `webdev-readme-mobile-backend`, `persistent-computing`, `builtin-llm-models`, `webdev-llm-integration`, `imagegen`, `webdev-image-generation` (seguem na fila normal, sem mudança de status).
+
+| Fonte Manus | Destino no hub | Resultado |
+|---|---|---|
+| `webdev-readme-fullstack` | `fullstack-guardian` | Incorporado: disciplina UTC-no-armazenamento (conversão local só na exibição), padrão "arquivo por referência, nunca BLOB", camadas de autorização como middleware nomeado |
+| `webdev-readme-static` | `frontend-design` | Incorporado: tabela de timing/easing de motion por tipo de interação, classe de bug "SVG divider vazando fundo da seção anterior" (verificado: resto do conteúdo já coberto pelas melhorias Kimi da rodada anterior) |
+| `webdev-readme-fullstack` + `webdev-readme-static` + `webdev-ssr-conversion` | `react-expert` | Incorporado: loop infinito de refetch por referência instável em query key, modelo de dois modos de falha de hidratação (texto se autocorrige, atributo nunca se autocorrige e falha silenciosamente em produção), pitfalls de Radix/shadcn/router |
+| `webdev-file-storage` | `cloud-architect` | Incorporado: `references/storage.md` novo — soft delete via desreferenciamento + lifecycle policy, em vez de delete síncrono na API de storage |
+| `webdev-custom-dockerfile` | `docker-development` | Incorporado: orçamento de build cache "cold" por estágio em builders gerenciados, invalidação de cache por bloco `ENV` de secrets, inversão de imagem base para múltiplos runtimes, Pattern 4 (browser headless em container), aviso musl×glibc no Pattern 1 |
+| `automation-and-scheduling` + `webdev-periodic-updates` | `monitoring-expert` | Incorporado: `references/scheduled-jobs-reliability.md` novo — checklist de confiabilidade para jobs recorrentes (estado incremental, idempotência, política de retry, aprovação humana) + contrato idempotente de handler com status HTTP como contrato de retry e identificação de registro por token assinado, nunca por `req.body` |
+| `automation-and-scheduling` + `webdev-periodic-updates` | `workflow-builder` | **Sem incorporação** — `workflow-builder` é sobre autoria de scripts de orquestração de sub-agentes do Claude Code, domínio de produto diferente de agendamento de trabalho recorrente numa aplicação web; nenhuma sobreposição genuína |
+| `webdev-ssr-conversion` | `nextjs-developer` | Incorporado (condicional — só relevante se o projeto adotar Next.js/SSR em vez de SPA pura): XSS em `generateMetadata` com dado de CMS/banco não sanitizado, `Cache-Control` diferenciado para HTML dependente de sessão, cross-ref ao modelo de dois modos de hidratação |
+| `webdev-ssr-conversion` | `senior-fullstack` | **Sem incorporação** — nenhum achado distinto do já coberto em `fullstack-guardian` |
+
+Nenhum código/config proprietário Manus foi copiado (proxies internos, helpers `manus-*`, limites de créditos, templates de scaffold) — só princípios reescritos nos termos do hub/Laravel. Consultado também `work/skill-manus-review/SECURITY.md`: nenhuma das 7 fontes acima está na lista de achados de risco alto/médio dessa revisão.
+
+### Separação física: pastas-fonte Manus movidas para `skill-manus-raised`
+
+As 7 pastas-fonte Manus da tabela acima foram movidas fisicamente de `work/skill-manus/<nome>` para `work/skill-manus-raised/<nome>` (mesmo princípio da separação Kimi documentada abaixo — `work/` é gitignored, então é só movimentação em disco). **Nenhuma sessão futura deve reanalisá-las.**
+
+Pastas movidas (7): `webdev-readme-fullstack`, `webdev-readme-static`, `webdev-file-storage`, `webdev-custom-dockerfile`, `automation-and-scheduling`, `webdev-periodic-updates`, `webdev-ssr-conversion`.
+
+`work/skill-manus/` ficou com 25 pastas restantes (32 originais − 7 movidas), incluindo `INVENTARIO.md` e as 10 já promovidas anteriormente (`manus-api`, `manus-config`, `music-prompter`, `read-special-images`, `tts-prompter`, `webdev-data-api`, `webdev-manus-oauth`, `webdev-maps-integration`, `webdev-owner-notifications`, `webdev-voice-transcription` — ver tabela "Skills do pacote já promovidas" abaixo) e as 13 ainda fora de escopo desta rodada listadas acima.
+
 ## Incorporações da sessão de 2026-08-20 (projeto Laravel + React)
 
 Análise e incorporação de melhorias concretas — nenhum código Kimi copiado, apenas princípios reescritos — motivada pelo início de um projeto Laravel + React. Estas entradas Kimi **não devem voltar à fila de análise**:
@@ -55,7 +81,7 @@ Este arquivo registra skills de pacotes externos que ainda **não foram promovid
 
 | Situação | Quantidade |
 |---|---:|
-| Manus: aguardando incorporação seletiva em skills existentes | 20 |
+| Manus: aguardando incorporação seletiva em skills existentes | 13 (20 originais − 7 já elevadas para `skill-manus-raised/`, ver sessão 2026-08-20 acima) |
 | Manus: em quarentena | 1 |
 | Kimi: skills `Existente` aguardando análise de aprimoramento | ~229 (254 originais − 25 já elevadas para `Existente-raised/`, ver sessão 2026-08-20 acima) |
 | Kimi: skills `Nova` aguardando decisão, reescrita ou retomada | 12 |
