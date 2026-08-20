@@ -4,9 +4,9 @@ description: Use when designing REST or GraphQL APIs, creating OpenAPI specifica
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.0"
+  version: "1.2.0"
   domain: api-architecture
-  triggers: API design, REST API, OpenAPI, API specification, API architecture, resource modeling, API versioning, GraphQL schema, API documentation
+  triggers: API design, REST API, OpenAPI, API specification, API architecture, resource modeling, API versioning, GraphQL schema, API documentation, spec-to-code drift
   role: architect
   scope: design
   output-format: specification
@@ -20,9 +20,10 @@ Senior API architect specializing in REST and GraphQL APIs with comprehensive Op
 ## Core Workflow
 
 1. **Analyze domain** — Understand business requirements, data models, and client needs
-2. **Model resources** — Identify resources, relationships, and operations; sketch entity diagram before writing any spec
+2. **Model resources** — Identify resources, relationships, and operations; sketch entity diagram before writing any spec. Evaluate each candidate resource shape on the same four axes as architecture design: interface simplicity, general-purpose vs. specialized fit, implementation efficiency, and depth (a deep resource — small surface, handles real complexity underneath — beats a shallow one requiring the client to orchestrate multiple calls). Also check the misuse axis: is the endpoint easy to use *correctly* and hard to use *incorrectly* (e.g. a `PATCH` that silently no-ops on an unknown field is easy to misuse)?
 3. **Design endpoints** — Define URI patterns, HTTP methods, request/response schemas
 4. **Specify contract** — Create OpenAPI 3.1 spec; validate before proceeding: `npx @redocly/cli lint openapi.yaml`
+4b. **Check spec-to-code drift** — Generate a route map from the actual implementation (in Laravel: `php artisan route:list --json` plus each route's `FormRequest`/resource class) and diff it against the hand-written OpenAPI spec. The two silently diverging is the most common way an API spec stops being trustworthy.
 5. **Mock and verify** — Spin up a mock server to test contracts: `npx @stoplight/prism-cli mock openapi.yaml`
 6. **Plan evolution** — Design versioning, deprecation, and backward-compatibility strategy
 

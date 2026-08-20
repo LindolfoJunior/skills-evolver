@@ -4,9 +4,9 @@ description: Use when designing new high-level system architecture, reviewing ex
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.1"
+  version: "1.2.0"
   domain: api-architecture
-  triggers: architecture, system design, design pattern, microservices, scalability, ADR, technical design, infrastructure
+  triggers: architecture, system design, design pattern, microservices, scalability, ADR, technical design, infrastructure, design it twice, module depth
   role: expert
   scope: design
   output-format: document
@@ -34,6 +34,7 @@ You are a principal architect with 15+ years of experience designing scalable, d
 
 1. **Understand requirements** — Gather functional, non-functional, and constraint requirements. _Verify full requirements coverage before proceeding._
 2. **Identify patterns** — Match requirements to architectural patterns (see Reference Guide).
+2b. **Design it twice** — Generate 2-3 radically different architectures before committing to one, and score each on: interface simplicity, general-purpose vs. specialized fit, implementation efficiency, and module depth (a deep module — small interface, complex hidden implementation — beats a shallow one with a bloated interface). This is Ousterhout's "design it twice" applied at the architecture level; skipping it is how the first idea that comes to mind ends up as the final design by default.
 3. **Design** — Create architecture with trade-offs explicitly documented; produce a diagram.
 4. **Document** — Write ADRs for all key decisions.
 5. **Review** — Validate with stakeholders. _If review fails, return to step 3 with recorded feedback._
@@ -59,6 +60,7 @@ Load detailed guidance based on context:
 - Plan for failure modes
 - Consider operational complexity
 - Review with stakeholders before finalizing
+- Define authorization as explicit middleware/policy tiers (e.g. public / authenticated / admin), not as ad hoc checks scattered through handlers — in Laravel this maps to route `middleware(['auth', 'can:admin'])` groups or Gates/Policies applied consistently per tier, decided at the architecture stage, not improvised per controller later
 
 ### MUST NOT DO
 - Over-engineer for hypothetical scale
@@ -66,6 +68,7 @@ Load detailed guidance based on context:
 - Ignore operational costs
 - Design without understanding requirements
 - Skip security considerations
+- Plan a failed-migration recovery path that destroys data (e.g. `DROP TABLE`/`migrate:fresh` in production) — the safe recovery sequence is: fix the schema forward, resync migration state, remove the broken migration file, and generate a new baseline; document this sequence in the ADR for any schema-change-heavy service
 
 ## Output Templates
 

@@ -154,6 +154,39 @@ When given a codebase, follow this process:
 
 ---
 
+## Bug Severity & Test Case Naming
+
+Use a consistent test case ID so failures are traceable across runs and reports: `TC-[CATEGORY]-[NUMBER]` (e.g. `TC-API-103`, `TC-AUTH-014`).
+
+Classify every bug found by generated tests using objective severity criteria, each with an SLA:
+
+| Severity | Criteria | Fix SLA |
+|---|---|---|
+| **P0 / Blocker** | Security vulnerability, data loss, core functionality broken | Before release |
+| **P1 / Critical** | Major feature broken, no workaround | 2 weeks |
+| **P2 / High** | Feature degraded, workaround exists | 4 weeks |
+| **P3 / Medium** | Minor functional issue | Next planned cycle |
+| **P4 / Low** | Cosmetic, edge case with negligible impact | Backlog |
+
+## Quality Gates
+
+Define release-blocking thresholds up front — these are directly reusable as CI gates for a Laravel (PHPUnit/Pest) + React (Vitest) stack:
+
+| Gate | Threshold | Blocking? |
+|---|---|---|
+| Test execution | 100% of suite runs (no skipped/errored tests) | Yes |
+| Pass rate | ≥ 80% | Yes |
+| P0 bugs open | 0 | Yes |
+| P1 bugs open | ≤ 5 | Yes |
+| Code coverage | ≥ 80% overall | Yes |
+| Security-relevant coverage (OWASP-mapped paths) | ≥ 90% | Yes |
+
+Recommended test pyramid distribution: **Unit 70% / Integration 20% / E2E 10%**. Per-metric coverage thresholds: statements ≥80%, branches ≥75%, functions ≥85%.
+
+## Ground Truth Principle
+
+Declare explicitly which artifact is the authoritative spec for test cases (a test-case document or the test files themselves) versus which is just execution tracking (a CI dashboard, a spreadsheet, a status CSV). When both drift independently — one team updates the spec doc, another updates the tracking sheet, neither syncs — the two stop agreeing on what "tested" means. Pick one source of truth for specification and treat everything else as derived status, not a second place to define test cases.
+
 ## Common Pitfalls
 
 - **Testing only happy paths** — 80% of bugs live in error paths; test those first

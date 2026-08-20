@@ -17,6 +17,17 @@ The user provides frontend requirements: a component, page, application, or inte
 - Sempre revisar contraste, logos, labels e badges no tema escuro usando tokens semânticos de texto (`ink`/`on-brand`), nunca presumindo que um token visual como `white` continua branco, e validar variantes como arquivos públicos reais.
 - Sempre calcular a reserva horizontal da topbar a partir da largura total e do deslocamento externo de controles da sidebar, porque considerar apenas o botão ainda deixa o título visualmente apertado.
 
+## Phase 0 — Decomposition for Large Sites (multi-page builds)
+
+For sites beyond a handful of pages, decompose before writing page code:
+
+1. **Designer pass**: write the Phase 2 design spec (`design.md`) FIRST — tokens, section inventory, typography, asset manifest — before any component exists.
+2. **Scaffold pass**: build the shared shell once — layout, Navbar, Footer, shared routing — and freeze it. Nothing downstream may edit these files without explicit sign-off.
+3. **Page passes**: build each page against the frozen shell and the design spec, independently of the others. Because the shell contract is fixed, pages don't collide or drift.
+4. **Merge & verify**: run Phase 5 verification across the assembled site, not per page — cross-page consistency (nav active-states, background rhythm, carousel pattern) only shows up once everything is together.
+
+This sequencing is what keeps the strongest generative site-building pipelines from the two failure modes of ad hoc page-by-page work: shared files getting edited inconsistently, and design decisions drifting page to page. Only the sequencing is portable — any specific tooling (worktrees, sandbox paths, external version managers) is implementation detail, not the principle.
+
 ## Phase 1 — Discovery (before any code)
 
 1. **Identify the entity and the audience.** For institutional/business sites, confirm WHO the organization is and WHO it serves before writing a single line of copy (e.g., an employers' union vs. a workers' union changes every word on the page). If ambiguous, ask — one question now saves a full rewrite later.
@@ -32,6 +43,7 @@ Write a short design document/spec FIRST, then implement against it. The spec mu
 - **Section inventory + background rhythm.** Define the ordered list of sections and their alternating background tokens (e.g., white/beige) in ONE data structure (array of sections with a background token). Reordering backgrounds = changing one line, never hunting colors across files.
 - **Typography pairing.** A distinctive display font + refined body font (see Aesthetics).
 - **Unified art direction for generated imagery.** Define ONE base photography-direction prompt (style, palette, lighting, mood) and derive every generated image from it. Team portraits share the same background and lighting. The site must look like it had one photographer, not a random stock mix.
+- **Asset manifest with concrete animation parameters.** List every generated/sourced image in one table (file, prompt, page, dimensions). For each animated section, specify exact parameters (duration, easing, delay, distance) instead of vague descriptions like "fade in" — vague direction produces inconsistent motion across sections built at different times.
 
 ## Phase 3 — Aesthetics
 
@@ -46,7 +58,7 @@ Before coding, understand the context and commit to a BOLD aesthetic direction:
 Focus on:
 - **Typography**: Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter; opt instead for distinctive choices that elevate the frontend's aesthetics; unexpected, characterful font choices. Pair a distinctive display font with a refined body font.
 - **Color & Theme**: Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
-- **Motion**: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise.
+- **Motion**: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise. Animate only GPU-cheap properties (`transform`, `opacity`) — animating `top`/`left`/`width`/`height` forces layout recalculation and drops frames. For high-frequency animation driven by scroll or drag, use `useMotionValue`/`useTransform` instead of `useState` — state-driven animation re-renders the component tree on every frame. Never mix a full animation engine (GSAP, Three.js) with Framer Motion in the same component tree; pick one per feature to avoid conflicting RAF loops.
 - **Spatial Composition**: Unexpected layouts. Asymmetry. Overlap. Diagonal flow. Grid-breaking elements. Generous negative space OR controlled density.
 - **Backgrounds & Visual Details**: Create atmosphere and depth rather than defaulting to solid colors. Add contextual effects and textures that match the overall aesthetic. Apply creative forms like gradient meshes, noise textures, geometric patterns, layered transparencies, dramatic shadows, decorative borders, custom cursors, and grain overlays.
 
@@ -63,6 +75,7 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 - **Section titles + subtitles left-aligned** by default on institutional sites (centered titles are the template smell).
 - **Section CTAs** ("Ver mais" / "Ver todas") live at the END of the section, with consistent label and placement across all sections that link to inner pages.
 - **Footer with column hierarchy**: the primary-action column (newsletter/contact) gets more width; link columns are narrow.
+- **Navbar positioning is a contract, not a per-page choice**: default to `sticky top-0 z-50`. If `fixed` is required (e.g. for scroll-triggered transparency effects), the compensating top padding must live in the shared Layout, not duplicated per page — otherwise pages get inconsistent spacing under the fixed bar the moment a new page is added.
 
 ### Reusable patterns (build once, use everywhere)
 - **One carousel component** for everything that rotates (testimonials, partners, associates, directors): responsive items-per-view, autoplay with configurable interval, pause on hover, infinite loop, visible navigation (arrows + page indicators, in the SAME pattern site-wide), clickable items, no edge blur that hurts readability, compact mobile variant.
@@ -77,9 +90,12 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 - **Header contrast guaranteed in EVERY state**: transparent-over-hero must have legible text there; solidify on scroll; inner pages always solid. Never white text over light background. Mobile menu button/panel must have a solid or blurred background readable over ANY section, including the hero.
 - **Routing survives reload and deep links**: refresh (including hard refresh) and direct URLs must keep the user on the same page/section — never bounce to home.
 - **Interactive cards navigate**: team cards → member detail page; news cards → article detail page; with "view all" listing pages.
+- **Layout contract is a single choice, never mixed**: the shared layout either renders `{children}` (composition) or `<Outlet/>` (React Router nesting) — pick one pattern for the whole app. Mixing them (Layout expects `<Outlet/>` but App.tsx passes `{children}`, or vice versa) renders a blank page with no build error — a silent-failure bug class that is easy to introduce and hard to spot.
 
 ### Implementation (React/Vite specifics)
 - **Assets are always imported as modules**, centralized in one file (e.g., `src/assets/siteAssets.ts`). NEVER hardcode public-root absolute paths (`/hero-bg.jpg`) for assets living in `src` — they silently vanish from the production build.
+- **`min-h-[100dvh]` over `h-screen`** for full-viewport sections — `h-screen` ignores mobile browser chrome and causes content to be clipped or to scroll unexpectedly.
+- **`import type` for type-only imports is mandatory**, not stylistic, when `verbatimModuleSyntax: true` is set (the modern Vite/TS default) — importing a type as a value fails the build, not just lint.
 - **Sane `.gitignore` at scaffold time**: node_modules/, dist/, caches, logs, .env, IDE/OS files.
 - **`npm run build` must pass** before any "done" claim — but build passing is necessary, not sufficient (see Phase 5).
 

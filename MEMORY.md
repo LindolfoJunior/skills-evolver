@@ -1,6 +1,29 @@
 # Memória — skills externas ainda não promovidas
 
-Atualizado em: 2026-08-20
+Atualizado em: 2026-08-20 (ver também "Incorporações da sessão de 2026-08-20" abaixo)
+
+## Incorporações da sessão de 2026-08-20 (projeto Laravel + React)
+
+Análise e incorporação de melhorias concretas — nenhum código Kimi copiado, apenas princípios reescritos — motivada pelo início de um projeto Laravel + React. Estas entradas Kimi **não devem voltar à fila de análise**:
+
+| Fonte Kimi | Destino no hub | Resultado |
+|---|---|---|
+| `webapp-building`, `webapp-building-swarm`, `vibecoding-webapp-swarm` | `frontend-design` | Incorporado: Fase 0 (decomposição para sites grandes), contrato Layout/routing, contrato Navbar, regras de performance de animação, manifesto de assets |
+| `design-system-builder`, `theme-kit` | `design-system` | Incorporado: extensão opcional de dark mode variant (`references/dark_mode_variants.md`), 10 presets de tema (`references/preset_themes.md`) |
+| `interface-design-lab` | `canvas-design` | Incorporado: exploração de 2-3 direções concorrentes antes de comprometer-se |
+| `ui-blueprint` | — | Sem incorporação: redundante com `design-system-builder`, mesma pipeline, nada de novo |
+| `backend-building`, `backend-building-swarm` | `architecture-designer` | Incorporado só o princípio (fontes sem licença, stack Kimi proprietário): "design it twice" com critérios de profundidade de módulo, camadas de autorização público/autenticado/admin, recuperação de migração sem `DROP TABLE` |
+| `route-to-openapi`/`api-doc-gen`, `api-shape-explorer` | `api-designer` | Incorporado: verificação de deriva spec↔código via `route:list`, critérios de profundidade/simplicidade aplicados a modelagem de recurso |
+| `database-inspector`/`database-scout`, `sql-insight`/`sql-tutor` | `database-optimizer` | Incorporado: checklist de 13 anti-padrões de SQL, limiar de 10x para estatísticas obsoletas, geração de ER diagram via introspecção, nota de conexão somente-leitura para tooling |
+| `code-safety-audit`/`code-vuln-audit`, `secure-code-review`/`web-security-audit` | `secure-code-guardian` | Incorporado: scanner de padrões de segredo + entropia, `unserialize()` inseguro em PHP, Audit Workflow (RED/YELLOW/GREEN, cobertura das 10 categorias), seções A04 Insecure Design e A10 SSRF |
+| `code-safety-audit`/`code-vuln-audit`, `secure-code-review`/`web-security-audit` | `ai-security` | **Sem incorporação** — conteúdo é segurança de app web genérica, fora do escopo real de `ai-security` (prompt injection, jailbreak, model inversion); confirmado e descartado deliberadamente |
+| `software-testing-guide`/`test-suite-architect` | `api-test-suite-builder` | Incorporado: convenção de severidade P0-P4 com SLA, Quality Gates com limiares objetivos, princípio de fonte única de verdade |
+| `split-test-evaluator` | — | Sem incorporação: é ferramenta de teste A/B estatístico, destino correto seria `ab-test-setup`, fora do escopo desta rodada |
+| `tdd-coach`/`test-driven-dev` | `tdd-guide` | Incorporado: anti-padrão horizontal slicing vs. tracer bullet, regra "mock só na fronteira", design de interface estilo SDK, critérios de deep module, checklist de refatoração pós-TDD, exemplo de verificação via interface, checklist por ciclo |
+| MariaDB (não era do lote Kimi/Manus, pedido direto do usuário) | `database-optimizer` | Incorporado: `references/mariadb-tuning.md` + seção "MariaDB vs MySQL" no SKILL.md |
+
+**Ainda pendente do lote arquitetura/API**: `cross-platform-adapter`, `ddd-glossary-gen`, `domain-glossary`, `vibecoding-general-swarm` (destino `architecture-designer`) não foram analisados nesta sessão — só `backend-building`/`backend-building-swarm` o foram. Seguem na fila "Existente aguardando análise" abaixo.
+
 
 Fontes analisadas:
 

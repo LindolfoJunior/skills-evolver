@@ -1,7 +1,7 @@
 ---
 name: design-system
 description: Captures the user's brand identity once via a 10-question onboarding wizard (primary/accent HEX + heading + body Google Fonts + design style editorial/technical/minimal/playful + default output directory + syntax theme + TOC behavior + optional logo/company), validates body-text and link contrast against WCAG 2.2 AA, derives 12 CSS custom properties in HSL space, and stores the result for every markdown-html converter to consume. Use before any markdown-html conversion. Triggers on first-run onboarding ("set up the brand", "configure markdown-html", "run onboarding"), on explicit reset ("reset the design system", "re-onboard"), and is checked by every converter via config_loader.py before rendering. Refuses to save if body-text contrast fails AA 4.5:1 or the output dir isn't writable. Precedence: project (./.markdown-html/) > global (~/.config/markdown-html/) > built-in defaults; MARKDOWN_HTML_NO_CONFIG=1 bypasses.
-version: 2.10.0
+version: 2.11.0
 author: Alireza Rezvani
 license: MIT
 tags: [design-system, brand-palette, wcag, onboarding, customization, markdown-html, css-variables, typography]
@@ -73,6 +73,14 @@ Once the user's brand is captured, `brand_palette_validator.derive_palette()` pr
 | `--md-link-hover` | Hover state | Link ± 6-8% luminance |
 | `--md-success` | OK / approved / passed | Green anchored, luminance-matched |
 | `--md-warn` | Caution / nit / TODO | Amber anchored, luminance-matched |
+
+## Theme Presets (fast-start shortcut)
+
+For a user without a defined brand, skip interactive onboarding and apply one of 10 ready-made presets (palette + font pairing + one-line use case) via chained `--set` flags — full table in `references/preset_themes.md`. Every preset still runs through `brand_palette_validator.validate()` on save; a preset is a starting point, not an exemption from the WCAG AA gate.
+
+## Optional Extension — Dark Mode Variant
+
+Layout palette stays single-mode per onboarding (see Non-goals below) — this does **not** add automatic light/dark switching to any converter. It documents how to derive a second, deliberately-chosen dark set of the same 12 tokens when a project explicitly wants one (e.g., a docs site with a manual toggle built outside this skill). See `references/dark_mode_variants.md` for the derivation rule — accent, link, and semantic tokens must be re-walked against the new dark background, never reused from the light-mode values.
 
 ## Forcing-question library (Matt Pocock grill-with-docs pattern)
 

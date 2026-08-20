@@ -38,6 +38,68 @@ Test-driven development skill for generating tests, analyzing coverage, and guid
 
 ---
 
+## Anti-Pattern: Horizontal Slicing
+
+Never treat RED as "write all the tests" and GREEN as "write all the implementation." That's horizontal slicing, and it produces tests that verify *imagined* behavior, check the *shape* of data instead of observable behavior, and stay insensitive to real regressions because they were never driven by an actual failing run.
+
+```
+Horizontal slicing (wrong):
+  RED:     write test 1, test 2, test 3, ... test N   (nothing runs yet)
+  GREEN:   implement everything at once to pass all N
+
+Tracer bullet / vertical slicing (correct):
+  RED → GREEN → REFACTOR   (test 1, informed by nothing but the spec)
+  RED → GREEN → REFACTOR   (test 2, informed by what test 1's cycle taught you)
+  RED → GREEN → REFACTOR   (test 3, ...)
+```
+
+Each cycle should be informed by what the previous one revealed — a test written in isolation from any implementation feedback is a guess, not a specification.
+
+## When to Mock
+
+Mock only at the system boundary. Concretely:
+
+**Mock:**
+- External APIs (payment providers, email/SMS, third-party integrations)
+- The database — sometimes; prefer a real test database (Laravel: `RefreshDatabase` + factories) over mocking the ORM
+- Time and randomness (`now()`, UUID generation) when the test asserts on their output
+- The filesystem — sometimes, when I/O speed or side effects matter
+
+**Never mock:**
+- Your own classes/modules
+- Internal collaborators you control
+- Anything whose behavior you're actually trying to verify
+
+Mocking internal collaborators is the single most common over-mocking mistake — it's common to see Laravel tests mock an internal Service or Model instead of exercising it against a real (test) database via factories, which defeats the point of the test.
+
+### Designing for Mockability (SDK-Style Interfaces)
+
+Instead of one generic fetch function with conditional logic buried inside the mock setup, expose one function per external operation — each independently mockable, with no branching inside the test's mock configuration:
+
+```typescript
+// Avoid: one generic client, mock has to branch on args
+mockFetch.mockImplementation((url) => {
+  if (url.includes('/users')) return mockUserResponse;
+  if (url.includes('/orders')) return mockOrderResponse;
+});
+
+// Prefer: one function per operation, each mocked independently
+const api = {
+  getUser: (id: string) => Promise<User>,
+  getOrders: (userId: string) => Promise<Order[]>,
+  createOrder: (data: OrderInput) => Promise<Order>,
+};
+jest.spyOn(api, 'getUser').mockResolvedValue(fakeUser);
+```
+
+## Interface Design for Testability
+
+When planning what to test (Spec-First Workflow, step 1), design the interface for testability up front using three criteria:
+
+1. **Dependencies via parameters, not created internally** — inject collaborators (constructor/function parameter) instead of instantiating them inside the unit under test; this is what makes mocking possible without reaching into internals.
+2. **Return results instead of producing side effects** — a function that returns a value is trivial to assert on; a function whose only observable effect is a side effect (a write, a mutation) forces the test to inspect state indirectly.
+3. **Small surface area** — fewer public methods means fewer things to test; fewer parameters means simpler setup per test. A module with a small interface hiding real complexity (a *deep* module) is easier to test thoroughly than a shallow one with a sprawling interface.
+
 ## Examples
 
 ### Test Generation — Input → Output (Pytest)
@@ -184,6 +246,18 @@ Each acceptance criterion in a spec maps to at least one test:
 
 ### TypeScript / Jest
 
+Verify through the public interface, never by reaching into storage directly:
+
+```typescript
+// Bad — couples the test to storage implementation, breaks on any schema change
+const row = await db.query("SELECT * FROM users WHERE name = ?", [name]);
+expect(row.email).toBe("alice@example.com");
+
+// Good — verifies through the same interface the application actually uses
+const user = await getUser(userId);
+expect(user.email).toBe("alice@example.com");
+```
+
 ```typescript
 // test/cart.test.ts
 describe("Cart", () => {
@@ -303,6 +377,15 @@ When generating tests autonomously, follow these rules to decide when to stop an
 - **Pure functions** — deterministic input/output with no side effects
 - **Existing test patterns** — the codebase already has similar tests to follow
 
+### Per-Cycle Checklist
+
+Before moving to the next test, confirm the one just written:
+
+- [ ] Describes behavior, not implementation
+- [ ] Uses only the public interface
+- [ ] Survives an internal refactor (would still pass if the implementation changed but behavior didn't)
+- [ ] Implementation is minimal for the current test — nothing speculative was added
+
 ---
 
 ## Property-Based Testing
@@ -372,6 +455,20 @@ Mutation testing modifies your production code (creates "mutants") and checks wh
 - **Quantifiable quality metric** — mutation score (% mutants killed) is a stronger signal than coverage %
 
 **Recommendation:** Run mutation testing on critical paths (auth, payments, data processing) even if overall coverage is high. Target 85%+ mutation score on P0 modules.
+
+---
+
+## Refactor Candidates Checklist
+
+After the tests go green, scan the new code for these before moving to the next cycle:
+
+| Smell | Refactor |
+|---|---|
+| Duplication | Extract a function/class |
+| Long methods | Break into private helpers, keeping the public interface (and its tests) unchanged |
+| Shallow modules | Combine with a neighbor or deepen the implementation behind a smaller interface |
+| Feature envy (a method mostly uses another object's data) | Move the logic to where the data lives |
+| Primitive obsession (raw strings/numbers standing in for a concept) | Introduce a value object |
 
 ---
 

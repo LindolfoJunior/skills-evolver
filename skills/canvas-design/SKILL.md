@@ -32,6 +32,8 @@ The philosophy must emphasize: Visual expression. Spatial communication. Artisti
 
 ### HOW TO GENERATE A VISUAL PHILOSOPHY
 
+**For ambiguous or high-stakes commissions, explore before committing**: sketch 2-3 competing movement directions under deliberately different constraints (e.g. one maximalist, one restrained, one material-driven) and compare them on named axes (emotional register, craft signature, memorability) before picking one to develop fully. For a clear, low-ambiguity brief, naming one movement directly is fine — reserve the exploration step for when the brief leaves real room for interpretation.
+
 **Name the movement** (1-2 words): "Brutalist Joy" / "Chromatic Silence" / "Metabolist Dreams"
 
 **Articulate the philosophy** (4-6 paragraphs - concise but complete):
