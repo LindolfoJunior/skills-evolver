@@ -142,6 +142,58 @@ useEffect(() => {
 }, []);
 ```
 
+## Pitfall: Unstable Query Input Causes Infinite Refetch Loop
+
+Passing a freshly-created object, array, or `Date` as a data-fetching hook's input creates a new reference every render — TanStack Query/SWR treat that as "the input changed" and refetch, which re-renders, which creates a new reference again:
+
+```tsx
+// Bad: new Date() is a new reference every render → infinite refetch
+function Orders() {
+  const { data } = useQuery({
+    queryKey: ['orders', new Date()],
+    queryFn: () => fetchOrders(new Date()),
+  });
+}
+
+// Good: stabilize the reference
+function Orders() {
+  const [today] = useState(() => new Date());
+  const { data } = useQuery({
+    queryKey: ['orders', today],
+    queryFn: () => fetchOrders(today),
+  });
+}
+```
+
+Same fix applies to any object/array literal built inline in a query key or dependency array — wrap it in `useState(() => ...)` or `useMemo` to give it a stable identity.
+
+## Hydration-Safe Browser State
+
+A value read from `localStorage`/`window`/theme that differs between server and first client render causes a hydration mismatch — but React 19 handles the two kinds of mismatch differently, and only one of them self-heals:
+
+- **Text/structure mismatch** (children differ): React logs a recoverable error and discards the server-rendered subtree, using the client value — visible flicker, but it corrects itself.
+- **Attribute-value mismatch** (`className`, `href`, `style`, any DOM attribute): React **keeps the server-rendered value**, never corrects it — not on this render, not on the next. It logs only in development; in production it is completely silent, and the wrong value stays stuck for every affected user.
+
+```tsx
+// Bad: a ternary based on typeof window inside JSX only "self-heals" for text,
+// not for an attribute like className — the mismatch can persist silently in prod
+function ThemedDiv() {
+  const isDark = typeof window !== 'undefined' && localStorage.getItem('theme') === 'dark';
+  return <div className={isDark ? 'dark' : 'light'}>...</div>; // className mismatch never corrects
+}
+
+// Good: render the safe default on server AND first client render; switch only in an effect
+function ThemedDiv() {
+  const [isDark, setIsDark] = useState(false); // matches server default
+  useEffect(() => {
+    setIsDark(localStorage.getItem('theme') === 'dark');
+  }, []);
+  return <div className={isDark ? 'dark' : 'light'}>...</div>;
+}
+```
+
+This matters even without full SSR — Inertia.js (common in a Laravel + React stack) also does a first client render that must match the server-provided markup.
+
 ## Quick Reference
 
 | Hook | Purpose |

@@ -193,6 +193,22 @@ async function processOrder(orderId: string) {
 }
 ```
 
+## Authorization Tiers
+
+Define role-gated access as named, composable middleware/policy tiers — never as `if (user.role === 'admin')` checks scattered through individual handlers:
+
+```typescript
+// Named tiers, applied at route registration, not inside handler bodies
+const publicRoute = baseProcedure;
+const authedRoute = baseProcedure.use(requireAuth);
+const adminRoute = authedRoute.use(({ ctx, next }) => {
+  if (ctx.user.role !== 'admin') throw new ForbiddenError();
+  return next();
+});
+```
+
+Laravel equivalent: named Gates/Policies applied as route middleware groups, decided once at the architecture/routing stage — `Route::middleware(['auth', 'can:admin'])->group(...)` — not `if ($user->role !== 'admin')` inline in individual controller methods.
+
 ## Docker & Deployment
 
 ### Multi-stage Dockerfile

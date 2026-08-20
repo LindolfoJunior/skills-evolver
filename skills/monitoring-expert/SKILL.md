@@ -4,7 +4,7 @@ description: Configures monitoring systems, implements structured logging pipeli
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.0"
+  version: "1.2.0"
   domain: devops
   triggers: monitoring, observability, logging, metrics, tracing, alerting, Prometheus, Grafana, DataDog, APM, performance testing, load testing, profiling, capacity planning, bottleneck
   role: specialist
@@ -158,6 +158,7 @@ Load detailed guidance based on context:
 | Performance Testing | `references/performance-testing.md` | Load testing, k6, Artillery, benchmarks |
 | Profiling | `references/application-profiling.md` | CPU/memory profiling, bottlenecks |
 | Capacity Planning | `references/capacity-planning.md` | Scaling, forecasting, budgets |
+| Scheduled Jobs | `references/scheduled-jobs-reliability.md` | Cron/queue reliability, idempotency, retry contracts |
 
 ## Constraints
 

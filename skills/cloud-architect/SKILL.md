@@ -4,7 +4,7 @@ description: Designs cloud architectures, creates migration plans, generates cos
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.0"
+  version: "1.2.0"
   domain: infrastructure
   triggers: AWS, Azure, GCP, Google Cloud, cloud migration, cloud architecture, multi-cloud, cloud cost, Well-Architected, landing zone, cloud security, disaster recovery, cloud native, serverless architecture
   role: architect
@@ -60,6 +60,7 @@ Load detailed guidance based on context:
 | GCP Services | `references/gcp.md` | Compute Engine, Cloud Storage, Cloud Functions, BigQuery |
 | Multi-Cloud | `references/multi-cloud.md` | Abstraction layers, portability, vendor lock-in mitigation |
 | Cost Optimization | `references/cost.md` | Reserved instances, spot, right-sizing, FinOps practices |
+| Object Storage | `references/storage.md` | Upload/delete lifecycle, soft delete, retention |
 
 ## Constraints
 

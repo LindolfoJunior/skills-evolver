@@ -59,6 +59,18 @@ Focus on:
 - **Typography**: Choose fonts that are beautiful, unique, and interesting. Avoid generic fonts like Arial and Inter; opt instead for distinctive choices that elevate the frontend's aesthetics; unexpected, characterful font choices. Pair a distinctive display font with a refined body font.
 - **Color & Theme**: Commit to a cohesive aesthetic. Use CSS variables for consistency. Dominant colors with sharp accents outperform timid, evenly-distributed palettes.
 - **Motion**: Use animations for effects and micro-interactions. Prioritize CSS-only solutions for HTML. Use Motion library for React when available. Focus on high-impact moments: one well-orchestrated page load with staggered reveals (animation-delay) creates more delight than scattered micro-interactions. Use scroll-triggering and hover states that surprise. Animate only GPU-cheap properties (`transform`, `opacity`) — animating `top`/`left`/`width`/`height` forces layout recalculation and drops frames. For high-frequency animation driven by scroll or drag, use `useMotionValue`/`useTransform` instead of `useState` — state-driven animation re-renders the component tree on every frame. Never mix a full animation engine (GSAP, Three.js) with Framer Motion in the same component tree; pick one per feature to avoid conflicting RAF loops.
+
+  **Timing & easing reference** — pick from this table instead of guessing a duration:
+
+  | Interaction | Duration | Easing |
+  |---|---|---|
+  | Button hover/press | 100–160ms | `--ease-out: cubic-bezier(0.23, 1, 0.32, 1)` |
+  | Tooltip | 125–200ms | `--ease-out` |
+  | Dropdown/popover | 150–250ms | `--ease-out` |
+  | Modal/drawer | 200–500ms | `--ease-out` on enter |
+  | Any UI animation | 300ms hard ceiling | never `ease-in` alone — reads as sluggish |
+
+  Move/morph transitions use `--ease-in-out: cubic-bezier(0.77, 0, 0.175, 1)`. Never animate an entrance from `scale(0)` — start from `scale(0.95)` + `opacity: 0`. A popover/dropdown should visually originate from its trigger (`transform-origin` set to the trigger point); a centered modal is the deliberate exception. Prefer CSS `transition` over `@keyframes` for anything driven by dynamic state — a `transition` can reverse mid-flight if the state flips back, while a `@keyframes` animation restarts from zero. Deliberate/high-stakes actions (hold-to-confirm) can break the ceiling on purpose with asymmetric timing — slow, linear press (~2s) but fast cancel (~200ms ease-out) — the asymmetry itself communicates "this is serious, backing out is easy." Gate all non-essential motion behind `@media (prefers-reduced-motion: no-preference)`.
 - **Spatial Composition**: Unexpected layouts. Asymmetry. Overlap. Diagonal flow. Grid-breaking elements. Generous negative space OR controlled density.
 - **Backgrounds & Visual Details**: Create atmosphere and depth rather than defaulting to solid colors. Add contextual effects and textures that match the overall aesthetic. Apply creative forms like gradient meshes, noise textures, geometric patterns, layered transparencies, dramatic shadows, decorative borders, custom cursors, and grain overlays.
 
@@ -85,6 +97,7 @@ Interpret creatively and make unexpected choices that feel genuinely designed fo
 - **Images never distort**: every content image gets fixed `aspect-ratio` + `object-fit: cover` + appropriate `object-position` (top-center for portraits). Featured/card images fill the card entirely (no whitespace); use gradient overlays for text legibility.
 - **Brand logos in original color** — no grayscale filters by default. No redundant name text below a logo that already carries the brand. Consistent inner padding (~10px) inside logo cards.
 - **Long text controlled**: `line-clamp` on cards, items-per-view by breakpoint, compact mobile typography.
+- **SVG section dividers (waves/angles) never leak the previous section's background**: use two explicit variants (`position="top"` and `position="bottom"`), place them in normal document flow with a negative margin to overlap — never `position: absolute` inside `overflow: hidden`, which is what lets the wrong background peek through at the seam. The divider's fill color must match the section it flows INTO, not the one it's leaving. Mirroring with `rotate-180` also flips which side gets which color — verify the result, don't assume the flip is purely geometric.
 
 ### State & behavior (bug classes to prevent by design)
 - **Header contrast guaranteed in EVERY state**: transparent-over-hero must have legible text there; solidify on scroll; inner pages always solid. Never white text over light background. Mobile menu button/panel must have a solid or blurred background readable over ANY section, including the hero.

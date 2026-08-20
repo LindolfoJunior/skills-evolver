@@ -3,7 +3,7 @@ name: "docker-development"
 description: "Docker and container development agent skill and plugin for Dockerfile optimization, docker-compose orchestration, multi-stage builds, and container security hardening. Use when: user wants to optimize a Dockerfile, create or improve docker-compose configurations, implement multi-stage builds, audit container security, reduce image size, or follow container best practices. Covers build performance, layer caching, secret management, and production-ready container patterns."
 license: MIT
 metadata:
-  version: 1.0.0
+  version: 1.1.0
   author: Alireza Rezvani
   category: engineering
   updated: 2026-03-16
@@ -76,7 +76,13 @@ If the user has a Dockerfile or wants to containerize something → this skill a
    ├── COPY dependency files before source code (package.json, requirements.txt, go.mod)
    ├── Install deps in a separate layer from code copy
    ├── Use BuildKit cache mounts: --mount=type=cache,target=/root/.cache
-   └── Avoid COPY . . before dependency installation
+   ├── Avoid COPY . . before dependency installation
+   └── On managed CI builders, assume a COLD cache per stage: many hosted builders only
+       restore cache for the FINAL image layers, not intermediate build stages — a
+       multi-stage build's builder stage often recompiles from scratch on every run
+       unless the CI is explicitly configured with registry/layer cache (e.g. GitHub
+       Actions cache backend, BuildKit --cache-from/--cache-to). Don't assume
+       --mount=type=cache persists between CI runs without checking.
 
    MULTI-STAGE BUILDS
    ├── Stage 1: build (full SDK, build tools, dev deps)
@@ -146,7 +152,7 @@ If the user has a Dockerfile or wants to containerize something → this skill a
    |-------|----------|-----|
    | Running as root | Critical | Add `USER nonroot` after creating user |
    | Using :latest tag | High | Pin to specific version |
-   | Secrets in ENV/ARG | Critical | Use BuildKit secrets: `--mount=type=secret` |
+   | Secrets in ENV/ARG | Critical | Use BuildKit secrets: `--mount=type=secret` — beyond the leak risk, an `ENV` block placed near `FROM` (common on PaaS platforms that auto-inject env vars into the Dockerfile) invalidates the cache for **every layer below it**, including `apt-get`/`apk` installs, on every secret rotation. `--mount=type=secret` avoids both the leak and the cache invalidation, since it never persists into a layer. |
    | COPY with broad glob | Medium | Use specific paths, add .dockerignore |
    | Unnecessary EXPOSE | Low | Only expose ports the app uses |
    | No HEALTHCHECK | Medium | Add HEALTHCHECK with appropriate interval |
@@ -256,6 +262,37 @@ USER nonroot:nonroot
 ENTRYPOINT ["/server"]
 ```
 
+> ⚠️ **musl vs glibc mismatch**: a binary built on an Alpine (musl) builder can crash on a glibc-based runtime image (`debian`/`*-slim`) and vice versa — mismatched libc is a silent runtime crash, not a build error. `CGO_ENABLED=0` (Go) or the musl target (Rust) produces a fully static binary that works on either; otherwise, match builder and runtime libc explicitly (e.g. `golang:1.24` builder → `gcr.io/distroless/base-debian12` runtime, both glibc).
+
+### Pattern 4: Headless Browser (Puppeteer/Playwright)
+
+```dockerfile
+FROM node:20-slim
+RUN apt-get update && apt-get install -y chromium \
+    && rm -rf /var/lib/apt/lists/*
+ENV PUPPETEER_SKIP_DOWNLOAD=true \
+    PUPPETEER_EXECUTABLE_PATH=/usr/bin/chromium
+WORKDIR /app
+COPY . .
+RUN npm ci --production
+CMD ["node", "server.js"]
+```
+
+```typescript
+// Launch flags required because the container runs as root by default —
+// Chromium's sandbox needs a non-root user or SUID sandbox binary, neither
+// of which is available in a typical container; /dev/shm is also usually
+// too small (default 64MB) inside a container.
+const browser = await puppeteer.launch({
+  executablePath: process.env.PUPPETEER_EXECUTABLE_PATH,
+  args: ['--no-sandbox', '--disable-setuid-sandbox', '--disable-dev-shm-usage'],
+});
+// Reuse ONE browser instance across requests — each Chromium process costs
+// hundreds of MB; launching a fresh one per request exhausts container memory fast.
+```
+
+Install Chromium via the OS package manager, not the npm package's postinstall downloader — many CI/package-manager configs disable postinstall scripts by default, which silently breaks the download and produces a confusing "executable not found" error at runtime instead of at build time.
+
 ### Pattern 2: Node.js / TypeScript
 
 ```dockerfile
@@ -319,6 +356,15 @@ Is it a compiled binary (Go, Rust, C)?
     └── Need specific OS packages?
         ├── Many → debian-slim
         └── Few → alpine + apk add
+
+Need MULTIPLE runtimes in one image (e.g. Node + Java)?
+└── Base = whichever runtime is hardest to install cleanly; layer the others
+    on top via their official install script — the reverse order tends to be
+    more fragile (e.g. installing Java on top of a Node base fights the base
+    image's package layout more than installing Node on top of a JRE base via
+    NodeSource's script). Example: `FROM eclipse-temurin:21-jre` + `apt-get
+    install curl` + NodeSource script to add Node, rather than starting from
+    a Node image and bolting on a JDK.
 ```
 
 ---

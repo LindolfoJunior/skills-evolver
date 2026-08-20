@@ -4,9 +4,9 @@ description: "Use when building Next.js 14+ applications with App Router, server
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.0"
+  version: "1.2.0"
   domain: frontend
-  triggers: Next.js, Next.js 14, App Router, Server Components, Server Actions, React Server Components, Next.js deployment, Vercel, Next.js performance
+  triggers: Next.js, Next.js 14, App Router, Server Components, Server Actions, React Server Components, Next.js deployment, Vercel, Next.js performance, hydration mismatch, generateMetadata XSS
   role: specialist
   scope: implementation
   output-format: code
@@ -52,6 +52,8 @@ Load detailed guidance based on context:
 - Convert components to Client Components just to access data — fetch server-side first
 - Skip `loading.tsx`/`error.tsx` boundaries on async route segments
 - Deploy without running `next build` to confirm zero errors
+- Treat CMS/database-sourced strings as safe inside `generateMetadata` — a title/description pulled from the database and interpolated into `<meta>`/`<title>` (or, worse, into a JSON-LD `dangerouslySetInnerHTML` block) is a stored-XSS vector if unsanitized; the Metadata API's own object-based fields are escaped by Next.js, but anything routed through `dangerouslySetInnerHTML` is not
+- Serve session-dependent HTML with a shared/public cache policy — default responses that embed per-user state (via `ctx.user`, cookies, or auth headers) to `no-cache`; only relax to a shared cache after confirming the route has zero per-user data, and always pair a shared cache with `Vary: Cookie` (or the equivalent header) so a CDN can't serve one user's authenticated page to another
 
 ## Code Examples
 
@@ -128,6 +130,13 @@ export async function generateMetadata(
   }
 }
 ```
+
+## Hydration Mismatch: Two Different Failure Modes
+
+React 19 handles a server/client mismatch differently depending on what mismatches:
+
+- **Text/structure mismatch**: logged as a recoverable error, client value wins, self-heals (with a flicker).
+- **Attribute-value mismatch** (`className`, `href`, `style`): the server-rendered value is kept and **never corrected** — silent in production, permanently wrong for that render. Any Server/Client Component boundary that derives an attribute from browser-only state (theme, `localStorage`) needs the safe-default-then-`useEffect` pattern, not a plain conditional — see `react-expert`'s `references/hooks-patterns.md` for the full pattern, which applies identically here.
 
 ## Output Templates
 

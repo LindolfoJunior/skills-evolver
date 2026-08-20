@@ -4,9 +4,9 @@ description: Use when building React 18+ applications in .jsx or .tsx files, Nex
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
-  version: "1.1.0"
+  version: "1.2.0"
   domain: frontend
-  triggers: React, JSX, hooks, useState, useEffect, useContext, Server Components, React 19, Suspense, TanStack Query, Redux, Zustand, component, frontend
+  triggers: React, JSX, hooks, useState, useEffect, useContext, Server Components, React 19, Suspense, TanStack Query, Redux, Zustand, component, frontend, hydration mismatch, infinite refetch loop
   role: specialist
   scope: implementation
   output-format: code
@@ -117,6 +117,12 @@ function useWindowWidth(): number {
   return width;
 }
 ```
+
+## Common Library Gotchas (Radix/shadcn, routing)
+
+- `<Select.Item>` (Radix/shadcn) must never have `value=""` or `undefined` — it silently breaks the component's internal state tracking. Use a sentinel string (`"none"`) and translate it back to `null`/`undefined` in the change handler instead.
+- Never nest an `<a>` inside a router `<Link>` — the `Link` component already renders the anchor; nesting produces invalid HTML and double-navigation bugs.
+- Pick one toast library per project (`sonner` is a common default) — mixing it with `react-toastify` or `@radix-ui/react-toast` in the same app produces duplicate/conflicting toast stacks.
 
 ## Constraints
 

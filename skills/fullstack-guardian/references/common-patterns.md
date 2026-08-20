@@ -122,6 +122,37 @@ function UserForm({ onSubmit }: Props) {
 }
 ```
 
+## Timestamps & Timezones
+
+Persist every business timestamp as UTC (Unix ms or `TIMESTAMP` with UTC storage) and convert to the viewer's local timezone **only at display time**, in the frontend component — never store a local-time string, and never do timezone math on the backend for display purposes.
+
+```typescript
+// Backend: always store/compute in UTC
+const createdAt = new Date().toISOString(); // UTC, unambiguous
+
+// Frontend: convert only where displayed
+function DisplayDate({ utcTimestamp }: { utcTimestamp: string }) {
+  return <span>{new Date(utcTimestamp).toLocaleString()}</span>; // local at render time
+}
+```
+
+In Laravel: `Carbon::now()` already stores UTC by default when `config('app.timezone')` is `UTC` (the framework default) — never override it to a local zone for storage; apply `->setTimezone($userTimezone)` only when formatting for a response or view.
+
+## File Upload: Reference, Never Blob
+
+Never create a `BLOB`/`BYTEA` column to hold file content. Store the file in object storage (S3, GCS, or a Laravel `Storage` disk) and keep only the reference — `url` + `storage_key` — in the table:
+
+```typescript
+// Bad: file bytes in the database
+// CREATE TABLE documents (id, content BLOB, ...)
+
+// Good: object storage holds bytes, DB holds the reference
+const { key, url } = await storage.put(file); // e.g. S3/GCS/Laravel Storage
+await db.documents.insert({ userId, storageKey: key, url, fileName: file.name });
+```
+
+Laravel: `$path = $request->file('document')->store('documents', 's3'); Document::create(['storage_key' => $path, ...]);` — the migration for `documents` never gets a `BLOB` column.
+
 ## Quick Reference
 
 | Pattern | Frontend | Backend |
@@ -131,4 +162,4 @@ function UserForm({ onSubmit }: Props) {
 | Update | PATCH + optimistic | Validate + update |
 | Delete | DELETE + confirm | Soft delete |
 | Auth | Token storage | JWT middleware |
-| Upload | FormData | Multer/streaming |
+| Upload | FormData | Multer/streaming; store as reference, never BLOB |
