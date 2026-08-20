@@ -24,6 +24,21 @@ Análise e incorporação de melhorias concretas — nenhum código Kimi copiado
 
 **Ainda pendente do lote arquitetura/API**: `cross-platform-adapter`, `ddd-glossary-gen`, `domain-glossary`, `vibecoding-general-swarm` (destino `architecture-designer`) não foram analisados nesta sessão — só `backend-building`/`backend-building-swarm` o foram. Seguem na fila "Existente aguardando análise" abaixo.
 
+### Separação física: pastas-fonte movidas para `Existente-raised`
+
+As 25 pastas-fonte Kimi listadas na tabela acima (as que tiveram decisão tomada — incorporadas ou explicitamente descartadas com motivo registrado) foram movidas fisicamente de:
+
+`work/skills-do-sandbox-separated/Existente/skills/<nome>`
+
+para:
+
+`work/skills-do-sandbox-separated/Existente-raised/skills/<nome>`
+
+Isso separa fisicamente o que já foi "elevado" (raised) — analisado e cuja decisão (incorporar ou descartar) já está registrada e aplicada no hub — do que ainda está na fila de análise em `Existente/skills/`. **Nenhuma sessão futura deve reanalisar o conteúdo de `Existente-raised/`**; se precisar consultar o que foi extraído de uma dessas pastas, a tabela acima e o histórico de commits do hub (`git log --oneline -- skills/`) são a referência.
+
+Pastas movidas (25): `webapp-building`, `webapp-building-swarm`, `vibecoding-webapp-swarm`, `design-system-builder`, `theme-kit`, `interface-design-lab`, `ui-blueprint`, `backend-building`, `backend-building-swarm`, `route-to-openapi`, `api-doc-gen`, `api-shape-explorer`, `database-inspector`, `database-scout`, `sql-insight`, `sql-tutor`, `code-safety-audit`, `code-vuln-audit`, `secure-code-review`, `web-security-audit`, `software-testing-guide`, `split-test-evaluator`, `test-suite-architect`, `tdd-coach`, `test-driven-dev`.
+
+`Existente/skills/` ficou com 217 pastas de topo ainda aguardando análise (era ~242 antes da separação, contando também as 25 acima).
 
 Fontes analisadas:
 
@@ -42,11 +57,13 @@ Este arquivo registra skills de pacotes externos que ainda **não foram promovid
 |---|---:|
 | Manus: aguardando incorporação seletiva em skills existentes | 20 |
 | Manus: em quarentena | 1 |
-| Kimi: skills `Existente` aguardando análise de aprimoramento | 254 |
+| Kimi: skills `Existente` aguardando análise de aprimoramento | ~229 (254 originais − 25 já elevadas para `Existente-raised/`, ver sessão 2026-08-20 acima) |
 | Kimi: skills `Nova` aguardando decisão, reescrita ou retomada | 12 |
 | Kimi: específicas do produto/runtime, reservadas para terceiro momento | 6 |
-| **Total Kimi ainda pendente** | **272** |
-| **Total geral ainda pendente** | **293** |
+| **Total Kimi ainda pendente** | **~247** |
+| **Total geral ainda pendente** | **~268** |
+
+> Os números originais (254/272/293) e a reconciliação de 354 abaixo são o snapshot histórico anterior à sessão de 2026-08-20. As 25 pastas movidas para `Existente-raised/` (seção acima) saíram da fila ativa — a tabela de reconciliação abaixo não foi reescrita retroativamente para não arriscar erro aritmético, mas essas 25 entradas nela listadas já estão resolvidas.
 
 # Skills Kimi ainda não promovidas
 
