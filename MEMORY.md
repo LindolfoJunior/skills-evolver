@@ -1,18 +1,187 @@
-# Memória — skills Manus ainda não promovidas
+# Memória — skills externas ainda não promovidas
 
 Atualizado em: 2026-08-20
 
-Fonte analisada: `work/skill-manus/`
+Fontes analisadas:
 
-Este arquivo registra as skills do pacote Manus que ainda **não foram promovidas como pastas próprias** para `skills/`. As skills abaixo não devem ser copiadas diretamente: vinte têm sobreposição com capacidades existentes e devem ser usadas como fonte de aprimoramento; uma permanece em quarentena.
+- `work/skill-manus/`
+- `work/skills-do-sandbox/`
+- `work/skills-do-sandbox-stage/`
+- `work/skills-do-sandbox-separated/`
+
+Este arquivo registra skills de pacotes externos que ainda **não foram promovidas como pastas próprias** para `skills/`. As skills abaixo não devem ser copiadas diretamente: algumas têm sobreposição com capacidades existentes e devem ser usadas como fonte de aprimoramento; outras são específicas de uma ferramenta/runtime e devem ficar separadas para decisão posterior.
+
+> **Contexto recuperado:** todo o pacote `work/skills-do-sandbox*` é originário do Kimi. A pasta `work/skills-do-sandbox-separated/Kimi/` contém somente as seis skills classificadas como **específicas do produto/runtime Kimi**; ela não representa o universo total das skills do Kimi.
 
 ## Resumo
 
 | Situação | Quantidade |
 |---|---:|
-| Aguardando incorporação seletiva em skills existentes | 20 |
-| Em quarentena | 1 |
-| Total ainda não promovido | 21 |
+| Manus: aguardando incorporação seletiva em skills existentes | 20 |
+| Manus: em quarentena | 1 |
+| Kimi: skills `Existente` aguardando análise de aprimoramento | 254 |
+| Kimi: skills `Nova` aguardando decisão, reescrita ou retomada | 12 |
+| Kimi: específicas do produto/runtime, reservadas para terceiro momento | 6 |
+| **Total Kimi ainda pendente** | **272** |
+| **Total geral ainda pendente** | **293** |
+
+# Skills Kimi ainda não promovidas
+
+Fontes analisadas: todo o conjunto `work/skills-do-sandbox*`.
+
+## Reconciliação das 354 skills do pacote Kimi
+
+| Situação | Entradas-fonte | Resultado |
+|---|---:|---|
+| Incorporadas ao hub | 80 | Consolidadas nas skills `localization-toolkit`, `citation-toolkit` e `gitlab-cli` |
+| Duplicidades internas encerradas sem promoção própria | 2 | `speech-synthesis` absorvida pela análise de `edge-tts`; `sunlight-analysis` absorvida pela análise de `sun-path` |
+| `Existente` aguardando análise de aprimoramento | 254 | Comparar com a skill correspondente do hub e propor melhorias técnicas e de segurança |
+| `Nova` aguardando decisão, reescrita ou retomada | 12 | Manter nas filas já decididas nesta sessão |
+| Específicas do produto/runtime Kimi | 6 | Manter separadas para um terceiro momento |
+| **Total reconciliado** | **354** | Cada entrada aparece em exatamente uma situação |
+
+### Entradas Kimi já incorporadas ao hub
+
+Estas entradas não devem voltar à fila de análise como skills independentes:
+
+| Entradas-fonte do pacote Kimi | Quantidade | Destino no hub |
+|---|---:|---|
+| `localization-toolkit`, `locale-guard` | 2 | `localization-toolkit` |
+| `cite-style-converter`, `ref-style-converter` | 2 | `citation-toolkit` |
+| `gitlab-cli-guide` e suas 37 entradas; `gitlab-cli-skills` e suas 37 entradas | 76 | `gitlab-cli` |
+| **Total incorporado** | **80** | 3 skills consolidadas no hub |
+
+## Skills `Nova` ainda pendentes
+
+| Skill Kimi original | Status decidido | Próxima ação |
+|---|---|---|
+| `adhd-assistant` | Definir depois | Deixar para o final de todas as skills por estar fora da prioridade técnica |
+| `adhd-daily-planner` | Definir depois | Avaliar junto com `adhd-assistant`, também fora da prioridade técnica |
+| `batch-download` | Em espera | Reaproveitar o padrão dentro de skills que precisem de coleta/download em lote; não promove download segmentado de um único arquivo |
+| `email-to-calendar` | Em espera | Reescrever com conectores reais, privacidade e confirmação antes de criar eventos |
+| `whatsapp-integration` | Em espera | Retomar em lote específico de mensageria e integrações externas |
+| `edge-tts` | Reescrever depois | Criar abordagem agnóstica de provedor, com proteção para texto sensível enviado a serviço externo |
+| `imap-smtp-email` | Reescrever depois | Adicionar política de credenciais, confirmação de envio e testes com fixtures |
+| `r2-upload` | Reescrever depois | Adaptar para upload seguro R2/S3, proteção de segredos e confirmação de destino |
+| `storage-analyzer-khazix` | Reescrever depois | Tornar read-only por padrão e isolar qualquer exclusão atrás de confirmação explícita |
+| `sun-path` | Reescrever depois | Revisar licença, dependências e validar os scripts via Document Lab |
+| `translation-craft` | Reescrever depois | Refazer o conteúdo técnico porque a tradução automática ficou corrompida |
+| `xindaya-translator` | Reescrever depois | Reavaliar alinhamento técnico e refazer o conteúdo traduzido |
+
+## Skills `Existente` aguardando análise de aprimoramento
+
+As 254 skills abaixo já possuem sobreposição funcional material com o hub. Elas não devem ser promovidas como cópia: cada grupo deve ser comparado com o destino indicado para extrair melhorias concretas, sempre com revisão técnica, de segurança, licença e portabilidade entre ChatGPT/Codex e Claude.
+
+| Destino no hub | Qtd. | Skills-fonte do pacote Kimi |
+|---|---:|---|
+| `ad-creative` | 1 | `ad-creative` |
+| `administrative-workflow` | 2 | `process-doc`, `sop-writer` |
+| `agent-workflow-designer` | 1 | `swarm-workspace` |
+| `agile-product-owner` | 6 | `iteration-planner`, `project-sizing-guide`, `sprint-plan-builder`, `story-map-builder`, `user-story-canvas`, `workload-calculator` |
+| `ai-security` | 4 | `code-safety-audit`, `code-vuln-audit`, `secure-code-review`, `web-security-audit` |
+| `api-designer` | 3 | `api-doc-gen`, `api-shape-explorer`, `route-to-openapi` |
+| `api-test-suite-builder` | 3 | `software-testing-guide`, `split-test-evaluator`, `test-suite-architect` |
+| `architecture-designer` | 6 | `backend-building`, `backend-building-swarm`, `cross-platform-adapter`, `ddd-glossary-gen`, `domain-glossary`, `vibecoding-general-swarm` |
+| `board-deck-builder` | 7 | `business-plan-ppt`, `geo-magazine-slides`, `geo-magazine-slides-cn`, `guizang-ppt-skill`, `investor-pitch-planner`, `keynote-composer`, `pitch-deck-creator` |
+| `brand-guidelines` | 2 | `brand-name-forge`, `brand-naming-lab` |
+| `browser-automation` | 4 | `browse`, `fast-browser-use`, `rust-browser-pilot`, `smart-web-scraper` |
+| `business-investment-advisor` | 3 | `fundraising-bp-planner`, `investor-letter-writer`, `vc-industry-research` |
+| `canvas-design` | 2 | `interface-design-lab`, `ui-blueprint` |
+| `capacity-planner` | 4 | `chrono-flow`, `gantt-chart-builder`, `gantt-planner`, `timeline-builder` |
+| `challenge` | 2 | `cross-examine`, `deep-probe` |
+| `churn-prevention` | 2 | `churn-prevention`, `retention-manager` |
+| `ci-cd-pipeline-builder` | 1 | `pipeline-blueprint` |
+| `code-documenter` | 6 | `code-mentor`, `code-to-chart`, `code-to-diagram`, `dev-guide-generator`, `dev-guide-writer`, `programming-tutor` |
+| `code-reviewer` | 2 | `git-repo-audit`, `repo-audit` |
+| `code-to-prd` | 2 | `idea-to-prd`, `product-spec-writer` |
+| `competitive-intel` | 2 | `competitive-seo-intel`, `competitor-analysis` |
+| `compliance-readiness` | 2 | `compliance-review-planner`, `regulatory-audit-generator` |
+| `content-creator` | 27 | `audience-adapter`, `audience-adaptive-comms`, `creative-writing`, `customer-reply-craft`, `general-writing`, `general-writing/_fallback`, `general-writing/drama`, `general-writing/essay`, `general-writing/fanfiction`, `general-writing/fiction`, `general-writing/game-writing`, `general-writing/letter`, `general-writing/lyrics`, `general-writing/murder-mystery`, `general-writing/poetry`, `general-writing/screenplay`, `general-writing/trpg`, `longread`, `podcast-episode-writer`, `rhetoric-speech-craft`, `short-video-script`, `support-response-writer`, `video-outline-planner`, `wechat-post-craft`, `x-thread-crafter`, `xhs-note-creator`, `zhihu-viral-answer` |
+| `content-strategy` | 1 | `podcast-blueprint` |
+| `contract-reviewer` | 5 | `legal-contract-gen`, `legal-risk-analyzer`, `legal-risk-assessment`, `tos-clause-scanner`, `tos-risk-checker` |
+| `copy-editing` | 2 | `copy-editing`, `copy-editor` |
+| `copywriting` | 9 | `ad-copywriter`, `campaign-plan`, `campaign-planner`, `copywriting`, `ecom-copy-assistant`, `ecom-listing-copywriter`, `marketing-writer`, `seo-content-writer`, `seo-copywriting-guide` |
+| `cpo-advisor` | 2 | `okr-planner`, `okr-strategist` |
+| `data-quality-auditor` | 2 | `dataset-health-audit`, `dataset-quality-audit` |
+| `database-optimizer` | 4 | `database-inspector`, `database-scout`, `sql-insight`, `sql-tutor` |
+| `debugging-wizard` | 2 | `log-diagnostic`, `log-error-digest` |
+| `decide` | 2 | `weighted-scorer`, `weighted-scoring` |
+| `demo-video` | 2 | `video-compare-tool`, `video-quality-diff` |
+| `design-system` | 2 | `design-system-builder`, `theme-kit` |
+| `docx` | 1 | `docx` |
+| `email-drafter` | 2 | `pro-email-composer`, `professional-email-composer` |
+| `email-template-builder` | 4 | `email-newsletter-builder`, `html-email-builder`, `html-mail-builder`, `html-mailer-builder` |
+| `engineering-workflow` | 2 | `conventional-commit-gen`, `smart-commit-gen` |
+| `finance-skills` | 1 | `cn-finance-data` |
+| `financial-analyst` | 2 | `cashflow-valuation`, `discounted-cashflow-model` |
+| `frontend-design` | 3 | `vibecoding-webapp-swarm`, `webapp-building`, `webapp-building-swarm` |
+| `humanizer` | 3 | `humanizer`, `humanizer-zh`, `humanizer-zh-by-guizang` |
+| `imagegen` | 14 | `about-me-avatar`, `baoyu-infographic`, `chart-gen`, `chart-image`, `data-viz-gen`, `data-viz-renderer`, `fashion-sketch`, `fashion-sketch-cn`, `journalistic-portrait`, `journalistic-portrait-cn`, `photo-magazine`, `photo-magazine-cn`, `retro-tech-illustration`, `retro-tech-illustration-cn` |
+| `inbox-triage` | 1 | `email-manager` |
+| `incident-response` | 2 | `incident-retrospective`, `incident-review-guide` |
+| `interview-system-designer` | 2 | `interview-simulator`, `mock-interview-drill` |
+| `iso27001-audit-prep` | 1 | `iso-27001-evidence-collection` |
+| `kubernetes-specialist` | 2 | `k8s-cluster-ops`, `kubectl` |
+| `landing-page-generator` | 2 | `landing-page-scaffold`, `lp-proto-gen` |
+| `learning-path-generator` | 3 | `anki-card-maker`, `bloom-quiz-maker`, `flashcard-studio` |
+| `legacy-modernizer` | 2 | `code-arch-optimizer`, `deep-module-refactor` |
+| `litreview` | 7 | `academic-paper-reviewer`, `paper-review-coach`, `paper-writing`, `research-paper-refiner`, `scholarly-writing-refiner`, `sci-paper`, `sci-paper-cn` |
+| `market-research` | 2 | `market-research-brief`, `primary-market-research` |
+| `md-document` | 1 | `obsidian-markdown` |
+| `meeting-analyzer` | 2 | `meeting-recap`, `structured-minutes` |
+| `pdf` | 1 | `pdf` |
+| `performance-profiler` | 3 | `http-load-profiler`, `http-load-tester`, `py-perf-analyzer` |
+| `playwright-expert` | 1 | `playwright-scraper-skill` |
+| `pricing-strategy` | 2 | `pricing-advisor`, `pricing-strategy` |
+| `report` | 8 | `astro-observation-report`, `astro-observation-report-cn`, `financial-report-reader`, `interactive-research-report-en`, `market-insight-report`, `report-writing`, `work-recap-writer`, `work-report-writer` |
+| `research` | 6 | `content-research-writer`, `deep-research`, `deep-research-swarm`, `research-advisor`, `research-writer`, `scientific-problem-selection` |
+| `research-finance` | 24 | `commodities-outlook`, `commodity-research-outlook`, `earnings-review-note`, `equity-earnings-review`, `equity-research`, `equity-research-report`, `equity-research-report-cn`, `equity-researcher`, `event-etf-study`, `financial-ratio-toolkit`, `financial-statement-analyzer`, `fund-risk-analyzer`, `fund-risk-compare`, `investment-memo`, `quick-event-etf-study`, `quick-strategy-backtest`, `stock-finance-profiler`, `stock-research-report`, `stock-research-report-cn`, `stock-signal-analyzer`, `stock-tech-analysis`, `trading-strategy-backtest`, `value-invest-scorer`, `value-investing-scorecard` |
+| `resume` | 2 | `cv-tailor`, `resume-craft` |
+| `risk-management-specialist` | 1 | `risk-heatmap` |
+| `saas-metrics-coach` | 2 | `saas-analyzer`, `saas-metrics-coach` |
+| `seo-audit` | 2 | `seo-analyzer`, `seo-audit` |
+| `skill-creator` | 3 | `nuwa-by-huashu`, `skill-creator`, `skill-creator-swarm` |
+| `statistical-analyst` | 7 | `auto-hypothesis-test`, `auto-stat-test`, `corr-insight`, `correlation-auditor`, `outlier-scan`, `regression-insight`, `regression-modeler` |
+| `tdd-guide` | 2 | `tdd-coach`, `test-driven-dev` |
+| `terraform-engineer` | 2 | `terraform-deploy-pitfalls`, `terraform-deploy-traps` |
+| `theme-factory` | 1 | `theme-factory` |
+| `xlsx` | 1 | `xlsx` |
+
+## Skills específicas do produto/runtime Kimi — terceiro momento
+
+Fonte de separação: `work/skills-do-sandbox-separated/Kimi/skills/`.
+
+Nenhuma das skills Kimi abaixo existe atualmente como pasta própria em `skills/`. Elas devem permanecer separadas para análise em momento específico de Kimi/Moonshot, porque parte do conteúdo depende de runtime, DSL, iframe, CLI ou contratos próprios do Kimi.
+
+### Resumo do terceiro momento
+
+| Situação | Quantidade |
+|---|---:|
+| Aguardando reescrita/curadoria para possível reaproveitamento | 4 |
+| Duplicidade interna do pacote Kimi | 1 |
+| Específica de produto/runtime Kimi | 1 |
+| Total separado para o terceiro momento | 6 |
+
+### Lista específica
+
+| Skill Kimi original | Status | Destino(s) sugerido(s) no hub | Conteúdo aproveitável / motivo |
+|---|---|---|---|
+| `kimi-design` | Reescrever/curar antes de promover | `canvas-design`, `explainer-graphic`, `brand-guidelines`, `pptx` | DSL `.pptd` para peças visuais, cartazes, infográficos, resumes, tabelas e charts. Não copiar diretamente porque impõe uso obrigatório do DSL Kimi e proíbe outras ferramentas de imagem. |
+| `kimi-find-skills` | Reescrever/curar antes de promover | `agenthub`, `skill-installer`, `operation-router` | Workflow de descoberta de skills e recomendação de capacidade. Pode aprimorar busca/roteamento, mas precisa ser adaptado ao hub unificado. |
+| `kimi-help-center` | Específica de produto Kimi | `openai-docs` apenas como referência de padrão, ou futura `kimi-help` se houver necessidade | Help center de produto Kimi/Moonshot: Agent mode, Kimi Code, API, Docs/Sheets, PPT/Slides, billing e conta. Não promover no hub técnico geral sem decisão explícita sobre suporte a produto Kimi. |
+| `kimi-skills-finder` | Duplicidade interna | `agenthub`, `skill-installer`, `operation-router` | Variante chinesa/localizada de `kimi-find-skills`. Manter como fonte secundária; não promover separadamente. |
+| `kimi-slides` | Reescrever/curar antes de promover | `pptx`, `md-slides`, `board-deck-builder`, `presentations:Presentations` | DSL `.pptd`, templates/design systems e conversão PPTX→DSL. Alto potencial, mas depende de CLI/contrato Kimi e assets volumosos; avaliar licenciamento e compatibilidade antes de copiar. |
+| `kimi-widget` | Reescrever/curar antes de promover | `canvas-design`, `frontend-design`, `explainer-graphic` | Sistema de widgets inline em iframe com design system próprio. Útil como referência para mini-interfaces/visualizações, mas depende do runtime Kimi e de CSS/assets específicos. |
+
+### Ordem sugerida para o terceiro momento
+
+1. Analisar `kimi-slides` primeiro, porque tem maior potencial de reaproveitamento em `pptx`/`md-slides`, mas também maior risco por DSL, CLI e assets.
+2. Analisar `kimi-design` em seguida, separando princípios de composição visual do DSL proprietário.
+3. Consolidar `kimi-find-skills` e `kimi-skills-finder` em melhorias para descoberta/roteamento de skills.
+4. Manter `kimi-widget` como referência de visualizações inline, sem promover runtime/iframe Kimi.
+5. Manter `kimi-help-center` fora da fila principal até haver decisão explícita de criar suporte de produto Kimi no hub.
+
+# Skills Manus ainda não promovidas
 
 ## Aguardando aprimoramento de skills existentes
 
