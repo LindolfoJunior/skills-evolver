@@ -1,6 +1,73 @@
 # Memória — skills externas ainda não promovidas
 
-Atualizado em: 2026-08-20 (ver também "Incorporações da sessão de 2026-08-20" abaixo)
+Atualizado em: 2026-08-22 (ordem de trabalho combinada — ver seção abaixo). Ver também "Incorporações da sessão de 2026-08-20".
+
+## Ordem de trabalho combinada (definida em 2026-08-22)
+
+Reagrupamento por **tema de destino no hub** (independe de a fonte ser Kimi ou Manus), feito para decidir a ordem de análise/promoção. Sequência acordada com o usuário:
+
+**G → E → C → D → A → B → F → H → I → J**
+
+O **grupo J** (quarentena) só será revisitado depois que **todos** os demais grupos (G a I) tiverem fechado a análise/promoção — não entra na fila enquanto houver qualquer outro grupo pendente.
+
+Status de cada grupo é rastreado aqui conforme avançamos (`pendente` / `em andamento` / `concluído`):
+
+| Ordem | Grupo | Tema | Fontes | Qtd. aprox. | Status |
+|---|---|---|---|---:|---|
+| 1 | **G** | IA/LLM, mobile e meta-skills | Manus | 6 | pendente |
+| 2 | **E** | Automação, e-mail e operações | Kimi | 14 | pendente |
+| 3 | **C** | Engenharia, arquitetura e qualidade | Kimi + Manus | ≈30 | pendente |
+| 4 | **D** | Documentos, mídia e apresentações | Kimi + Manus | ≈30 | pendente |
+| 5 | **A** | Conteúdo, redação e marketing | Kimi | 85 | pendente (dividido em A1–A5) |
+| 6 | **B** | Produto, negócio e financeiro | Kimi + Manus | 58 | pendente (dividido em B1–B3) |
+| 7 | **F** | Aprendizagem e dados/estatística | Kimi | 12 | pendente |
+| 8 | **H** | Kimi "Nova" — utilidades pessoais | Kimi | 12 | pendente |
+| 9 | **I** | Kimi runtime/produto — 3º momento | Kimi | 6 | pendente |
+| 10 | **J** | Quarentena | Manus | 1 | bloqueado até 1–9 fecharem |
+
+### Grupo G — IA/LLM, mobile e meta-skills (Manus, 6)
+
+`builtin-llm-models` (→ `llm-cost-optimizer`, `prompt-engineer`), `webdev-llm-integration` (→ `claude-api`, `llm-cost-optimizer`, `prompt-engineer`), `webdev-readme-mobile` (→ `react-native-expert`), `webdev-readme-mobile-backend` (→ `react-native-expert`, `senior-fullstack`), `skill-creator` Manus (→ `.system/skill-creator`), `game-dev` (→ `game-developer`).
+
+### Grupo E — Automação, e-mail e operações (Kimi, 14)
+
+`contract-reviewer`: `legal-contract-gen`, `legal-risk-analyzer`, `legal-risk-assessment`, `tos-clause-scanner`, `tos-risk-checker` (5) · `browser-automation`: `browse`, `fast-browser-use`, `rust-browser-pilot`, `smart-web-scraper` (4) · `incident-response`: `incident-retrospective`, `incident-review-guide` (2) · `administrative-workflow`: `process-doc`, `sop-writer` (2) · `inbox-triage`: `email-manager` (1).
+
+### Grupo C — Engenharia, arquitetura e qualidade (Kimi + Manus, ≈30)
+
+Kimi: `code-documenter` (6: `code-mentor`, `code-to-chart`, `code-to-diagram`, `dev-guide-generator`, `dev-guide-writer`, `programming-tutor`) · `architecture-designer` restantes (4: `cross-platform-adapter`, `ddd-glossary-gen`, `domain-glossary`, `vibecoding-general-swarm`) · `performance-profiler` (3: `http-load-profiler`, `http-load-tester`, `py-perf-analyzer`) · `engineering-workflow` (2: `conventional-commit-gen`, `smart-commit-gen`) · `legacy-modernizer` (2: `code-arch-optimizer`, `deep-module-refactor`) · `terraform-engineer` (2: `terraform-deploy-pitfalls`, `terraform-deploy-traps`) · `kubernetes-specialist` (2: `k8s-cluster-ops`, `kubectl`) · `code-reviewer` (2: `git-repo-audit`, `repo-audit`) · `debugging-wizard` (2: `log-diagnostic`, `log-error-digest`) · `ci-cd-pipeline-builder` (1: `pipeline-blueprint`) · `playwright-expert` (1: `playwright-scraper-skill`) · `iso27001-audit-prep` (1: `iso-27001-evidence-collection`).
+Manus: `gws-best-practices` (→ `google-workspace-cli`), `persistent-computing` (→ `cloud-architect`, `devops-engineer`, `capacity-planner`).
+
+### Grupo D — Documentos, mídia e apresentações (Kimi + Manus, ≈30)
+
+Kimi: `imagegen` (14 sub-skills chart/foto/infográfico) · `board-deck-builder` (7: `business-plan-ppt`, `geo-magazine-slides`, `geo-magazine-slides-cn`, `guizang-ppt-skill`, `investor-pitch-planner`, `keynote-composer`, `pitch-deck-creator`) · `demo-video` (2: `video-compare-tool`, `video-quality-diff`) · `docx`(1) · `pdf`(1) · `theme-factory`(1).
+Manus: `manus-pptx` (→ `pptx`, `slide-deck-builder`), `typst-pdf-maker` (→ `pdf`), `imagegen` (→ `.system/imagegen`), `webdev-image-generation` (→ `.system/imagegen`, `image_generation`).
+
+### Grupo A — Conteúdo, redação e marketing (Kimi, 85) — dividido em 5 sub-lotes
+
+| Sub-lote | Tema | Fontes | Qtd. |
+|---|---|---|---:|
+| A1 | Redação geral (o maior bloco isolado) | `content-creator` (27 sub-skills: `audience-adapter`, `audience-adaptive-comms`, `creative-writing`, `customer-reply-craft`, `general-writing` e variantes de gênero, `longread`, `podcast-episode-writer`, `rhetoric-speech-craft`, `short-video-script`, `support-response-writer`, `video-outline-planner`, `wechat-post-craft`, `x-thread-crafter`, `xhs-note-creator`, `zhihu-viral-answer`) | 27 |
+| A2 | Copywriting e e-mail marketing | `copywriting`(9), `email-template-builder`(4), `email-drafter`(2), `ad-creative`(1) | 16 |
+| A3 | Pesquisa, relatórios e atas | `report`(8), `litreview`(7), `research`(6), `market-research`(2), `competitive-intel`(2), `meeting-analyzer`(2) | 27 |
+| A4 | Edição, humanização e currículo | `humanizer`(3), `copy-editing`(2), `resume`(2), `md-document`(1) | 8 |
+| A5 | Marketing de página, SEO e marca | `landing-page-generator`(2), `seo-audit`(2), `brand-guidelines`(2), `content-strategy`(1) | 7 |
+
+### Grupo B — Produto, negócio e financeiro (Kimi + Manus, 58) — dividido em 3 sub-lotes
+
+| Sub-lote | Tema | Fontes | Qtd. |
+|---|---|---|---:|
+| B1 | Pesquisa financeira e investimento | `research-finance`(24), `business-investment-advisor`(3), `financial-analyst`(2), `finance-skills`(1), Manus `finance-pro-playbooks`(1) | 31 |
+| B2 | Produto, planejamento e capacidade | `agile-product-owner`(6), `capacity-planner`(4), `cpo-advisor`(2), `code-to-prd`(2), `interview-system-designer`(2) | 16 |
+| B3 | Estratégia, decisão e risco | `decide`(2), `challenge`(2), `churn-prevention`(2), `pricing-strategy`(2), `compliance-readiness`(2), `risk-management-specialist`(1) | 11 |
+
+### Grupo F — Aprendizagem e dados/estatística (Kimi, 12)
+
+`statistical-analyst` (7: `auto-hypothesis-test`, `auto-stat-test`, `corr-insight`, `correlation-auditor`, `outlier-scan`, `regression-insight`, `regression-modeler`), `learning-path-generator` (3: `anki-card-maker`, `bloom-quiz-maker`, `flashcard-studio`), `data-quality-auditor` (2: `dataset-health-audit`, `dataset-quality-audit`).
+
+### Grupos H, I, J
+
+Ver seções "Skills `Nova` ainda pendentes" (H), "Skills específicas do produto/runtime Kimi — terceiro momento" (I) e "Em quarentena" (J) mais abaixo neste arquivo — conteúdo inalterado, só a posição na fila de execução mudou conforme a ordem acima.
 
 ## Incorporações Manus da sessão de 2026-08-20 (projeto Laravel + React)
 
