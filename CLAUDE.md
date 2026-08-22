@@ -171,3 +171,17 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
 7. **Versionamento**: este hub é um repositório git. Após registrar ou
    promover lições, faça commit com mensagem curta em en-US
    (ex.: `react-expert: promote L-001 session state`).
+
+8. **Skills-espelho de sistema (`.system/*`) e retroalimentação cruzada**:
+   pastas em `skills/.system/` são espelhos vendorizados (Codex, etc.),
+   sobrescritos a cada sincronização — nunca registrar `LEARNINGS.md` nelas,
+   nunca editá-las à mão. Quando o tema de uma dessas skills for relevante o
+   bastante para acumular conhecimento próprio do hub, ele deve morar em uma
+   skill autoral correspondente fora de `.system/` (ex.: `imagegen`
+   → `image-generation-toolkit`). Sempre que o Codex usar uma dessas skills
+   autorais que espelham/complementam uma skill de sistema, ao final da
+   tarefa avalie se o que foi aprendido ou usado também serve de base para
+   aprimorar outra skill correlata do hub (mesmo tema, provedor diferente,
+   ou skill adjacente) — o objetivo é manter o hub o mais completo e
+   sem-lacunas possível, em vez de deixar o conhecimento preso a uma única
+   skill ou perdido no próximo sync de `.system/`.

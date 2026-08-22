@@ -1,7 +1,7 @@
 # Inventário de Skills do Hub Compartilhado
 
-**Total de skills catalogadas:** 454 (448 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
-**Data:** 14/08/2026
+**Total de skills catalogadas:** 455 (449 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
+**Data:** 22/08/2026
 
 ## Sumário por categoria
 
@@ -21,14 +21,14 @@
 | Produtividade Pessoal & Comunicação | 19 |
 | Documentos & Produtividade de Escritório | 18 |
 | Finanças & Operações de Negócio | 15 |
-| Design & UX/UI | 15 |
+| Design & UX/UI | 16 |
 | Vendas & Comercial | 13 |
 | Dados & Banco de Dados | 11 |
 | RH & Cultura Organizacional | 7 |
 | Desenvolvimento Mobile | 4 |
 | Redes & Firewall | 2 |
 | Skills de Sistema do Hub | 6 |
-| **Total** | **454** |
+| **Total** | **455** |
 
 ---
 
@@ -128,6 +128,7 @@
 | canvas-design | skills/canvas-design/SKILL.md | Cria arte visual original em PNG/PDF como pôsteres e peças de design. |
 | design-system | skills/design-system/SKILL.md | Captura a identidade de marca do usuário e deriva tokens CSS para conversores markdown-html. |
 | explainer-graphic | skills/explainer-graphic/SKILL.md | Cria infográficos visuais usando analogias do mundo real. |
+| image-generation-toolkit | skills/image-generation-toolkit/SKILL.md | Escolhe o engine de geração de imagem (Codex nativo, Kimi, CLI) e acumula aprendizados cross-engine, já que `.system/imagegen` é resetado a cada sync. |
 | image_generation | skills/image_generation/SKILL.md | Gera imagens a partir de descrições textuais com suporte a múltiplas resoluções. |
 | music-prompter | skills/music-prompter/SKILL.md | Planeja e escreve prompts neutros de provedor para geração de música por IA. |
 | slack-gif-creator | skills/slack-gif-creator/SKILL.md | Cria GIFs animados otimizados para o Slack. |

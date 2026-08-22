@@ -76,6 +76,7 @@ Design & UX/UI,brand-guidelines,skills/brand-guidelines/SKILL.md,"Aplica e docum
 Design & UX/UI,canvas-design,skills/canvas-design/SKILL.md,Cria arte visual original em PNG/PDF como pôsteres e peças de design.
 Design & UX/UI,design-system,skills/design-system/SKILL.md,Captura a identidade de marca do usuário e deriva tokens CSS para conversores markdown-html.
 Design & UX/UI,explainer-graphic,skills/explainer-graphic/SKILL.md,Cria infográficos visuais usando analogias do mundo real.
+Design & UX/UI,image-generation-toolkit,skills/image-generation-toolkit/SKILL.md,Escolhe o engine de geração de imagem (Codex nativo, Kimi, CLI) e acumula aprendizados cross-engine, já que .system/imagegen é resetado a cada sync.
 Design & UX/UI,image_generation,skills/image_generation/SKILL.md,Gera imagens a partir de descrições textuais com suporte a múltiplas resoluções.
 Design & UX/UI,music-prompter,skills/music-prompter/SKILL.md,Planeja e escreve prompts neutros de provedor para geração de música por IA.
 Design & UX/UI,slack-gif-creator,skills/slack-gif-creator/SKILL.md,Cria GIFs animados otimizados para o Slack.
