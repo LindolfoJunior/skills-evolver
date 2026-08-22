@@ -58,6 +58,25 @@ That is always exactly **2 additional files**, regardless of scope.
 
 ---
 
+## Manual Review Discipline (no scripts)
+
+The scripts below give deterministic, scripted checks. When reviewing by reading the diff directly instead — no script run — apply this discipline:
+
+**Resolving a base-branch target:** don't diff straight against the branch tip. Resolve the comparison ref to the branch's configured upstream when it exists and is ahead of the local branch (otherwise use the local branch), then `git merge-base HEAD <comparison-ref>` and diff against that merge-base SHA. This reviews only what would actually land in the merge, not unrelated upstream drift.
+
+**Flag a finding only when all of these hold:**
+- Affects correctness, security, performance, or maintainability in a meaningful way.
+- Discrete and actionable.
+- Introduced by the reviewed change, not pre-existing.
+- The affected scenario or call path is demonstrable from the code, not speculative.
+- The author would probably fix it if they knew about it.
+
+Do not flag speculative concerns, pre-existing problems, intentional behavior changes, or style nits that don't obscure the code.
+
+**Report format:** one entry per issue, `[P0-P3] Imperative finding title — path/to/file:line`, followed by one short paragraph on the affected scenario and why it's wrong, ordered by severity (`P0` universal release blocker, `P1` urgent, `P2` ordinary, `P3` low-impact but worth fixing). If nothing qualifies, say `No findings.` — never invent one to fill the report.
+
+---
+
 ## Tools
 
 ### PR Analyzer
