@@ -1,7 +1,7 @@
 # Inventário de Skills do Hub Compartilhado
 
-**Total de skills catalogadas:** 456 (450 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
-**Data:** 22/08/2026
+**Total de skills catalogadas:** 457 (451 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
+**Data:** 23/08/2026
 
 ## Sumário por categoria
 
@@ -17,7 +17,7 @@
 | Desenvolvimento Backend/Standalone/Linguagens | 23 |
 | Ciência de Dados & IA/ML | 22 |
 | Produto & Gestão de Projetos | 20 |
-| Segurança & Compliance Técnico | 19 |
+| Segurança & Compliance Técnico | 20 |
 | Produtividade Pessoal & Comunicação | 19 |
 | Documentos & Produtividade de Escritório | 18 |
 | Finanças & Operações de Negócio | 15 |
@@ -28,7 +28,7 @@
 | Desenvolvimento Mobile | 4 |
 | Redes & Firewall | 2 |
 | Skills de Sistema do Hub | 6 |
-| **Total** | **456** |
+| **Total** | **457** |
 
 ---
 
@@ -525,6 +525,7 @@
 | dependency-auditor | skills/dependency-auditor/SKILL.md | Audita dependências multi-linguagem quanto a vulnerabilidades e conflitos de licença. |
 | email-forensics | skills/email-forensics/SKILL.md | Analisa e-mails forensicamente para investigação, antifraude e resposta a incidentes. |
 | env-secrets-manager | skills/env-secrets-manager/SKILL.md | Audita higiene de variáveis de ambiente e segredos em desenvolvimento e produção. |
+| incident-postmortem | skills/incident-postmortem/SKILL.md | Escreve pós-mortem técnico blameless de incidente: timeline, 5 Whys, action items SMART. |
 | incident-response | skills/incident-response/SKILL.md | Classifica e escala incidentes de segurança com coleta de evidências forenses. |
 | information-security-manager-iso27001 | skills/information-security-manager-iso27001/SKILL.md | Implementa ISMS ISO 27001 e governança de cibersegurança para HealthTech. |
 | isms-audit-expert | skills/isms-audit-expert/SKILL.md | Audita ISMS ISO 27001: controles do Anexo A, SOA e não conformidades. |

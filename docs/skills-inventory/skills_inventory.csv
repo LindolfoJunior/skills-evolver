@@ -403,6 +403,7 @@ Segurança & Compliance Técnico,cloud-security,skills/cloud-security/SKILL.md,A
 Segurança & Compliance Técnico,dependency-auditor,skills/dependency-auditor/SKILL.md,Audita dependências multi-linguagem quanto a vulnerabilidades e conflitos de licença.
 Segurança & Compliance Técnico,email-forensics,skills/email-forensics/SKILL.md,"Analisa e-mails forensicamente para investigação, antifraude e resposta a incidentes."
 Segurança & Compliance Técnico,env-secrets-manager,skills/env-secrets-manager/SKILL.md,Audita higiene de variáveis de ambiente e segredos em desenvolvimento e produção.
+Segurança & Compliance Técnico,incident-postmortem,skills/incident-postmortem/SKILL.md,"Escreve pós-mortem técnico blameless de incidente: timeline, 5 Whys, action items SMART."
 Segurança & Compliance Técnico,incident-response,skills/incident-response/SKILL.md,Classifica e escala incidentes de segurança com coleta de evidências forenses.
 Segurança & Compliance Técnico,information-security-manager-iso27001,skills/information-security-manager-iso27001/SKILL.md,Implementa ISMS ISO 27001 e governança de cibersegurança para HealthTech.
 Segurança & Compliance Técnico,isms-audit-expert,skills/isms-audit-expert/SKILL.md,"Audita ISMS ISO 27001: controles do Anexo A, SOA e não conformidades."

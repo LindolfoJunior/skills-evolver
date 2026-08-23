@@ -319,4 +319,5 @@ done
 | [threat-detection](../threat-detection/SKILL.md) | Confirmed hunting findings escalate to incident-response for triage and classification |
 | [cloud-security](../cloud-security/SKILL.md) | Cloud posture findings (IAM compromise, S3 exposure) may trigger incident classification |
 | [red-team](../red-team/SKILL.md) | Red team findings validate detection coverage; confirmed gaps become hunting hypotheses |
+| [incident-postmortem](../incident-postmortem/SKILL.md) | After operational closure (eradication + recovery complete), hand off to incident-postmortem for the blameless RCA writeup — this skill stops at closure, it does not produce the postmortem document itself |
 | [security-pen-testing](../security-pen-testing/SKILL.md) | Pen test vulnerabilities exploited in the wild escalate to incident-response for active incident handling |
