@@ -57,7 +57,7 @@ Key patterns: login flows, multi-page forms, file uploads (including drag-and-dr
 - **PDF (Chromium only):** `await page.pdf(path="out.pdf", format="A4", print_background=True)`
 - **Visual regression:** Take screenshots at known states, store baselines in version control with naming: `{page}_{viewport}_{state}.png`
 
-See [playwright_browser_api.md](references/playwright_browser_api.md) for full screenshot/PDF options.
+**Default to text, not pixels, when reading page state.** A screenshot is slow and costs vision tokens — use it only for genuinely visual questions (layout, images, a dialog with no DOM-visible text). For "what's on this page" or "what can I click," read `inner_text()`/`page.content()` or the accessibility tree (`page.accessibility.snapshot()`) instead. When a screenshot is unavoidable for resolving an ambiguous click target, annotate it with numbered markers over interactive elements rather than guessing raw pixel coordinates. See [playwright_browser_api.md](references/playwright_browser_api.md) for full screenshot/PDF options and the accessibility-snapshot/annotation patterns.
 
 ### 4. Structured Data Extraction
 
@@ -65,6 +65,7 @@ Core extraction patterns:
 - **Tables to JSON** — Extract `<thead>` headers and `<tbody>` rows into dictionaries
 - **Listings to arrays** — Map repeating card elements using a field-selector map (supports `::attr()` for attributes)
 - **Nested/threaded data** — Recursive extraction for comments with replies, category trees
+- **Main article content** — For unstructured prose (news, blog posts), inject Mozilla's Readability algorithm to strip nav/ads/sidebars instead of hand-rolling per-site selectors
 
 See [data_extraction_recipes.md](references/data_extraction_recipes.md) for complete extraction functions, price parsing, data cleaning utilities, and output format helpers (JSON, CSV, JSONL).
 
@@ -79,13 +80,15 @@ See [data_extraction_recipes.md](references/data_extraction_recipes.md) for comp
 
 Modern websites detect automation through multiple vectors. Apply these in priority order:
 
-1. **WebDriver flag removal** — Remove `navigator.webdriver = true` via init script (critical)
-2. **Custom user agent** — Rotate through real browser UAs; never use the default headless UA
+1. **WebDriver flag removal** — Remove `navigator.webdriver = true` via init script *and* pass `--disable-blink-features=AutomationControlled` at launch (critical — the JS override alone doesn't hide the underlying Chromium automation flag)
+2. **Custom user agent** — Rotate through real browser UAs; never use the default headless UA. If desktop spoofing still gets detected, try mobile device emulation instead — many sites apply lighter bot-detection to mobile traffic
 3. **Realistic viewport** — Set 1920x1080 or similar real-world dimensions (default 800x600 is a red flag)
 4. **Request throttling** — Add `random.uniform()` delays between actions
 5. **Proxy support** — Per-browser or per-context proxy configuration
 
-See [anti_detection_patterns.md](references/anti_detection_patterns.md) for the complete stealth stack: navigator property hardening, WebGL/canvas fingerprint evasion, behavioral simulation (mouse movement, typing speed, scroll patterns), proxy rotation strategies, and detection self-test URLs.
+Escalate only on concrete blocking signals (403/429, a detected challenge page, empty content where content is expected) — start with the lightest sufficient technique and move up the stack, not straight to proxies and CAPTCHA solving. A detected interstitial (Cloudflare "Checking your browser," hCaptcha/Turnstile) is a "wait and retry" signal, not a fatal error — check for it explicitly rather than inferring it only from HTTP status.
+
+See [anti_detection_patterns.md](references/anti_detection_patterns.md) for the complete stealth stack: navigator property hardening (including the `window.chrome` and `permissions.query` mocks anti-bot scripts specifically probe for), WebGL/canvas fingerprint evasion, challenge-page detection, behavioral simulation (mouse movement, typing speed, scroll patterns), proxy rotation strategies, and detection self-test URLs.
 
 ### 7. Dynamic Content Handling
 
@@ -102,8 +105,9 @@ See [playwright_browser_api.md](references/playwright_browser_api.md) for wait s
 - **Fallback selectors:** On `TimeoutError`, try alternative selectors before failing
 - **Error-state screenshots:** Capture `page.screenshot(path="error-state.png")` on unexpected failures for debugging
 - **Rate limit detection:** Check for HTTP 429 responses and respect `Retry-After` headers
+- **Anti-bot interstitial detection:** A 200 status with a Cloudflare/hCaptcha challenge page is not a success — scan page text/DOM for challenge markers before trusting the response, and treat a detected challenge as a retry-with-longer-wait case rather than a parse failure
 
-See [anti_detection_patterns.md](references/anti_detection_patterns.md) for the complete exponential backoff implementation and rate limiter class.
+See [anti_detection_patterns.md](references/anti_detection_patterns.md) for the complete exponential backoff implementation, rate limiter class, and challenge-page detection pattern.
 
 ## Workflows
 

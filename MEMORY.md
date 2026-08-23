@@ -15,7 +15,7 @@ Status de cada grupo é rastreado aqui conforme avançamos (`pendente` / `em and
 | Ordem | Grupo | Tema | Fontes | Qtd. aprox. | Status |
 |---|---|---|---|---:|---|
 | 1 | **G** | IA/LLM, mobile e meta-skills | Manus | 6 | concluído (2026-08-22) |
-| 2 | **E** | Automação, e-mail e operações | Kimi | 14 | pendente |
+| 2 | **E** | Automação, e-mail e operações | Kimi | 14 | concluído (2026-08-23) |
 | 3 | **C** | Engenharia, arquitetura e qualidade | Kimi + Manus | ≈30 | pendente |
 | 4 | **D** | Documentos, mídia e apresentações | Kimi + Manus | ≈30 | pendente |
 | 5 | **A** | Conteúdo, redação e marketing | Kimi | 85 | pendente (dividido em A1–A5) |
@@ -45,9 +45,29 @@ Nenhum código/config proprietário Manus foi copiado (WebDev/tRPC/Drizzle scaff
 
 As 6 pastas-fonte acima foram movidas de `work/skill-manus/<nome>` para `work/skill-manus-raised/<nome>`. **Nenhuma sessão futura deve reanalisá-las.** `work/skill-manus/` ficou com 7 pastas restantes: `finance-pro-playbooks` (Grupo B), `gws-best-practices` + `persistent-computing` (Grupo C), `imagegen` + `manus-pptx` + `typst-pdf-maker` + `webdev-image-generation` (Grupo D), além de `data-backup-restoration` (Grupo J, quarentena) e `INVENTARIO.md`.
 
-### Grupo E — Automação, e-mail e operações (Kimi, 14)
+### Grupo E — Automação, e-mail e operações (Kimi, 14) — concluído em 2026-08-23
 
-`contract-reviewer`: `legal-contract-gen`, `legal-risk-analyzer`, `legal-risk-assessment`, `tos-clause-scanner`, `tos-risk-checker` (5) · `browser-automation`: `browse`, `fast-browser-use`, `rust-browser-pilot`, `smart-web-scraper` (4) · `incident-response`: `incident-retrospective`, `incident-review-guide` (2) · `administrative-workflow`: `process-doc`, `sop-writer` (2) · `inbox-triage`: `email-manager` (1).
+Analisado via 5 subagentes em paralelo (um por cluster de destino), cada um aplicando a metodologia padrão: ler fonte inteira, ler destino inteiro, comparar fato a fato, testar "remove o nome do produto" antes de portar qualquer coisa. Revisão de qualidade feita por amostragem nos diffs antes de consolidar.
+
+| Fonte Kimi | Destino no hub | Resultado |
+|---|---|---|
+| `legal-risk-analyzer` + `legal-risk-assessment` (duplicata zh/en) | `contract-reviewer` | Incorporado: seção nova "When to Tell Someone to Actually Get a Lawyer" — critérios de escalonamento para advogado real (responsabilidade sem teto, non-compete que bloqueia próximo emprego, cessão de IP além do escopo, garantia pessoal, foro/arbitragem desfavorável, indício de litígio) |
+| `tos-clause-scanner` + `tos-risk-checker` (duplicata en/zh) | `contract-reviewer` | Incorporado: assimetria cancelamento×assinatura como red flag por si só, mudança unilateral de termos sem aviso + "uso contínuo = aceite", licença de conteúdo que sobrevive à exclusão de conta (inclui treino de IA), regra "sempre sinalizar arbitragem obrigatória/renúncia de ação coletiva" em qualquer tipo de contrato |
+| `legal-contract-gen` | `contract-reviewer` | **Sem incorporação** — é gerador/redator de contrato do zero (NDA, prestação de serviço) sob direito da RPC, domínio diferente de revisar contrato já apresentado |
+| `browse` (CLI Browserbase) | `browser-automation` | Incorporado: técnica de ler estado da página via árvore de acessibilidade em vez de screenshot de pixel, e o princípio de escada de escalonamento local→remoto |
+| `fast-browser-use` + `rust-browser-pilot` (mesma CLI Rust, cópias en/zh) | `browser-automation` | Incorporado: técnica "set-of-mark" (overlay numerado em elementos interativos) e extração de conteúdo principal via Mozilla Readability |
+| `smart-web-scraper` | `browser-automation` | Incorporado: flag `--disable-blink-features=AutomationControlled`, mock de `window.chrome` e de `navigator.permissions.query`, detecção explícita de página de desafio (Cloudflare/hCaptcha), emulação mobile como fallback ao stealth desktop, e dois achados negativos (spoofing só de UA não funciona sozinho; isolamento Docker não engana fingerprinting) |
+| `process-doc` + `sop-writer` (mesmo conteúdo en/zh, corrobora) | `administrative-workflow` | Incorporado: `references/procedure-sop.md` novo — estrutura de documento de SOP (RACI, fluxo, exceções, métricas) + táticas de elicitação (capturar exceções explicitamente, nomear pessoas reais) |
+| `incident-retrospective` + `incident-review-guide` (mesmo conteúdo, script byte-idêntico) | `incident-response` | **Sem incorporação** — `incident-response` cobre triagem/escalonamento/forense reativos (SEV1-4), as fontes são sobre o artefato pós-mortem técnico (5 Whys, TTD/TTR/TTN, wording blameless), etapa seguinte que a skill não cobre. **Lacuna real identificada**: o hub tem `post-mortem`/`postmortem` mas ambos são retrospectivas de negócio/executivas, não pós-mortem técnico de incidente SRE — candidato a skill nova, ver decisão pendente abaixo |
+| `email-manager` | `inbox-triage` | **Sem incorporação** — é ferramenta de protocolo bruto IMAP/SMTP (flags de CLI, variáveis de ambiente), `inbox-triage` opera acima da camada de transporte (classificação, framework de decisão TAKE-IT/WORTH/PASS/FLAG) e trata provedor de e-mail como adaptador abstrato |
+
+**Decisão pendente levantada pelos subagentes**: criar skill nova para pós-mortem técnico de incidente (5 Whys, TTD/TTR/TTN, wording blameless, taxonomia de causa raiz) já que nem `incident-response` nem `post-mortem`/`postmortem` cobrem esse artefato especificamente. Não decidido ainda nesta sessão — segue o mesmo padrão do `browser-game-developer` (Grupo G): lacuna real identificada, aguardando decisão do usuário antes de criar.
+
+Nenhum código/config proprietário Kimi foi copiado (flags de CLI específicas do Browserbase/Rust binary, nomes de tool MCP, variáveis de ambiente IMAP/SMTP) — só técnicas reescritas em termos genéricos (Playwright-agnóstico onde aplicável).
+
+#### Separação física: pastas-fonte movidas para `Existente-raised`
+
+As 14 pastas-fonte da tabela acima foram movidas de `work/skills-do-sandbox-separated/Existente/skills/<nome>` para `work/skills-do-sandbox-separated/Existente-raised/skills/<nome>`. **Nenhuma sessão futura deve reanalisá-las.** `Existente-raised/` ficou com 39 pastas (25 anteriores + 14 novas); `Existente/skills/` ficou com 203 pastas restantes (era 217).
 
 ### Grupo C — Engenharia, arquitetura e qualidade (Kimi + Manus, ≈30)
 
@@ -164,13 +184,13 @@ Este arquivo registra skills de pacotes externos que ainda **não foram promovid
 
 | Situação | Quantidade |
 |---|---:|
-| Manus: aguardando incorporação seletiva em skills existentes | 13 (20 originais − 7 já elevadas para `skill-manus-raised/`, ver sessão 2026-08-20 acima) |
+| Manus: aguardando incorporação seletiva em skills existentes | 7 (20 originais − 13 já elevadas: 7 em 2026-08-20, 6 no Grupo G em 2026-08-22) |
 | Manus: em quarentena | 1 |
-| Kimi: skills `Existente` aguardando análise de aprimoramento | ~229 (254 originais − 25 já elevadas para `Existente-raised/`, ver sessão 2026-08-20 acima) |
+| Kimi: skills `Existente` aguardando análise de aprimoramento | 203 (254 originais − 39 já elevadas: 25 em 2026-08-20, 14 no Grupo E em 2026-08-23) |
 | Kimi: skills `Nova` aguardando decisão, reescrita ou retomada | 12 |
 | Kimi: específicas do produto/runtime, reservadas para terceiro momento | 6 |
-| **Total Kimi ainda pendente** | **~247** |
-| **Total geral ainda pendente** | **~268** |
+| **Total Kimi ainda pendente** | **221** |
+| **Total geral ainda pendente** | **229** |
 
 > Os números originais (254/272/293) e a reconciliação de 354 abaixo são o snapshot histórico anterior à sessão de 2026-08-20. As 25 pastas movidas para `Existente-raised/` (seção acima) saíram da fila ativa — a tabela de reconciliação abaixo não foi reescrita retroativamente para não arriscar erro aritmético, mas essas 25 entradas nela listadas já estão resolvidas.
 

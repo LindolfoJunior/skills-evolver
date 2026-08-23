@@ -410,6 +410,33 @@ async def paginate_via_load_more(page, button_selector, item_selector, max_click
     return await page.locator(item_selector).count()
 ```
 
+## Main Content Extraction (Article/Boilerplate Removal)
+
+Hand-rolled selectors for "the article text" are brittle across sites — every outlet nests its content differently. Instead of writing bespoke selectors per site, inject a content-extraction algorithm designed for exactly this: [Mozilla's Readability.js](https://github.com/mozilla/readability) (Apache-2.0, the same library behind Firefox Reader View). It strips nav, ads, sidebars, and comments, leaving just the article body — which then converts cleanly to Markdown or plain text.
+
+```python
+async def extract_main_content(page, readability_js_path="Readability.min.js"):
+    """Extract the main article content using Mozilla's Readability algorithm."""
+    with open(readability_js_path) as f:
+        await page.add_script_tag(content=f.read())
+
+    return await page.evaluate("""
+        () => {
+            const documentClone = document.cloneNode(true);
+            const article = new Readability(documentClone).parse();
+            return article ? {
+                title: article.title,
+                content: article.content,   // cleaned HTML
+                textContent: article.textContent,
+                excerpt: article.excerpt,
+                length: article.length,
+            } : null;
+        }
+    """)
+```
+
+Use this for news articles, blog posts, or documentation pages where you want "the readable content" rather than a specific field. For structured data (prices, listings, tables), the selector-based recipes above remain the right tool — Readability is for unstructured prose.
+
 ## Nested Data Extraction
 
 ### Comments with Replies (Threaded)

@@ -44,6 +44,17 @@ await page.add_init_script("""
 """)
 ```
 
+The JS override alone only hides the *property*; some anti-bot scripts detect the underlying Chromium automation flag itself (via CDP) before any page script runs. Pair it with a launch argument that disables that flag at the browser level:
+
+```python
+browser = await p.chromium.launch(
+    headless=True,
+    args=["--disable-blink-features=AutomationControlled"],
+)
+```
+
+Both layers are cheap to apply and address different detection points — use them together, not one or the other.
+
 ### 2. User Agent Configuration
 
 Match the user agent to the browser you are launching. A Chrome UA with Firefox-specific headers is a red flag.
@@ -97,6 +108,8 @@ context = await browser.new_context(
 )
 ```
 
+**Alternative: mobile device emulation.** Instead of spoofing a desktop viewport, emulate a real phone (mobile UA + matching small viewport, e.g. 375x812 for an iPhone). Many sites apply lighter bot-detection to mobile traffic and serve a simpler page, so this can succeed where desktop stealth fails — worth trying as a fallback when desktop spoofing is still detected.
+
 ### 4. Navigator Properties Hardening
 
 ```python
@@ -143,6 +156,19 @@ STEALTH_INIT = """
             saveData: false,
         }),
     });
+
+    // window.chrome (absent in headless, present in every real Chrome install)
+    window.chrome = { runtime: {} };
+
+    // Permissions API mismatch: headless reports 'denied' for notifications
+    // while navigator.permissions and Notification.permission disagree — a
+    // well-known automation tell. Make them agree.
+    const originalQuery = window.navigator.permissions.query;
+    window.navigator.permissions.query = (parameters) => (
+        parameters.name === 'notifications'
+            ? Promise.resolve({ state: Notification.permission })
+            : originalQuery(parameters)
+    );
 """
 
 await context.add_init_script(STEALTH_INIT)
@@ -351,6 +377,41 @@ Do NOT pass these flags — they are headless-detection signals:
 - `--no-sandbox` (security risk, detectable)
 - `--disable-setuid-sandbox` (same as above)
 
+## Detecting Anti-Bot Challenge Pages
+
+Interstitials (Cloudflare's "Checking your browser" / "Just a moment", hCaptcha, Turnstile) are not fatal errors — they are a signal to wait longer or escalate the stealth stack, not to give up immediately. Check for them explicitly instead of only looking at the HTTP status code:
+
+```python
+async def detect_challenge_page(page):
+    """Return True if the current page is an anti-bot interstitial."""
+    return await page.evaluate("""
+        () => {
+            const text = document.body.innerText;
+            return text.includes('Checking your browser') ||
+                   text.includes('Just a moment') ||
+                   document.querySelector('iframe[src*="challenges.cloudflare.com"]') !== null ||
+                   document.querySelector('iframe[src*="hcaptcha.com"]') !== null;
+        }
+    """)
+
+# Usage after navigation
+await page.goto(url, wait_until="domcontentloaded")
+if await detect_challenge_page(page):
+    await page.wait_for_timeout(10000)  # give the challenge time to resolve
+    if await detect_challenge_page(page):
+        # Still blocked — escalate: headed mode, proxy, or a CAPTCHA-solving service
+        raise BlockedByAntiBot(url)
+```
+
+**Escalation ladder:** apply the cheapest sufficient technique, and only move to the next rung when you observe a concrete blocking signal (403/429, a detected challenge page, or empty content where content is expected) — not preemptively:
+1. Plain HTTP request (no browser at all) if the page doesn't need JavaScript
+2. Headless Playwright with default settings
+3. Headless Playwright with the stealth stack above (webdriver removal, launch flag, UA/viewport, navigator hardening)
+4. Headed mode, mobile emulation, or a residential proxy
+5. A CAPTCHA-solving service or a managed anti-bot browser provider, as a last resort
+
+Two techniques that show up in write-ups but are **not** reliable on their own: changing only the User-Agent string (every other signal still says "automation"), and running behind Docker/container isolation (isolation affects nothing that anti-bot fingerprinting inspects).
+
 ## Behavioral Evasion
 
 ### Mouse Movement Simulation
@@ -441,13 +502,14 @@ async def test_stealth(page):
 
 For most automation tasks, apply these in order of priority:
 
-1. **WebDriver flag removal** — Critical, takes 2 lines
+1. **WebDriver flag removal** — Critical, takes 2 lines (JS override + `--disable-blink-features=AutomationControlled` launch arg)
 2. **Custom user agent** — Critical, takes 1 line
-3. **Viewport configuration** — High priority, takes 1 line
+3. **Viewport configuration** — High priority, takes 1 line (or swap to mobile emulation if desktop is still detected)
 4. **Request delays** — High priority, add random.uniform() calls
-5. **Navigator properties** — Medium priority, init script block
+5. **Navigator properties** — Medium priority, init script block (include the `window.chrome` and `permissions.query` mocks, not just plugins/languages)
 6. **Chrome channel** — Medium priority, one launch option
 7. **WebGL override** — Low priority unless hitting advanced anti-bot
 8. **Canvas noise** — Low priority unless hitting advanced anti-bot
 9. **Proxy rotation** — Only for high-volume or repeated scraping
 10. **Behavioral simulation** — Only for sites with behavioral analysis
+11. **Challenge-page detection** — Always, when scraping at scale: treat a detected interstitial as "wait and retry," not as a fatal error

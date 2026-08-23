@@ -14,3 +14,5 @@
 | `process-analysis` | Process map, diagnosis, improvement plan | Current state, evidence, risks, future state, owners |
 
 Escalate to legal review when the artifact creates obligations, interprets law, addresses litigation, or changes contractual rights.
+
+For `procedure` artifacts (SOP, checklist, process guide), use the document structure and elicitation tactics in `references/procedure-sop.md`.

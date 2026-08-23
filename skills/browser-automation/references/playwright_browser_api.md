@@ -247,6 +247,49 @@ data = await page.evaluate("""
 """)
 ```
 
+### Reading Page State Without Screenshots
+
+When an agent just needs to know what's on the page — not how it looks — a screenshot is the expensive option: it's slow to capture and burns vision tokens on every call. Prefer a text or structural read first, and reserve screenshots for genuinely visual questions (layout, images, colors, a dialog that has no DOM-visible text).
+
+```python
+# Cheapest: visible text or full HTML
+text = await page.inner_text("body")
+html = await page.content()
+
+# Structured: the accessibility tree, without rendering pixels.
+# Gives you roles, names and states for every interactive element —
+# enough to decide what to click without a screenshot.
+tree = await page.accessibility.snapshot()
+
+# Newer Playwright versions expose the same idea per-locator:
+# aria = await page.locator("main").aria_snapshot()
+```
+
+If you do need a screenshot to resolve an ambiguous click target, annotate it instead of guessing raw pixel coordinates: overlay a numbered marker on each interactive element's bounding box before taking the screenshot, then ask for "click element 7" rather than an (x, y) guess. This "set-of-mark" style screenshot is far less error-prone than clicking blind coordinates when selectors alone can't disambiguate.
+
+```python
+async def annotate_interactive_elements(page):
+    """Draw numbered badges over clickable elements and return the index map."""
+    handles = await page.query_selector_all("a, button, input, select, [role=button]")
+    index_map = {}
+    for i, handle in enumerate(handles):
+        box = await handle.bounding_box()
+        if not box:
+            continue
+        index_map[i] = await handle.evaluate("el => el.outerHTML.slice(0, 80)")
+        await page.evaluate("""
+            ([x, y, i]) => {
+                const badge = document.createElement('div');
+                badge.textContent = i;
+                badge.style.cssText = `position:fixed;left:${x}px;top:${y}px;background:red;
+                    color:white;font-size:10px;padding:1px 3px;z-index:999999;`;
+                document.body.appendChild(badge);
+            }
+        """, [box["x"], box["y"], i])
+    await page.screenshot(path="annotated.png")
+    return index_map
+```
+
 ### Screenshots & PDF
 
 ```python
