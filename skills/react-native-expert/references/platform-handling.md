@@ -171,6 +171,37 @@ function Screen() {
 }
 ```
 
+## ScreenContainer Pattern (Background Behind Status Bar)
+
+Plain `SafeAreaView` alone leaves a background gap above the notch/status bar in dark mode, because it draws its background only within the safe bounds. Wrap it in an outer `View` that owns the full-bleed background, with `SafeAreaView` only bounding the content:
+
+```typescript
+function ScreenContainer({ children, edges = ['top', 'left', 'right'], style }: {
+  children: React.ReactNode; edges?: Edge[]; style?: StyleProp<ViewStyle>;
+}) {
+  return (
+    <View style={styles.fullBleed /* owns bg-background, extends behind status bar */}>
+      <SafeAreaView edges={edges} style={[styles.flex, style]}>
+        {children}
+      </SafeAreaView>
+    </View>
+  );
+}
+```
+
+Use this wrapper for every screen instead of `SafeAreaView` directly; pass `edges={['top','bottom','left','right']}` for full-screen modals, omit `bottom` when a tab bar already handles it.
+
+## Common Native Crash / Bug Patterns
+
+| Symptom | Cause | Fix |
+|---|---|---|
+| iOS crash inside a gesture callback | Gesture Handler callbacks run as UI-thread worklets; calling JS directly throws | Wrap the JS call with `runOnJS(fn)()`, or set `.runOnJS(true)` on the gesture |
+| Web white-screen/crash with an animated SVG | `Animated.createAnimatedComponent(Svg)` is not supported on web | Wrap the plain `<Svg>` in `<Animated.View>` instead of animating the SVG component itself |
+| `Pressable` `onPress` never fires (NativeWind/Tailwind setups) | `className` is disabled on `Pressable` in some NativeWind configs | Pass interaction/layout styles via `style`, not `className`, on `Pressable` |
+| Gestures don't respond at all | Missing root wrapper | Ensure `GestureHandlerRootView` wraps the whole app once, at the root |
+| `expo-file-system` deprecation warnings (SDK 54+) | Default import now points at the new experimental API | Default to `import * as FileSystem from "expo-file-system/legacy"`; opt into `expo-file-system/next` (`new File(uri).base64()`) only if you need it |
+| iOS: reading a `MediaLibrary.getAssetsAsync()` result fails | Its `uri` is a `ph://` reference, not a readable file path | Call `MediaLibrary.getAssetInfoAsync()` first and read `localUri` |
+
 ## Quick Reference
 
 | API | Purpose |

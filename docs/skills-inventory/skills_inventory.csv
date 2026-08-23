@@ -86,6 +86,7 @@ Design & UX/UI,ui-design-system,skills/ui-design-system/SKILL.md,"Gera tokens de
 Design & UX/UI,ux-researcher-designer,skills/ux-researcher-designer/SKILL.md,"Conduz pesquisa UX, personas, jornadas do usuário e testes de usabilidade."
 Design & UX/UI,visual-page-builder,skills/visual-page-builder/SKILL.md,Gera páginas HTML autocontidas que explicam qualquer conceito visualmente.
 Design & UX/UI,workflow-visualizer,skills/workflow-visualizer/SKILL.md,Mapeia qualquer sistema ou workflow como um diagrama HTML interativo.
+Desenvolvimento Backend/Standalone/Linguagens,browser-game-developer,skills/browser-game-developer/SKILL.md,Constrói jogos de navegador (Babylon.js/Three.js/PixiJS) com pipeline de risco-primeiro e verificação visual.
 Desenvolvimento Backend/Standalone/Linguagens,cli-developer,skills/cli-developer/SKILL.md,"Constrói ferramentas CLI com parsing de argumentos, prompts interativos e completions."
 Desenvolvimento Backend/Standalone/Linguagens,code-documenter,skills/code-documenter/SKILL.md,"Gera documentação técnica: docstrings, specs OpenAPI, JSDoc e guias de usuário."
 Desenvolvimento Backend/Standalone/Linguagens,cpp-pro,skills/cpp-pro/SKILL.md,Escreve e otimiza aplicações C++ modernas com C++20/23 e alta performance.

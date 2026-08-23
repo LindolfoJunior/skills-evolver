@@ -122,7 +122,30 @@ app.get('/events', (req, res) => {
     sseManager.removeClient(res);
   });
 });
+```
 
+### Proxying an Upstream SSE Stream (e.g. an LLM streaming response)
+
+The pattern above serves SSE data your own handler produces. When the handler instead **relays an already-open upstream SSE stream** (proxying a streaming LLM call, for example), listen for the client disconnecting on the **response** object's `close` event, not the **request**'s — and guard it with a `finished` flag set once the upstream stream ends naturally:
+
+```javascript
+app.get('/proxy-stream', async (req, res) => {
+  res.setHeader('Content-Type', 'text/event-stream');
+  let finished = false;
+
+  const upstream = await fetchUpstreamSSE(); // returns a readable stream
+  upstream.on('data', (chunk) => res.write(chunk));
+  upstream.on('end', () => { finished = true; res.end(); });
+
+  res.on('close', () => {
+    if (!finished) upstream.destroy(); // client actually left
+  });
+});
+```
+
+Listening on `req.on('close')` instead (or omitting the `finished` guard) aborts the upstream request right after the first event is flushed, because the request stream can fire `close` before the proxied response finishes — a common bug when adding `stream: true` support to an existing non-streaming LLM helper.
+
+```javascript
 // Broadcast to all clients
 setInterval(() => {
   sseManager.broadcast('update', {

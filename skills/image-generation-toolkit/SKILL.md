@@ -38,7 +38,7 @@ Novos engines (por exemplo, um futuro achado do Manus ou de outro pacote) entram
 - **Caminho de salvamento**: nunca deixe um asset referenciado pelo projeto apenas no diretório temporário/padrão do engine (`$CODEX_HOME/generated_images/...` ou equivalente) — mova/copie para o workspace antes de finalizar.
 - **Nomenclatura de versão**: não sobrescreva um asset existente sem pedido explícito; use um nome irmão versionado (`hero-v2.png`).
 - **Prompt**: normalize prompts já detalhados; só amplie prompts genéricos quando a ampliação melhorar materialmente o resultado. Ver `references/prompting.md` e `references/sample-prompts.md` de `.system/imagegen` como base de princípios (não copiar verbatim: reescrever aqui qualquer princípio que valha para todos os engines).
-- **Imagens de referência**: cheque se o engine ativo aceita caminho local ou exige URL pública (Kimi exige) antes de montar o comando.
+- **Imagens de referência**: cheque se o engine ativo aceita caminho local ou exige URL pública antes de montar o comando. Esse é um padrão recorrente entre provedores, não peculiaridade de um só: o gateway Kimi rejeita caminho local em `--reference-image`, e o mesmo vale para `file://`/blob URLs em chamadas de visão/edição de imagem em outras integrações — quando o engine exigir URL pública, faça upload para o storage do projeto primeiro e passe a URL resultante.
 
 ## Manutenção e evolução
 

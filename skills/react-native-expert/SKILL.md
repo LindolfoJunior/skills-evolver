@@ -60,6 +60,8 @@ Load detailed guidance based on context:
 - Ignore memory leaks from subscriptions
 - Skip platform-specific testing
 - Use waitFor/setTimeout for animations (use Reanimated)
+- Apply `className` directly to `Pressable` (NativeWind/Tailwind setups) — `onPress` silently stops firing; pass interaction styles via `style` instead
+- Write Zustand selectors that return new objects/arrays inline — unstable references cause stale renders or render loops; subscribe to the raw slice and derive with `useMemo`
 
 ## Code Examples
 

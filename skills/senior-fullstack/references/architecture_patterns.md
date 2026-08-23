@@ -532,6 +532,31 @@ function requireAuth(req, res, next) {
 }
 ```
 
+### Cross-Platform Auth (Web + Native Sharing One API)
+
+When a web client and a native (React Native/Expo) client hit the same typed API layer (tRPC, REST), the two platforms need different token storage even though the server-side procedures are shared:
+
+| Platform | Auth transport | Token storage |
+|---|---|---|
+| Web | HTTP-only cookie, sent automatically | Browser cookie jar (not readable by JS) |
+| iOS/Android | Bearer token in the `Authorization` header | `expo-secure-store` (or platform keychain equivalent) |
+
+Gate protected procedures with a single middleware/guard (e.g. tRPC's `protectedProcedure`) that accepts either transport and populates `ctx.user`; public procedures stay on `publicProcedure` so unauthenticated features (health checks, public content) don't force a login.
+
+**Frontend MUST explicitly handle the unauthorized case** for every protected call — an uncaught 401 otherwise surfaces as a silent failure or an unrelated error message:
+
+```typescript
+try {
+  await api.someProtectedEndpoint.mutate(data);
+} catch (error) {
+  if (error.data?.code === "UNAUTHORIZED") {
+    router.push("/login");
+    return;
+  }
+  throw error;
+}
+```
+
 ---
 
 ## Decision Matrix

@@ -707,7 +707,7 @@ Response (JSON array only):"""
 | No schema in prompt | Model invents structure | Always specify expected schema |
 | Ambiguous field names | Inconsistent extraction | Use descriptive names with examples |
 | Missing null handling | Errors on optional fields | Explicitly state "null if not found" |
-| Complex nested schemas | Inconsistent output | Flatten when possible |
+| Complex nested schemas | Inconsistent output, or the API rejects/mishandles the schema entirely | Flatten when possible; if the structure is genuinely nested (arrays of objects) and the provider's strict `json_schema` mode won't take it, drop to the looser `json_object` mode and describe the exact shape in the system prompt instead |
 | No validation | Silent failures | Always validate with Pydantic/Zod |
 | Large schemas | Token waste, confusion | Split into multiple calls |
 

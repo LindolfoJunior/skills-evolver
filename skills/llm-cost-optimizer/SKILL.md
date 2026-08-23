@@ -82,6 +82,8 @@ Route by task complexity, not by default. Use a lightweight classifier or rule e
 
 Even routing 20% of traffic to a cheaper model produces meaningful savings. Start there.
 
+**Cheap-first batch pattern:** for large batches, run every item on the cheapest adequate model first, apply a programmatic quality gate (schema validation, length check, confidence field), then re-run only the failures on a stronger model. This typically cuts spend by an order of magnitude versus running the whole batch on a premium model, because most items pass the cheap pass.
+
 ### 2. Prompt Caching (40–90% reduction on cacheable traffic)
 
 Supported by Anthropic (`cache_control`), OpenAI (automatic on some models), Google (context caching).
@@ -102,6 +104,16 @@ LLMs over-generate by default. Force conciseness:
 - Stop sequences: define terminators for list and structured outputs
 
 **Flag immediately** if `max_tokens` is not set per endpoint -- every uncapped endpoint is a cost leak.
+
+**The output-cap parameter is not the same across reasoning-model families** -- using the wrong one either silently truncates output or lets reasoning eat the whole budget:
+
+| Family | Correct cap param | Failure mode if wrong |
+|---|---|---|
+| OpenAI `o`/GPT reasoning models | `max_completion_tokens` (leaves reasoning unconstrained) | Using `max_tokens` truncates the visible answer once reasoning tokens consume the budget |
+| Anthropic Claude (extended thinking) | `max_tokens`, strictly **greater than** `thinking.budget_tokens` | `max_tokens <= budget_tokens` is rejected outright (400) |
+| Google Gemini | `max_tokens` only | Passing `max_completion_tokens` causes `content: null` with `finish_reason: "length"` regardless of budget size -- omit the param entirely if unsure |
+
+Verify against the live model catalog/docs before shipping a cap; provider parameter names and defaults change.
 
 ### 4. Prompt Compression (15–30% input token reduction)
 

@@ -1,6 +1,6 @@
 # Inventário de Skills do Hub Compartilhado
 
-**Total de skills catalogadas:** 455 (449 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
+**Total de skills catalogadas:** 456 (450 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
 **Data:** 22/08/2026
 
 ## Sumário por categoria
@@ -14,7 +14,7 @@
 | Desenvolvimento Web | 33 |
 | Jurídico & Regulatório | 28 |
 | QA & Testes | 22 |
-| Desenvolvimento Backend/Standalone/Linguagens | 22 |
+| Desenvolvimento Backend/Standalone/Linguagens | 23 |
 | Ciência de Dados & IA/ML | 22 |
 | Produto & Gestão de Projetos | 20 |
 | Segurança & Compliance Técnico | 19 |
@@ -28,7 +28,7 @@
 | Desenvolvimento Mobile | 4 |
 | Redes & Firewall | 2 |
 | Skills de Sistema do Hub | 6 |
-| **Total** | **455** |
+| **Total** | **456** |
 
 ---
 
@@ -143,6 +143,7 @@
 
 | Skill | Arquivo Principal | Objetivo |
 |---|---|---|
+| browser-game-developer | skills/browser-game-developer/SKILL.md | Constrói jogos de navegador (Babylon.js/Three.js/PixiJS) com pipeline de risco-primeiro e verificação visual. |
 | cli-developer | skills/cli-developer/SKILL.md | Constrói ferramentas CLI com parsing de argumentos, prompts interativos e completions. |
 | code-documenter | skills/code-documenter/SKILL.md | Gera documentação técnica: docstrings, specs OpenAPI, JSDoc e guias de usuário. |
 | cpp-pro | skills/cpp-pro/SKILL.md | Escreve e otimiza aplicações C++ modernas com C++20/23 e alta performance. |

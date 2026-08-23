@@ -142,6 +142,35 @@ useEffect(() => {
 }, []);
 ```
 
+## Pitfall: StrictMode Double-Mounts Imperative Engines
+
+Dev-mode `StrictMode` mounts effects twice to surface missing cleanup. For an imperative, non-React engine owned by a single canvas (Babylon.js, Three.js, PixiJS, a WebGL/audio context) this isn't just a wasted render — the second mount creates a **second live engine instance** on the same canvas/context if init isn't idempotent, since the engine has no virtual-DOM diffing to dedupe against.
+
+Guard init with a ref flag instead of relying on the cleanup function alone:
+
+```tsx
+function useEngine(canvasRef: RefObject<HTMLCanvasElement>) {
+  const engineRef = useRef<Engine | null>(null);
+  const initialized = useRef(false);
+
+  useEffect(() => {
+    if (initialized.current) return; // StrictMode's second effect call is a no-op
+    initialized.current = true;
+
+    const engine = new Engine(canvasRef.current!);
+    engineRef.current = engine;
+
+    return () => {
+      engine.dispose();
+      engineRef.current = null;
+      initialized.current = false;
+    };
+  }, []);
+}
+```
+
+Also handle resize explicitly — most of these engines need a non-zero-size canvas at creation and won't pick up container resizes on their own: call the engine's own `resize()`/`setSize()` from a `window` `resize` listener (or a `ResizeObserver` on the canvas), not just from CSS.
+
 ## Pitfall: Unstable Query Input Causes Infinite Refetch Loop
 
 Passing a freshly-created object, array, or `Date` as a data-fetching hook's input creates a new reference every render — TanStack Query/SWR treat that as "the input changed" and refetch, which re-renders, which creates a new reference again:

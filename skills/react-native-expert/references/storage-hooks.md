@@ -157,6 +157,21 @@ const useSettingsStore = create<SettingsStore>()(
 );
 ```
 
+## Zustand Selector Stability
+
+Selectors must return a stable reference across renders — an inline object/array literal is a new reference every call, which re-triggers the subscriber even when the underlying data didn't change (stale renders, or outright render loops):
+
+```typescript
+// ❌ Bad: new array reference every render — subscriber never settles
+const entries = useStore((s) => s.state.entries.filter((e) => e.active));
+
+// ✅ Good: subscribe to the raw slice, derive with useMemo
+const rawEntries = useStore((s) => s.state.entries);
+const entries = useMemo(() => rawEntries.filter((e) => e.active), [rawEntries]);
+```
+
+Subscribe to data, not functions or computed values, and keep derivation outside the selector.
+
 ## Quick Reference
 
 | Storage | Speed | Async | Use Case |

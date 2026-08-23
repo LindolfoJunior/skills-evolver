@@ -14,7 +14,7 @@ Status de cada grupo é rastreado aqui conforme avançamos (`pendente` / `em and
 
 | Ordem | Grupo | Tema | Fontes | Qtd. aprox. | Status |
 |---|---|---|---|---:|---|
-| 1 | **G** | IA/LLM, mobile e meta-skills | Manus | 6 | pendente |
+| 1 | **G** | IA/LLM, mobile e meta-skills | Manus | 6 | concluído (2026-08-22) |
 | 2 | **E** | Automação, e-mail e operações | Kimi | 14 | pendente |
 | 3 | **C** | Engenharia, arquitetura e qualidade | Kimi + Manus | ≈30 | pendente |
 | 4 | **D** | Documentos, mídia e apresentações | Kimi + Manus | ≈30 | pendente |
@@ -25,9 +25,25 @@ Status de cada grupo é rastreado aqui conforme avançamos (`pendente` / `em and
 | 9 | **I** | Kimi runtime/produto — 3º momento | Kimi | 6 | pendente |
 | 10 | **J** | Quarentena | Manus | 1 | bloqueado até 1–9 fecharem |
 
-### Grupo G — IA/LLM, mobile e meta-skills (Manus, 6)
+### Grupo G — IA/LLM, mobile e meta-skills (Manus, 6) — concluído em 2026-08-22
 
-`builtin-llm-models` (→ `llm-cost-optimizer`, `prompt-engineer`), `webdev-llm-integration` (→ `claude-api`, `llm-cost-optimizer`, `prompt-engineer`), `webdev-readme-mobile` (→ `react-native-expert`), `webdev-readme-mobile-backend` (→ `react-native-expert`, `senior-fullstack`), `skill-creator` Manus (→ `.system/skill-creator`), `game-dev` (→ `game-developer`).
+| Fonte Manus | Destino no hub | Resultado |
+|---|---|---|
+| `builtin-llm-models` | `llm-cost-optimizer` | Incorporado: armadilha de parâmetro de limite de saída por família de modelo (GPT `max_completion_tokens` vs Claude `max_tokens` > `budget_tokens` vs Gemini `max_tokens`-only, com o modo de falha de cada uma), e o padrão de lote "barato primeiro + gate de qualidade + reprocessa só as falhas" no Model Routing |
+| `webdev-llm-integration` + `webdev-readme-mobile-backend` | `prompt-engineer` | Incorporado: fallback para `json_object` + schema descrito no prompt quando o schema é genuinamente aninhado e o modo estrito `json_schema` não aceita bem, reforçando a linha de pitfall já existente |
+| `webdev-llm-integration` + `webdev-readme-mobile-backend` | `websocket-engineer` | Incorporado: `references/alternatives.md` — seção nova sobre proxy de stream SSE de upstream (ouvir `close` do `res`, não do `req`, com flag `finished`), distinto de servir SSE próprio |
+| `webdev-readme-mobile` | `react-native-expert` | Incorporado: padrão `ScreenContainer` (fundo full-bleed atrás da SafeArea), tabela de crash/bug patterns (worklet `runOnJS`, `AnimatedSvg` no web, `Pressable` com `className`, `expo-file-system/legacy`, `ph://` do MediaLibrary), gotcha de estabilidade de seletor Zustand |
+| `webdev-readme-mobile-backend` | `senior-fullstack` | Incorporado: `references/architecture_patterns.md` — seção nova "Cross-Platform Auth" (bearer+secure-store nativo vs cookie httpOnly web sobre a mesma camada de API) + padrão de tratamento de `UNAUTHORIZED` no frontend |
+| `skill-creator` (Manus) | `skills/skill-creator` (hub, não `.system/`) | **Sem incorporação** — conteúdo é a mesma metodologia oficial já presente (e mais evoluída) no `skill-creator` autoral do hub; nada de novo nos 3 references comparados |
+| `game-dev` (Babylon.js/godogen) | `game-developer` | **Sem incorporação nesse destino** — `game-developer` é Unity/Unreal nativo, domínio distinto de jogos browser; o gotcha de StrictMode/resize de canvas foi para `react-expert` (`references/hooks-patterns.md`) |
+| `game-dev` (Babylon.js/godogen) | **`browser-game-developer` (skill nova)** | Incorporado como skill própria — não existia par no hub para jogos de navegador (Babylon.js/Three.js/PixiJS/Phaser). Metodologia do pipeline godogen reescrita de forma agnóstica de produto: risco-primeiro (`references/decomposer.md`), arquitetura de ownership objeto-dono-do-node-do-engine (`references/architecture.md`), scaffold + contrato de hot-reload (`references/scaffold.md`), padrões de módulo de cena (`references/scene-generation.md`), metodologia de planejamento/priorização de assets com técnica âncora→derivado (`references/visual-target-and-assets.md`, aponta para `image-generation-toolkit` em vez de prescrever uma API), disciplina de verificação visual "confie na imagem, não no código" + gotchas de engine/browser (`references/verification-and-quirks.md`) |
+| `webdev-llm-integration`, `webdev-readme-mobile-backend` | `image-generation-toolkit` | Incorporado: reforço do princípio "engine pode exigir URL pública para imagem de referência/entrada" com uma segunda fonte corroborando (visão do Manus LLM + geração de imagem), generalizando além do gateway Kimi |
+
+Nenhum código/config proprietário Manus foi copiado (WebDev/tRPC/Drizzle scaffolding, helpers `manus-*`, economia em centavos do gerador de assets do Manus, catálogo de modelos com IDs proprietários) — só princípios, metodologia e gotchas técnicos reescritos nos termos do hub. `browser-game-developer` é a primeira skill totalmente nova promovida a partir de todo o lote já elevado (as 7 pastas Manus + as 25 Kimi de `Existente-raised`) — em todos os outros casos a decisão foi reforçar uma skill já existente ou descartar (ex.: `ui-blueprint` e `split-test-evaluator` no lote Kimi, sem incorporação em lugar nenhum). As demais entradas da tabela acima do Grupo G aprimoraram skills já existentes.
+
+#### Separação física: pastas-fonte Manus movidas para `skill-manus-raised`
+
+As 6 pastas-fonte acima foram movidas de `work/skill-manus/<nome>` para `work/skill-manus-raised/<nome>`. **Nenhuma sessão futura deve reanalisá-las.** `work/skill-manus/` ficou com 7 pastas restantes: `finance-pro-playbooks` (Grupo B), `gws-best-practices` + `persistent-computing` (Grupo C), `imagegen` + `manus-pptx` + `typst-pdf-maker` + `webdev-image-generation` (Grupo D), além de `data-backup-restoration` (Grupo J, quarentena) e `INVENTARIO.md`.
 
 ### Grupo E — Automação, e-mail e operações (Kimi, 14)
 
