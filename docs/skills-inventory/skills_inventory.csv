@@ -100,7 +100,9 @@ Desenvolvimento Backend/Standalone/Linguagens,golang-pro,skills/golang-pro/SKILL
 Desenvolvimento Backend/Standalone/Linguagens,java-architect,skills/java-architect/SKILL.md,Constrói aplicações Java enterprise com Spring Boot 3.x e programação reativa.
 Desenvolvimento Backend/Standalone/Linguagens,javascript-pro,skills/javascript-pro/SKILL.md,"Escreve e refatora JavaScript moderno com ES2023+, async/await e Node.js."
 Desenvolvimento Backend/Standalone/Linguagens,karpathy-coder,skills/karpathy-coder/SKILL.md,Aplica os 4 princípios de codificação de Karpathy: simplicidade e mudanças cirúrgicas.
+Desenvolvimento Backend/Standalone/Linguagens,programming-mentor,skills/programming-mentor/SKILL.md,"Tutor socrático interativo de programação: ensina em vez de entregar a solução pronta."
 Desenvolvimento Backend/Standalone/Linguagens,python-pro,skills/python-pro/SKILL.md,"Constrói aplicações Python 3.11+ com type safety, async e testes pytest."
+Desenvolvimento Backend/Standalone/Linguagens,repo-health-auditor,skills/repo-health-auditor/SKILL.md,"Analisa histórico git: hotspot de churn, ownership/blame e secret-scan de todo o histórico."
 Desenvolvimento Backend/Standalone/Linguagens,rust-engineer,skills/rust-engineer/SKILL.md,"Escreve e depura Rust idiomático com ownership, lifetimes e concorrência async."
 Desenvolvimento Backend/Standalone/Linguagens,salesforce-developer,skills/salesforce-developer/SKILL.md,"Escreve Apex, Lightning Web Components e integrações na plataforma Salesforce."
 Desenvolvimento Backend/Standalone/Linguagens,senior-backend,skills/senior-backend/SKILL.md,"Projeta e implementa APIs REST, microsserviços e autenticação backend."

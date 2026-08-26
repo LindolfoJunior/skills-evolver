@@ -1,6 +1,6 @@
 # Inventário de Skills do Hub Compartilhado
 
-**Total de skills catalogadas:** 457 (451 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
+**Total de skills catalogadas:** 459 (453 na raiz de `skills/` + 6 skills de sistema em `skills/.system/`)
 **Data:** 23/08/2026
 
 ## Sumário por categoria
@@ -14,7 +14,7 @@
 | Desenvolvimento Web | 33 |
 | Jurídico & Regulatório | 28 |
 | QA & Testes | 22 |
-| Desenvolvimento Backend/Standalone/Linguagens | 23 |
+| Desenvolvimento Backend/Standalone/Linguagens | 25 |
 | Ciência de Dados & IA/ML | 22 |
 | Produto & Gestão de Projetos | 20 |
 | Segurança & Compliance Técnico | 20 |
@@ -28,7 +28,7 @@
 | Desenvolvimento Mobile | 4 |
 | Redes & Firewall | 2 |
 | Skills de Sistema do Hub | 6 |
-| **Total** | **457** |
+| **Total** | **459** |
 
 ---
 
@@ -157,7 +157,9 @@
 | java-architect | skills/java-architect/SKILL.md | Constrói aplicações Java enterprise com Spring Boot 3.x e programação reativa. |
 | javascript-pro | skills/javascript-pro/SKILL.md | Escreve e refatora JavaScript moderno com ES2023+, async/await e Node.js. |
 | karpathy-coder | skills/karpathy-coder/SKILL.md | Aplica os 4 princípios de codificação de Karpathy: simplicidade e mudanças cirúrgicas. |
+| programming-mentor | skills/programming-mentor/SKILL.md | Tutor socrático interativo de programação: ensina em vez de entregar a solução pronta. |
 | python-pro | skills/python-pro/SKILL.md | Constrói aplicações Python 3.11+ com type safety, async e testes pytest. |
+| repo-health-auditor | skills/repo-health-auditor/SKILL.md | Analisa histórico git: hotspot de churn, ownership/blame e secret-scan de todo o histórico. |
 | rust-engineer | skills/rust-engineer/SKILL.md | Escreve e depura Rust idiomático com ownership, lifetimes e concorrência async. |
 | salesforce-developer | skills/salesforce-developer/SKILL.md | Escreve Apex, Lightning Web Components e integrações na plataforma Salesforce. |
 | senior-backend | skills/senior-backend/SKILL.md | Projeta e implementa APIs REST, microsserviços e autenticação backend. |
