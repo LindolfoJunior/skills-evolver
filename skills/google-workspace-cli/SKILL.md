@@ -222,6 +222,14 @@ gws schema sheets.spreadsheets.values.update
 gws sheets spreadsheets values get --params '{"spreadsheetId": "<SHEET_ID>", "range": "Sheet1!A1:D10"}'
 ```
 
+### Docs & Slides Content
+
+Two different jobs need two different tools — see `references/gws-command-reference.md` for details:
+
+- **Editing an existing Doc** (with comments, suggestions, or collaborators): use `gws docs documents batchUpdate` to edit in place. It's the only path that preserves comments and suggestions — replacing the file's content does not.
+- **Creating a new Doc/Sheet/Slide deck with rich formatting**: it's often faster to generate the file locally (e.g. `python-docx`, `openpyxl`, `python-pptx`) and upload it via `gws drive files create --upload <path> --json '{"mimeType": "application/vnd.google-apps.document"}'` — the Google-Workspace `mimeType` in the request body triggers automatic conversion from the uploaded Office format.
+- **Inserting text into Slides**: `\n` starts a new paragraph/bullet; `\v` (vertical tab) is a soft line break within the same bullet. Mixing them up is a common cause of unwanted blank bullets or merged lines.
+
 ---
 
 ## Workflow 3: Calendar & Meetings
@@ -329,6 +337,7 @@ All scripts are stdlib-only, support `--json` output, and include demo mode with
 3. Rotate service account keys every 90 days
 4. Audit third-party OAuth app grants quarterly
 5. Use `--dry-run` before bulk destructive operations
+6. Prefer trash/archive over permanent deletion — `gws drive files delete`, `emptyTrash`, and similar hard-delete operations (across Drive, Gmail, Calendar) are irreversible. Move to trash first (or archive/unsubscribe) and only permanently delete after explicit user confirmation of that specific, irreversible step.
 
 ### Automation
 

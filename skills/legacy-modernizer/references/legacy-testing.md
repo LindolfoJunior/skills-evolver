@@ -368,6 +368,14 @@ def test_legacy_user_creation(legacy_db):
     assert user['email'] == "john@example.com"
 ```
 
+## Retiring Superseded Tests
+
+Once boundary tests exist for a refactored or consolidated module, don't keep the old fine-grained unit tests around alongside them — replace, don't layer:
+
+- Boundary tests assert on observable outcomes through the public interface, not internal state, so they survive the internal refactor that the old unit tests would have broken on.
+- Keeping superseded unit tests means every future internal change still has to satisfy assertions about implementation details, not behavior — that coupling is exactly what characterization testing exists to remove.
+- Rule of thumb: if a test only fails when internals change (not when behavior changes), it's testing structure, not behavior — delete it once a boundary test covers the same ground.
+
 ## Quick Reference
 
 | Test Type | Use When | Tool |

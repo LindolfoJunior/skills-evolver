@@ -16,7 +16,7 @@ Status de cada grupo é rastreado aqui conforme avançamos (`pendente` / `em and
 |---|---|---|---|---:|---|
 | 1 | **G** | IA/LLM, mobile e meta-skills | Manus | 6 | concluído (2026-08-22) |
 | 2 | **E** | Automação, e-mail e operações | Kimi | 14 | concluído (2026-08-23) |
-| 3 | **C** | Engenharia, arquitetura e qualidade | Kimi + Manus | ≈30 | pendente |
+| 3 | **C** | Engenharia, arquitetura e qualidade | Kimi + Manus | 30 | concluído (2026-08-23) |
 | 4 | **D** | Documentos, mídia e apresentações | Kimi + Manus | ≈30 | pendente |
 | 5 | **A** | Conteúdo, redação e marketing | Kimi | 85 | pendente (dividido em A1–A5) |
 | 6 | **B** | Produto, negócio e financeiro | Kimi + Manus | 58 | pendente (dividido em B1–B3) |
@@ -69,10 +69,43 @@ Nenhum código/config proprietário Kimi foi copiado (flags de CLI específicas 
 
 As 14 pastas-fonte da tabela acima foram movidas de `work/skills-do-sandbox-separated/Existente/skills/<nome>` para `work/skills-do-sandbox-separated/Existente-raised/skills/<nome>`. **Nenhuma sessão futura deve reanalisá-las.** `Existente-raised/` ficou com 39 pastas (25 anteriores + 14 novas); `Existente/skills/` ficou com 203 pastas restantes (era 217).
 
-### Grupo C — Engenharia, arquitetura e qualidade (Kimi + Manus, ≈30)
+### Grupo C — Engenharia, arquitetura e qualidade (Kimi + Manus, 30) — concluído em 2026-08-23
 
-Kimi: `code-documenter` (6: `code-mentor`, `code-to-chart`, `code-to-diagram`, `dev-guide-generator`, `dev-guide-writer`, `programming-tutor`) · `architecture-designer` restantes (4: `cross-platform-adapter`, `ddd-glossary-gen`, `domain-glossary`, `vibecoding-general-swarm`) · `performance-profiler` (3: `http-load-profiler`, `http-load-tester`, `py-perf-analyzer`) · `engineering-workflow` (2: `conventional-commit-gen`, `smart-commit-gen`) · `legacy-modernizer` (2: `code-arch-optimizer`, `deep-module-refactor`) · `terraform-engineer` (2: `terraform-deploy-pitfalls`, `terraform-deploy-traps`) · `kubernetes-specialist` (2: `k8s-cluster-ops`, `kubectl`) · `code-reviewer` (2: `git-repo-audit`, `repo-audit`) · `debugging-wizard` (2: `log-diagnostic`, `log-error-digest`) · `ci-cd-pipeline-builder` (1: `pipeline-blueprint`) · `playwright-expert` (1: `playwright-scraper-skill`) · `iso27001-audit-prep` (1: `iso-27001-evidence-collection`).
-Manus: `gws-best-practices` (→ `google-workspace-cli`), `persistent-computing` (→ `cloud-architect`, `devops-engineer`, `capacity-planner`).
+Analisado via 8 subagentes em paralelo (7 na primeira leva + 1 disparado depois para cobrir `legacy-modernizer`, que ficou de fora da primeira leva por engano — corrigido antes de mover as pastas-fonte). Revisão de qualidade por amostragem nos diffs antes de consolidar.
+
+| Fonte | Destino no hub | Resultado |
+|---|---|---|
+| `dev-guide-generator` + `dev-guide-writer` (duplicata en/zh) | `code-documenter` | Incorporado: heurística de escopo de tutorial (limite de ~200 palavras para pré-requisito antes de virar digressão), tiers must-know/nice-to-know, troubleshooting ordenado por probabilidade com guardrails (nunca `chmod 777` / desabilitar segurança como "solução"), seções de cheatsheet e checklist de qualidade de tutorial |
+| `code-to-chart` + `code-to-diagram` (duplicata) | `code-documenter` | Incorporado: técnica de gerar diagrama de arquitetura a partir do grafo de imports do código (scan → extrair imports por linguagem → resolver arestas internas → escolher granularidade → limitar tamanho do scan) |
+| `code-mentor` + `programming-tutor` (duplicata) | `code-documenter` | **Sem incorporação** — são tutores socráticos interativos (8 modos de ensino, log de progresso persistente), não geração de documentação. **Lacuna real**: não há skill de tutoria/mentoria interativa de programação no hub hoje |
+| `domain-glossary` + `ddd-glossary-gen` (duplicata) | `architecture-designer` | Incorporado: extração de linguagem ubíqua antes de desenhar fronteiras (glossário canônico, sinônimos redundantes, um termo cobrindo dois conceitos = fronteira errada), novo passo "1b" no workflow + `references/domain-glossary.md` |
+| `cross-platform-adapter` | `architecture-designer` | **Sem incorporação** — mismatch de domínio: é skill de adaptação de conteúdo para redes sociais (LinkedIn/Twitter/WeChat), nada a ver com arquitetura |
+| `vibecoding-general-swarm` | `architecture-designer` | **Sem incorporação** — mecânica de orquestração multi-agente proprietária (git worktree por subagente, layout de arquivo específico); o único princípio genuíno (spec antes de implementar) já está coberto pelo "design it twice" existente |
+| `http-load-profiler` + `http-load-tester` (duplicata) | `performance-profiler` | Incorporado: metodologia de rampa de concorrência escalonada + algoritmo de detecção de ponto de inflexão (4 regras: aceleração de p99, queda de eficiência de RPS/conexão, saturação, surto de erro), diferença de precisão de percentil wrk (HdrHistogram) vs. ab |
+| `py-perf-analyzer` | `performance-profiler` | Incorporado: profiling combinado CPU+memória em uma única execução, diff de snapshot `tracemalloc` para isolar crescimento vs. alocação estática, injeção de `@profile` via AST para rodar `line_profiler` sem `kernprof` |
+| `log-error-digest` + `log-diagnostic` (duplicata) | `debugging-wizard` | Incorporado: `references/log-analysis.md` novo — auto-detecção de formato de log, clustering de erro por normalização regex, normalização de severidade entre formatos, parsing de timestamp multi-formato, histograma de distribuição temporal |
+| `conventional-commit-gen` + `smart-commit-gen` (duplicata) | `engineering-workflow` | Incorporado: heurística de path/diff-stat classifica categorias estruturais de commit (docs/test/ci/build) mas não distingue feat/fix/refactor — isso exige ler a semântica do diff |
+| `git-repo-audit` + `repo-audit` (duplicata) | `code-reviewer` | Incorporado apenas: lista de formatos de credencial vazada sem padrão `nome = valor` (AWS AKIA, GitHub ghp_, Stripe sk_live_, JWT, bloco PEM etc.). **Sem incorporação** do restante — mismatch de domínio: são ferramentas de forense de repositório (hotspot de commits, ownership/blame, secret-scan de histórico completo), `code-reviewer` revisa diff/PR único, não histórico. **Lacuna real**: não há skill de forense/higiene de repositório no hub hoje |
+| `code-arch-optimizer` + `deep-module-refactor` (duplicata) | `legacy-modernizer` | Incorporado apenas: framework de 4 categorias de dependência para decidir quando vale introduzir um adapter/port, princípio "substitua, não empilhe" testes (aposentar teste unitário superado quando já existe teste de fronteira). **Sem incorporação** do fluxo principal — mismatch de domínio: é revisão de arquitetura/testabilidade genérica (competição de 3+ subagentes, RFC via `gh issue create`), não migração de sistema legado. Pode caber em `architecture-designer` ou `senior-architect` — não decidido |
+| `terraform-deploy-pitfalls` + `terraform-deploy-traps` (duplicata) | `terraform-engineer` | Incorporado: `references/operational-pitfalls.md` novo — armadilhas de ordenação de provisioner (timing de cloud-init, conflito local-exec/SSH, EACCES de permissão de volume, falha silenciosa de `set -e`), padrão de seed-data só no primeiro boot, colisão de nomenclatura entre ambientes, contaminação cross-ambiente de data source + anti-padrão `count` em data source, checklists de validação pré-deploy e zero-a-deploy |
+| `k8s-cluster-ops` + `kubectl` (duplicata) | `kubernetes-specialist` | **Sem incorporação** — conteúdo é referência de CLI `kubectl` genérica/textbook, já coberto com mais profundidade em `references/troubleshooting.md` e `multi-cluster.md` existentes; o próprio destino prioriza YAML declarativo sobre `kubectl` imperativo |
+| `pipeline-blueprint` | `ci-cd-pipeline-builder` | Incorporado: pin de imagem por SHA (não `latest`), OIDC em vez de secret de longa duração, "build once, promote the same artifact", checklist de segurança (auditoria de action de terceiros, scan de dependência/SAST, rotação de secret), tabela de estratégia de cache por ecossistema, padrões de service container, build-and-push Docker com tag SHA, detecção de mudança em monorepo, template `workflow_call` reutilizável, proteção de ambiente |
+| `playwright-scraper-skill` | `playwright-expert` | **Sem incorporação** — mismatch de domínio: é toolkit de scraping anti-bot (stealth, bypass Cloudflare), não teste E2E; conteúdo equivalente já foi incorporado a `browser-automation` no Grupo E |
+| `iso-27001-evidence-collection` | `iso27001-audit-prep` | Incorporado: seção "Evidence Quality Bar" — hierarquia de qualidade de evidência (export de API > relatório de sistema > export de config > screenshot > atestado) e limiares de "evidência velha" (90 dias acesso/config, 30 dias scan de vulnerabilidade, 12 meses treinamento/política/pentest) |
+| `gws-best-practices` (Manus) | `google-workspace-cli` | Incorporado: quando usar `batchUpdate` (preserva comentários/sugestões) vs. gerar localmente e fazer upload com `mimeType` do Google Workspace para conversão automática; distinção `\n` (novo parágrafo) vs. `\v` (quebra suave) em Slides; prática de segurança "preferir lixeira/arquivar a exclusão permanente" |
+| `persistent-computing` (Manus) | `cloud-architect` | Incorporado: matriz de decisão de tier de computação (serverless sem estado vs. instância persistente única vs. VM completa) + nota sobre estado em memória quebrar sob autoscaling horizontal em `references/gcp.md` |
+| `persistent-computing` (Manus) | `devops-engineer` | Incorporado: gotchas de migração de hospedagem (OAuth redirect preso ao domínio antigo, validar round-trip funcional real e não só health check, ambiente antigo não se auto-desativa após corte) em `references/deployment-strategies.md` |
+| `persistent-computing` (Manus) | `capacity-planner` | **Sem incorporação** — mismatch de domínio: `capacity-planner` é dimensionamento de headcount de operações humanas (Erlang-C), não capacidade de computação em nuvem |
+
+**Duas lacunas reais identificadas** (mesmo padrão do `browser-game-developer` e `incident-postmortem`), decisão pendente do usuário:
+1. Tutor socrático interativo de programação (`code-mentor`/`programming-tutor`) — sem skill correspondente no hub.
+2. Forense/higiene de repositório: hotspot de commits, ownership/blame, secret-scan de histórico completo (`git-repo-audit`/`repo-audit`) — sem skill correspondente no hub.
+
+Nenhum código/config proprietário foi copiado (scripts específicos de CLI, orquestração multi-agente proprietária, mecânica de produto Manus) — só técnicas reescritas em termos genéricos.
+
+#### Separação física: pastas-fonte movidas para `Existente-raised` / `skill-manus-raised`
+
+As 28 pastas-fonte Kimi da tabela acima foram movidas de `work/skills-do-sandbox-separated/Existente/skills/<nome>` para `Existente-raised/skills/<nome>` (total agora 67, era 39; `Existente/skills/` ficou com 175, era 203). As 2 pastas-fonte Manus foram movidas de `work/skill-manus/<nome>` para `work/skill-manus-raised/<nome>` (total agora 15; `work/skill-manus/` ficou com 5 pastas ainda pendentes de análise: `finance-pro-playbooks`, `imagegen`, `manus-pptx`, `typst-pdf-maker`, `webdev-image-generation` — mais quarentena e itens já promovidos). **Nenhuma sessão futura deve reanalisá-las.**
 
 ### Grupo D — Documentos, mídia e apresentações (Kimi + Manus, ≈30)
 
@@ -184,13 +217,13 @@ Este arquivo registra skills de pacotes externos que ainda **não foram promovid
 
 | Situação | Quantidade |
 |---|---:|
-| Manus: aguardando incorporação seletiva em skills existentes | 7 (20 originais − 13 já elevadas: 7 em 2026-08-20, 6 no Grupo G em 2026-08-22) |
+| Manus: aguardando incorporação seletiva em skills existentes | 5 (20 originais − 15 já elevadas: 7 em 2026-08-20, 6 no Grupo G em 2026-08-22, 2 no Grupo C em 2026-08-23) |
 | Manus: em quarentena | 1 |
-| Kimi: skills `Existente` aguardando análise de aprimoramento | 203 (254 originais − 39 já elevadas: 25 em 2026-08-20, 14 no Grupo E em 2026-08-23) |
+| Kimi: skills `Existente` aguardando análise de aprimoramento | 175 (254 originais − 79 já elevadas: 25 em 2026-08-20, 14 no Grupo E + 28 no Grupo C em 2026-08-23) |
 | Kimi: skills `Nova` aguardando decisão, reescrita ou retomada | 12 |
 | Kimi: específicas do produto/runtime, reservadas para terceiro momento | 6 |
-| **Total Kimi ainda pendente** | **221** |
-| **Total geral ainda pendente** | **229** |
+| **Total Kimi ainda pendente** | **193** |
+| **Total geral ainda pendente** | **199** |
 
 > Os números originais (254/272/293) e a reconciliação de 354 abaixo são o snapshot histórico anterior à sessão de 2026-08-20. As 25 pastas movidas para `Existente-raised/` (seção acima) saíram da fila ativa — a tabela de reconciliação abaixo não foi reescrita retroativamente para não arriscar erro aritmético, mas essas 25 entradas nela listadas já estão resolvidas.
 

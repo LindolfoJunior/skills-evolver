@@ -69,6 +69,6 @@ python3 scripts/performance_profiler.py /path/to/project --large-file-threshold-
 
 ## References
 
-- [references/profiling-recipes.md](references/profiling-recipes.md) — Node.js/Python/Go profiling commands, flamegraph generation, heap snapshots
+- [references/profiling-recipes.md](references/profiling-recipes.md) — Node.js/Python/Go profiling commands, flamegraph generation, heap snapshots, combined CPU+memory profiling, stepped-concurrency load testing with inflection-point detection
 - [references/optimization-playbook.md](references/optimization-playbook.md) — before/after measurement template, quick-win optimization checklist (DB/Node/bundle/API), common pitfalls, best practices
 

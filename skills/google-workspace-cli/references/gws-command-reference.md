@@ -107,6 +107,19 @@ gws docs documents get <documentId> --json
 gws docs documents batchUpdate <documentId> --requests <json>
 ```
 
+**Editing an existing Doc vs. creating a new one:** these are different jobs with different correct tools.
+
+- **Modifying a Doc that already exists** (has comments, suggestions, revision history, or that other people have open): always edit it in place with `documents.batchUpdate`. This is the only path that preserves comments, open suggestions, and other Google-native metadata — replacing the file's content (e.g. re-uploading a new export over it) silently drops all of that.
+- **Creating a new Doc with rich formatting** (headings, tables, nested bullets, mixed bold/italic runs): hand-building the equivalent `batchUpdate` request JSON for a whole document is tedious and error-prone. It's usually faster and more reliable to generate the document locally with a library built for the format (e.g. Python's `python-docx` for `.docx`) and then upload it with automatic conversion:
+
+```bash
+gws drive files create --upload ./document.docx \
+  --json '{"name": "Doc Title", "mimeType": "application/vnd.google-apps.document"}' \
+  --upload-content-type "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+```
+
+Setting `mimeType` to `application/vnd.google-apps.document` in the request body (while uploading actual `.docx` bytes) is what triggers Drive's automatic conversion to native Google Docs format. The response's `id` field gives you the new file's ID (`https://docs.google.com/document/d/<id>/edit`). The same pattern applies to Sheets (`application/vnd.google-apps.spreadsheet`) and Slides (`application/vnd.google-apps.presentation`) from `.xlsx`/`.pptx` source files.
+
 ### Google Slides
 
 ```bash
@@ -115,6 +128,15 @@ gws slides presentations get <presentationId> --json
 gws slides presentations.pages get <presentationId> <pageId> --json
 gws slides presentations.pages getThumbnail <presentationId> <pageId> --json
 ```
+
+**Newline character in inserted text (`\n` vs `\v`):** when inserting text via `presentations.batchUpdate` (`insertText` requests), the Slides API distinguishes two whitespace characters that look similar but produce different results:
+
+| Character | API interpretation | Visual result |
+|-----------|--------------------|----------------|
+| `\n` (newline) | Starts a new `paragraphMarker` — a new paragraph/bullet point | Like pressing Enter; `"First\nSecond"` → two separate bullets |
+| `\v` (vertical tab, `\x0b`) | A soft break inside the *same* `textRun`/paragraph | Like pressing Shift+Enter; `"First\vSecond"` → one bullet, two visual lines |
+
+Use `\n` when you want new paragraphs or bullet points; use `\v` for a line break that should stay within one bullet/paragraph. `"First\n\nSecond"` produces three paragraphs with an empty one in between (a visible blank line) — this is a common source of unwanted blank bullets when text is generated programmatically.
 
 ### Google Chat
 

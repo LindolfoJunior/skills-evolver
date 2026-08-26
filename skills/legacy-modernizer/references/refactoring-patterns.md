@@ -179,6 +179,19 @@ class OrderFulfillment:
                 await self.inventory.reduce_stock(item.sku, item.quantity)
 ```
 
+## Choosing When an Adapter Is Worth Introducing
+
+Not every legacy dependency justifies wrapping it behind an interface. Before introducing an adapter or port, classify what sits on the other side of the call:
+
+| Dependency Type | Example | Test Strategy |
+|---|---|---|
+| In-process | Pure computation, in-memory state, no I/O | Merge directly and test the real thing |
+| Local-substitutable | A datastore with a local/in-memory equivalent, a filesystem | Test against the local stand-in |
+| Remote but owned | Your own microservice or internal API | Define a port; real adapter in production, in-memory adapter in tests |
+| True external | A third-party service you don't control | Mock at the boundary; inject it as a port |
+
+Only the last two categories justify an adapter layer. For in-process and local-substitutable dependencies, adding an interface purely for testability is often unnecessary indirection — merge the module and test it directly instead.
+
 ## Facade Pattern for Simplification
 
 ```python

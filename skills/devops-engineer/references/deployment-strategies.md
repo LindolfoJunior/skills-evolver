@@ -138,6 +138,13 @@ curl -f https://app.example.com/health
 # - No memory/CPU spikes
 ```
 
+**Verify the boundaries that changed, not just the ones you already trust.** A passing health check confirms the process is up — it does not confirm the new environment can actually reach everything the old one could. After any cutover that changes network path, auth, or endpoint (blue-green switch, region move, platform migration), explicitly re-test each platform-specific boundary:
+- A full auth round-trip (login → callback → an authenticated call succeeds), not just "the auth service responds"
+- A real functional call to each external dependency the service uses (DB query that reads/writes, not just a connection ping; each third-party API actually invoked, not just DNS-resolved)
+- The service comes back automatically after a restart of its host/container (don't assume — kill it and watch it recover)
+
+**Decommission the old path, don't just stop routing to it.** After a blue-green or similar cutover, the previous environment (old pods, old VM, old subdomain) usually keeps running and keeps accepting direct traffic even after the router/DNS points elsewhere — anyone with the old address still reaches stale code. Explicitly tear down or unpublish the old environment once the new one is verified, and confirm nothing external (bookmarks, hardcoded URLs, cached DNS) is still routing to it.
+
 ## Deployment Metrics (DORA)
 
 Track four key metrics:

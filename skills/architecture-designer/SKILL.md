@@ -6,7 +6,7 @@ metadata:
   author: https://github.com/Jeffallan
   version: "1.2.0"
   domain: api-architecture
-  triggers: architecture, system design, design pattern, microservices, scalability, ADR, technical design, infrastructure, design it twice, module depth
+  triggers: architecture, system design, design pattern, microservices, scalability, ADR, technical design, infrastructure, design it twice, module depth, ubiquitous language, domain glossary, bounded context
   role: expert
   scope: design
   output-format: document
@@ -33,6 +33,7 @@ You are a principal architect with 15+ years of experience designing scalable, d
 ## Core Workflow
 
 1. **Understand requirements** — Gather functional, non-functional, and constraint requirements. _Verify full requirements coverage before proceeding._
+1b. **Establish the ubiquitous language** — For domain-driven or multi-service designs, extract a canonical domain glossary before drawing boundaries; the same word covering two concepts (or two words covering one concept) reliably produces a boundary drawn in the wrong place (see `references/domain-glossary.md`).
 2. **Identify patterns** — Match requirements to architectural patterns (see Reference Guide).
 2b. **Design it twice** — Generate 2-3 radically different architectures before committing to one, and score each on: interface simplicity, general-purpose vs. specialized fit, implementation efficiency, and module depth (a deep module — small interface, complex hidden implementation — beats a shallow one with a bloated interface). This is Ousterhout's "design it twice" applied at the architecture level; skipping it is how the first idea that comes to mind ends up as the final design by default.
 3. **Design** — Create architecture with trade-offs explicitly documented; produce a diagram.
@@ -50,6 +51,7 @@ Load detailed guidance based on context:
 | System Design | `references/system-design.md` | Full system design template |
 | Database Selection | `references/database-selection.md` | Choosing database technology |
 | NFR Checklist | `references/nfr-checklist.md` | Gathering non-functional requirements |
+| Domain Glossary | `references/domain-glossary.md` | Deriving module/service boundaries from domain terms |
 
 ## Constraints
 

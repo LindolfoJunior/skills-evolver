@@ -86,6 +86,18 @@ Load detailed guidance based on context:
 
 ## Common Patterns with Examples
 
+### Compute Tier Selection (Serverless vs. Persistent Instance vs. VM)
+
+Three tiers, not two — don't collapse "not serverless" straight to "needs a VM":
+
+| Tier | Examples | Fits when | Doesn't fit when |
+|------|----------|-----------|-------------------|
+| Stateless serverless (autoscale-to-zero) | Lambda, Cloud Run (default), Azure Container Apps, Cloud Functions | Request-scoped work, no cross-request in-memory state, tolerates cold starts | Long-lived connections (WebSocket/SSE), in-memory state shared across requests, requests that exceed the platform's timeout |
+| Persistent single instance | Cloud Run min-instances=1 / Reserved-style always-on container, a single long-running process behind a managed LB | A background worker, queue consumer, or realtime server that needs one warm process 24/7, but doesn't need OS-level control | Workload needs more resources than the managed ceiling, or needs root/custom system packages/GPU |
+| VM / full OS control | EC2, Compute Engine, Azure VM (or a Kubernetes node pool) | Root access, Docker, custom system packages, GPU, resources beyond a managed tier's cap | Anything the two tiers above already satisfy — a VM adds patching, scaling, and security-hardening burden the managed tiers absorb for you |
+
+**The nuance that catches people out:** in-memory state and horizontal autoscaling don't mix. If a service holds session/room/document state in process memory (not in a shared DB/cache/queue), scaling it out to multiple autoscaled instances silently breaks it — different requests land on different instances with different state. Either externalize the state (Redis, DB, CRDT store) so any instance can serve any request, or pin the workload to a single persistent instance instead of an autoscaled pool. Don't reach for a full VM just to get "one process" — a persistent single instance on a managed platform is usually the cheaper, lower-ops way to get there; reserve the VM tier for genuine OS-level requirements.
+
 ### Least-Privilege IAM (Zero-Trust)
 
 Rather than broad policies, scope permissions to specific resources and actions:

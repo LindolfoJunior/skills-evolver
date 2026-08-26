@@ -61,6 +61,24 @@ The ISO 27001 ISMS auditor pressure-tests any ISMS work. Six sample-driven quest
 - Outputs documented + tracked to closure
 - Integrated review across frameworks (per `multi_framework_audit_playbook.md`) preferred to separate reviews
 
+## Evidence Quality Bar
+
+When sampling records for any of the six questions above, judge the evidence itself, not just its existence.
+
+**Evidence hierarchy (best to worst):**
+
+| Rank | Type | Why better |
+|------|------|------------|
+| 1 | API export (JSON/CSV) straight from the source system | Timestamped, tamper-evident, reproducible |
+| 2 | System-generated report (SIEM export, vendor SOC 2 report) | Authoritative source, includes metadata |
+| 3 | Configuration export (Terraform state, policy JSON) | Shows intended state, version-controlled |
+| 4 | Screenshot with system clock visible | Visual proof, but harder to independently verify |
+| 5 | Manual attestation (signed statement) | Last resort — requires corroboration |
+
+A finding is likely if Critical-tier controls (access review, supplier management, incident response) rely only on rank 4-5 evidence.
+
+**Freshness red flags:** access lists and config exports stale past 90 days, vulnerability scans past 30 days, or training/policy/pen-test evidence past 12 months are auditor-reject risks — treat these as due dates, not guidelines.
+
 ## Workflow
 
 ```bash

@@ -59,6 +59,7 @@ Comprehensive guide for Google Cloud Platform services, patterns, and architectu
 - Pay per request
 - CPU allocated only during request handling
 - Best practices: Stateless containers, optimize cold starts, use Cloud Run jobs for batch
+- If the service must hold in-memory state across requests (game rooms, WebSocket sessions), don't rely on autoscale-to-N — either externalize the state to a DB/cache, or set `min-instances`/`max-instances` to 1 so a single instance serves all traffic
 
 **Cloud Functions**
 - Event-driven serverless functions

@@ -1,5 +1,13 @@
 # User Guides & Tutorials
 
+## Scoping a Tutorial Before Writing It
+
+Before drafting a full tutorial, decide what's in scope and what's assumed knowledge:
+
+- **Prerequisite vs. in-tutorial explanation**: for each concept the tutorial touches, ask whether explaining it inline would digress more than roughly 200 words from the main topic. If yes, list it as a prerequisite with a link instead of explaining it. If prerequisites pile up past ~5 items, narrow the tutorial's scope or split it into a series.
+- **Tier prerequisites**: split into "must know" (blocks understanding without it) and "nice to know" (helpful context), each with a one-line reason and a link to a resource.
+- **Progressive complexity for steps**: order steps so the first 1-3 produce a minimal working example (Hello World level), the middle steps introduce real-world features one at a time, and the final steps combine everything into the complete, production-shaped example. Don't front-load complexity before the reader has something running.
+
 ## Tutorial Structure
 
 ### Progressive Learning Path
@@ -310,6 +318,18 @@ const client = new Client({ jwt });
 
 ## Visual Communication
 
+### Auto-Generating Architecture Diagrams from Code
+
+For a developer guide's architecture section, don't hand-draw the dependency graph — derive it from the codebase so it can't drift out of sync:
+
+1. **Scan** the source tree, skipping build/dependency directories (`node_modules`, `.git`, `__pycache__`, vendored code).
+2. **Extract imports** per language: parse the AST for languages with one (e.g. Python's `ast` module) and fall back to regex matching on `import`/`require`/`from...import` statements for languages without an easy in-process parser.
+3. **Resolve internal edges**: map each import path to an actual file in the project, discarding external/third-party imports for the architecture view (keep them for a full dependency audit if needed).
+4. **Emit** the graph as a diagram at the granularity the guide needs: module/directory-level for an architecture overview, file-level import chains for a flowchart, or directory hierarchy for an org-chart-style structure view. Mermaid text is the practical target — it's diffable, reviewable in a PR, and renders in most doc sites without a separate image pipeline.
+5. **Cap the scan** (file count, depth) on large repos, and generate the three granularities separately rather than one dense graph — a diagram with too many nodes stops being readable.
+
+This same graph is also useful independent of docs: it surfaces circular dependencies and overly-coupled modules before a refactor.
+
 ### Diagram Integration
 
 ```markdown
@@ -384,6 +404,14 @@ erDiagram
 ```
 
 ## Troubleshooting Guides
+
+### Writing Guidelines
+
+- List causes from most to least likely — readers scan top to bottom and try the first plausible fix.
+- Use only error messages you've actually seen produced; never fabricate one to fill out a section.
+- Solutions must be specific commands or steps, not vague advice like "check your configuration."
+- For permission errors, explain *why* the permission is needed rather than reaching for `sudo` or `chmod 777` as a first suggestion — a blanket permission fix hides the actual cause and can leave the reader with a weaker setup than before.
+- Never suggest disabling a security feature (firewall, TLS verification, auth) as a troubleshooting step, even temporarily "just to confirm" — reframe the diagnostic to avoid it.
 
 ### Problem-Solution Format
 
@@ -511,6 +539,46 @@ Credit card, PayPal, wire transfer (annual plans only).
 - [Ask the community](https://community.example.com)
 - [Contact support](/support)
 ```
+
+## Cheatsheets
+
+A tutorial that covers real setup or a tool's day-to-day use benefits from a companion cheatsheet — a separate, dense quick-reference artifact, not a summary of the prose:
+
+```markdown
+# [Technology] Cheatsheet
+
+## Environment
+| Item | Command/Path |
+|------|--------------|
+| Install | `command` |
+| Version check | `command` |
+| Config file location | `path` |
+
+## Common Commands
+| Action | Command | Notes |
+|--------|---------|-------|
+
+## Quick Troubleshooting
+| Symptom | Likely Cause | Fix |
+|---------|--------------|-----|
+```
+
+Guidelines:
+- No explanatory prose — only "what to do → how to do it" mappings.
+- Order every table by frequency of use, most common first.
+- Keep it short enough to print on 1-2 pages; if it's growing past that, the tutorial's scope is too broad for one cheatsheet.
+- Every command must be complete and copy-pasteable as-is (no line numbers, prompts, or placeholder ellipses).
+
+## Tutorial Quality Checklist
+
+Before shipping a full tutorial, verify:
+
+- [ ] Prerequisites are complete with no gaps (nothing used later that wasn't introduced or linked)
+- [ ] Every setup/installation command has a verification step showing expected output
+- [ ] Steps are ordered by dependency — no step relies on something not yet installed or built
+- [ ] Troubleshooting entries use real error messages, ordered most-to-least-likely cause
+- [ ] No placeholder secrets left as real-looking values, and no security-weakening "fixes"
+- [ ] A cheatsheet exists if the tutorial covers a tool used repeatedly afterward
 
 ## Quick Reference
 

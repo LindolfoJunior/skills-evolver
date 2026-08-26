@@ -19,4 +19,8 @@ Discover commands from repository configuration and documentation. Record skippe
 - Infrastructure changed: syntax or plan validation, secret hygiene, rollback readiness, and approval before apply.
 - Production affected: explicit approval, monitoring plan, health verification, and rollback readiness.
 
+## Commit hygiene
+
+- When a repository uses a structured commit convention, changed-file patterns and diff stats can reliably signal purely structural categories — documentation, tests, CI, build tooling, formatting, dependency bumps. They cannot reliably distinguish a feature from a fix from a refactor; that distinction requires reading what the diff actually does, not just which files or how many lines changed.
+
 Do not claim a gate passed unless its evidence is available.

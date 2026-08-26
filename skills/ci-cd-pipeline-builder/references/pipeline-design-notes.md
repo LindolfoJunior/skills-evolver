@@ -12,6 +12,7 @@ pipeline before merge.
 4. Running expensive matrix builds for every trivial branch
 5. Missing branch protections around prod deploy jobs
 6. Hardcoding secrets in YAML instead of CI secret stores
+7. Pinning CI images/actions to `latest` instead of a SHA or exact tag — reproducibility breaks silently when the upstream tag moves
 
 ## Best Practices
 
@@ -21,6 +22,27 @@ pipeline before merge.
 4. Require green CI before deployment jobs.
 5. Use protected environments for production credentials.
 6. Regenerate pipeline when stack changes significantly.
+7. Pin runner images, action versions, and tool versions to SHA or exact tags — never `latest`.
+8. Prefer OIDC over long-lived cloud/registry secrets where the platform supports it.
+9. **Build once, promote the same artifact** — build the deployable artifact (container image, package, bundle) exactly once, then promote that identical artifact through staging → production rather than rebuilding per environment. Rebuilding per environment risks subtle drift between what was tested and what ships.
+
+## Security Checklist
+
+- Never hardcode secrets in pipeline files; use the platform's secret store (GitHub Secrets / GitLab CI Variables).
+- Audit third-party actions/images before adopting them; prefer official or verified publishers, and pin to a commit SHA.
+- Enable dependency scanning (Dependabot, GitLab Dependency Scanning) and SAST where the platform offers it.
+- Restrict who/what can trigger production deployment jobs.
+- Rotate long-lived secrets on a regular cadence, and prefer short-lived OIDC tokens where possible.
+
+## Caching Strategy by Ecosystem
+
+| Ecosystem  | Cache Key                  | Cache Path                    |
+|------------|-----------------------------|--------------------------------|
+| Node (npm) | `package-lock.json`         | `~/.npm` or `node_modules/`    |
+| Python     | `requirements.txt`          | `~/.cache/pip`                 |
+| Go         | `go.sum`                    | `~/go/pkg/mod`                 |
+| Java       | `build.gradle` / `pom.xml`  | `~/.gradle/caches` / `~/.m2`   |
+| Rust       | `Cargo.lock`                | `~/.cargo` and `target/`       |
 
 ## Detection Heuristics
 

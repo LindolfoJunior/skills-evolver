@@ -23,7 +23,7 @@ Applies to any task involving code documentation, API specs, or developer-facing
 
 ## Core Workflow
 
-1. **Discover** - Ask for format preference and exclusions
+1. **Discover** - Ask for format preference and exclusions. Calibrate how much to ask based on how much detail the request already contains: a bare topic ("document this") warrants the full clarifying pass; a fully-specified request (format, audience, and scope already stated) should skip straight to production; an explicit "just do it / don't ask" skips clarification and falls back to sane defaults (infer format from existing code conventions, document everything public)
 2. **Detect** - Identify language and framework
 3. **Analyze** - Find undocumented code
 4. **Document** - Apply consistent format

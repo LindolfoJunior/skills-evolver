@@ -38,6 +38,7 @@ Load detailed guidance based on context:
 | Strategies | `references/strategies.md` | Binary search, git bisect, time travel |
 | Quick Fixes | `references/quick-fixes.md` | Common error solutions |
 | Systematic Debugging | `references/systematic-debugging.md` | Complex bugs, multiple failed fixes, root cause analysis |
+| Log Analysis | `references/log-analysis.md` | Triaging production log files, clustering recurring errors, finding peak failure periods |
 
 ## Constraints
 

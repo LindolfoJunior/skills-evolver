@@ -48,6 +48,7 @@ Load detailed guidance based on context:
 | Providers | `references/providers.md` | AWS/Azure/GCP configuration, authentication |
 | Testing | `references/testing.md` | terraform plan, terratest, policy as code |
 | Best Practices | `references/best-practices.md` | DRY patterns, naming, security, cost tracking |
+| Operational Pitfalls | `references/operational-pitfalls.md` | Provisioner traps (remote-exec/local-exec/file), multi-environment naming and DNS collisions, pre-deploy validation, zero-to-deployment checklist |
 
 ## Constraints
 
@@ -65,6 +66,8 @@ Load detailed guidance based on context:
 - Mix provider versions without constraints
 - Create circular module dependencies or skip input validation
 - Commit `.terraform` directories
+- Add `count` to a data source just to make it conditional — it changes the state address and causes drift; use a `locals` conditional instead
+- Assume "works in production" proves a fresh environment will work — cached certs/tokens and pre-existing databases mask bugs that only appear on a cold start (see `references/operational-pitfalls.md`)
 
 ## Code Examples
 

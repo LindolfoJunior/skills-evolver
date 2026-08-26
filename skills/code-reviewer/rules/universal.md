@@ -8,6 +8,7 @@ These rules apply regardless of language. Load this file for every review, along
 
 - Flag any string interpolation or concatenation used to build SQL, shell, or LDAP queries — require parameterized queries or a safe API
 - Flag hardcoded credentials, API keys, tokens, or secrets anywhere in source — require environment variables or a secrets manager
+- Recognize well-known credential formats even with no `name = "value"` assignment nearby — an AWS access key (`AKIA` + 16 chars), a GitHub token (`ghp_`/`gho_`/`ghu_`/`ghs_`/`ghr_`), a GitLab token (`glpat-`), a Slack token or webhook (`xox` + letter + `-`, or a `hooks.slack.com/services/...` URL), a Stripe key (`sk_live_`/`rk_live_`), an OpenAI key (`sk-`), a Twilio SID (`AC` + 32 hex chars), a JWT (`eyJ...eyJ...`), or a PEM private key block (`-----BEGIN ... PRIVATE KEY-----`) is a leaked secret regardless of the variable name around it
 - Flag user-controlled input passed to file system, process execution, or URL redirect APIs without validation
 - Flag overly broad CORS or CSP policies
 

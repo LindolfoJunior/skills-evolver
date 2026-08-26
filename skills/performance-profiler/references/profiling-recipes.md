@@ -163,6 +163,96 @@ stats.print_stats(20)
 print(stream.getvalue())
 ```
 
+### Combined CPU + Memory Profiling in One Pass
+
+When you need both CPU and memory data, don't run the target twice — a single
+execution can feed both a `cProfile` profiler and `tracemalloc` at once. This
+matters for anything with side effects (writes, API calls, non-deterministic
+data) where a second run won't reproduce the same numbers, and it halves
+profiling overhead on slow scripts:
+
+```python
+import cProfile
+import tracemalloc
+
+tracemalloc.start(25)  # capture up to 25 stack frames per allocation
+snapshot_start = tracemalloc.take_snapshot()
+profiler = cProfile.Profile()
+
+profiler.enable()
+run_target()
+profiler.disable()
+
+snapshot_end = tracemalloc.take_snapshot()
+current, peak = tracemalloc.get_traced_memory()
+tracemalloc.stop()
+
+# cProfile stats from `profiler`, memory stats from the two snapshots below
+```
+
+When parsing `pstats` output programmatically, filter out the profiler's own
+scaffolding noise before ranking functions — entries for `<built-in method
+builtins.exec>` (filename `"~"`) and bare `<module>` frames are profiling
+artifacts of how the target was executed, not real hot spots, and they
+otherwise pollute the top of a "slowest functions" list.
+
+### tracemalloc Snapshot Diffing (find growth, not just totals)
+
+A single `tracemalloc` snapshot shows where memory is currently allocated,
+but it doesn't tell you what's *growing*. Take a snapshot before and after
+the operation you care about, then diff them with `compare_to(...,
+"lineno")` and keep only the lines where `size_diff > 0`:
+
+```python
+diff_stats = snapshot_end.compare_to(snapshot_start, "lineno")
+growth = sorted(
+    (s for s in diff_stats if s.size_diff > 0),
+    key=lambda s: s.size_diff,
+    reverse=True,
+)
+# growth[0].traceback[0] -> (filename, lineno) of the biggest new allocation
+```
+
+This "growth hotspots" view is what actually points at a leak or an
+unexpectedly large working set — a plain top-N-by-total-size view just
+surfaces whatever allocates the most memory overall, leak or not, which is
+usually a cache or a big constant, not the bug.
+
+### Auto-Instrumenting line_profiler Without kernprof
+
+`line_profiler` normally requires running the target through the `kernprof`
+CLI wrapper with `@profile`-decorated functions already in the source. You
+can get the same line-by-line output programmatically — useful when you want
+to profile an arbitrary function by name without editing the target file —
+by parsing the source with `ast` to find top-level function definitions,
+injecting an `@profile` decorator line at the right offset, and exec'ing the
+patched source with a `LineProfiler` instance monkey-patched into
+`builtins.profile`:
+
+```python
+import ast, builtins
+from line_profiler import LineProfiler
+
+tree = ast.parse(source)
+funcs = [(n.name, n.lineno, n.col_offset) for n in ast.iter_child_nodes(tree)
+          if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef))]
+
+lines = source.split("\n")
+for name, lineno, col in sorted(targets, key=lambda t: t[1], reverse=True):
+    lines.insert(lineno - 1, " " * col + "@profile")
+modified_source = "\n".join(lines)
+
+profiler = LineProfiler()
+builtins.__dict__["profile"] = profiler   # exec()'d code refers to `profile`
+exec(compile(modified_source, path, "exec"), globals_dict)
+```
+
+Insert from the bottom up (`sorted(..., reverse=True)`) so earlier insertions
+don't shift the line numbers you still need to use for later ones. This
+avoids ever needing `kernprof` on the PATH or rewriting the target file on
+disk, which matters when the script is being profiled read-only or from a
+sandbox.
+
 ### Memory profiling with memory_profiler
 
 ```python
@@ -385,6 +475,55 @@ const tasks = await db
 ```
 
 ---
+
+## Load Testing Methodology — Stepped Concurrency & Inflection Points
+
+Whatever load-testing tool you drive (k6, wrk, ab, autocannon), a single
+fixed-concurrency run only tells you "is it fast at this load" — it doesn't
+tell you where the service stops scaling. Ramp through a sequence of
+concurrency levels instead (a reasonable default ladder: `1, 10, 50, 100,
+200, 500`), hold each level for a fixed duration, and record RPS, avg/p50/p90
+latency, p99 latency, and error rate at each step. Give each step at least
+10 seconds of sustained load before trusting its percentiles — shorter
+windows produce noisy p99 readings that generate false inflection signals.
+
+With per-step metrics in hand, compare each step against the previous one
+using four independent heuristics to flag the concurrency level where
+scaling breaks down:
+
+1. **p99 acceleration** — the current step's p99 increase is more than 2x
+   the previous step's increase (latency growth itself is growing, not just
+   latency).
+2. **Throughput efficiency collapse** — RPS-per-connection (`rps /
+   concurrency`) drops more than 40% versus the previous step (each added
+   connection buys much less added throughput).
+3. **Saturation** — RPS growth is under 10% while p99 growth exceeds 50%
+   (the service has essentially stopped absorbing more load, and the cost is
+   showing up entirely as latency).
+4. **Error surge** — error rate exceeds 1% *and* at least doubles versus the
+   previous step.
+
+Recommended concurrency = the step immediately **before** the first step
+where any heuristic fires. If no step ever fires, fall back to the step with
+the highest observed RPS. This gives a defensible "safe operating point"
+recommendation instead of an eyeballed guess from a latency graph.
+
+Tool notes worth knowing when picking or interpreting a load generator:
+
+- wrk's `--latency` percentiles are computed with an HdrHistogram and are
+  materially more accurate than ab's summary output, especially at the
+  tails (p99). If ab is your only option and precision matters, export its
+  full distribution via its CSV percentile flag rather than reading the
+  three printed 50/90/99% lines, and interpolate for percentiles that aren't
+  exact CSV rows.
+- ab has no native "run for N seconds" mode — it only understands a total
+  request count. To approximate a fixed-duration step, estimate the request
+  count needed from the target duration × an expected RPS and pass that as
+  the request count.
+- Socket-level failures (connection refused/reset, read/write errors,
+  timeouts) are a distinct error signal from HTTP-level failures (non-2xx/3xx
+  responses) — track both, since a service that returns clean 500s behaves
+  very differently under load than one whose connections start dropping.
 
 ## Load Testing with k6
 
