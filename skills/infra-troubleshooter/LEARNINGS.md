@@ -1,7 +1,7 @@
 # infra-troubleshooter - LEARNINGS
 
 Nível: Júnior
-Lições ativas: 2
+Lições ativas: 3
 Última evolução: 2026-09-10
 
 ## Lições ativas
@@ -15,6 +15,11 @@ Lições ativas: 2
 
 - hits: 1
 - Nunca inclua Teams, Docker Desktop ou Claude VM Service na desativação automática quando forem cargas de uso constante declaradas pelo usuário, porque sua disponibilidade no logon faz parte do fluxo de trabalho.
+
+### L-003 — Falhas isoladas não interrompem manutenção em lote
+
+- hits: 1
+- Sempre trate alterações independentes de serviços, tarefas e inicialização por item, porque serviços protegidos podem negar acesso e não devem impedir o processamento dos demais alvos.
 
 ## Regras aprendidas (promovidas)
 
