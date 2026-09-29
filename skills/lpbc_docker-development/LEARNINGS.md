@@ -2,7 +2,7 @@
 
 Nível: Júnior
 Lições ativas: 5
-Última evolução: 2026-08-05
+Última evolução: 2026-09-29
 
 ## Lições ativas
 
@@ -12,9 +12,9 @@ Lições ativas: 5
   rule: "Sempre gerencie ciclo de vida e lock do Xvfb em entrypoints de containers com browser headed, porque docker compose restart pode deixar /tmp/.X*-lock e quebrar o restart."
 
 - id: L-002
-  hits: 1
-  last_seen: 2026-07-06
-  rule: "Sempre validar build/lint/smoke dentro dos containers quando o projeto tiver Compose, porque o ambiente local pode divergir do runtime usado em produção."
+  hits: 2
+  last_seen: 2026-09-29
+  rule: "Sempre verificar e tentar subir o container de testes antes de executar testes ou recorrer ao host, instalando dependências somente no container, porque o host deve permanecer limpo e pode divergir do runtime reproduzível."
 
 - id: L-003
   hits: 2
