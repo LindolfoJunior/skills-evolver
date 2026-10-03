@@ -1,8 +1,8 @@
 # lpbc_docker-development - LEARNINGS
 
 Nível: Júnior
-Lições ativas: 5
-Última evolução: 2026-09-29
+Lições ativas: 6
+Última evolução: 2026-10-02
 
 ## Lições ativas
 
@@ -30,6 +30,11 @@ Lições ativas: 5
   hits: 1
   last_seen: 2026-08-05
   rule: "Sempre valide se overrides de executável por variável de ambiente ainda resolvem antes de invocá-los, porque ambientes persistentes podem apontar para runtimes removidos."
+
+- id: L-006
+  hits: 1
+  last_seen: 2026-10-02
+  rule: "Sempre invoque diretamente o executável com `docker compose exec` em smoke tests simples no Windows, porque acrescentar `sh -lc` cria uma segunda camada de escape e pode alterar os argumentos."
 
 ## Regras aprendidas (promovidas)
 
