@@ -14,6 +14,8 @@ description: >
 
 # Skill Security Auditor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Scan and audit AI agent skills for security risks before installation. Produces a
 clear **PASS / WARN / FAIL** verdict with findings and remediation guidance.
 
