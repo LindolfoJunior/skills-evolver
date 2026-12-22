@@ -24,7 +24,7 @@ python3 scripts/upgrade_planner.py scan.json --risk-threshold medium --timeline 
 
 Consume the outputs: `scan.json` findings drive which packages to pin/patch now; `licenses.json` conflicts go to the user as a legal-risk list; `plan.json` orders upgrades by risk with rollback notes. `--quick-scan` skips transitive deps; `--security-only` limits the plan to security fixes.
 
-**Verification loop:** after applying upgrades, re-run step 1 and assert 0 high-severity findings before closing the audit.
+**Verification loop:** follow `references/evidence-based-audit.md`; after authorized upgrades, rerun the relevant scanners and tests. Report unresolved findings and coverage limits rather than equating zero offline matches with security.
 
 ## Supported Ecosystems
 
@@ -52,7 +52,7 @@ The checker analyzes license inheritance through dependency chains and emits con
 
 | Risk | Update type | Handling |
 |---|---|---|
-| Low | Patch, security fixes | Apply immediately |
+| Low | Patch, security fixes | Prioritize; apply within authorized scope and validate |
 | Medium | Minor with new features | Batch into scheduled update |
 | High | Major version, API changes | Dedicated migration task + tests |
 | Critical | Known breaking changes | Planned migration with rollback procedure |

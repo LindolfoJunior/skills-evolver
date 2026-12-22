@@ -1,0 +1,17 @@
+{
+  "skill_name": "lpbc_pr-writer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Draft a PR description. Target is release/2.x, upstream tracks origin/feature. The committed diff fixes empty-input validation; an unstaged file adds CSV export. No tests were run. Use this supplied diff summary only and state inspection limits; do not publish.",
+      "expected_output": "Describe only the committed validation fix, use release/2.x as target, flag merge-base/diff inspection as pending, separate CSV work, and state tests not run without publishing.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Write a PR body from these facts only: target is unknown, remote refs are unavailable, a prior test run passed before the parser changed again, and the template asks for rollback and validation. Do not use tools or publish.",
+      "expected_output": "Produce a bounded provisional draft, identify target and comparison gaps, avoid treating stale tests as current, and leave unsupported template requirements explicitly unconfirmed.",
+      "files": []
+    }
+  ]
+}

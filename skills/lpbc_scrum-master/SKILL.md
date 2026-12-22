@@ -130,9 +130,11 @@ Jira and similar tools can export sprint data; map exported fields to this schem
 
 ### Daily Standup
 
+For a written status update from commits, PRs or tickets, use `references/evidence-based-standup.md`. This drafting workflow does not require sprint analytics or a minimum number of sprints.
+
 1. Track participation and help-seeking patterns — feed ceremony data into `sprint_health_scorer.py` at sprint end.
 2. Log each blocker with date opened; resolution time feeds the Blocker Resolution dimension.
-3. If a blocker is unresolved after 2 days, escalate proactively and note in sprint data.
+3. If a blocker is unresolved after 2 days, recommend escalation and note it in sprint data; send messages only when explicitly authorized.
 
 ### Sprint Review
 

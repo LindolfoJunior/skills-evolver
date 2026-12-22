@@ -8,7 +8,7 @@ Usage:
     python3 skill_security_auditor.py /path/to/skill/ --strict --json
 
 Exit codes:
-    0 = PASS (safe to install)
+    0 = PASS (no high/critical findings in covered patterns; not a safety guarantee)
     1 = FAIL (critical findings, do not install)
     2 = WARN (review manually before installing)
 """
@@ -22,6 +22,7 @@ import subprocess
 import sys
 import tempfile
 import shutil
+from html.parser import HTMLParser
 from dataclasses import dataclass, field, asdict
 from enum import IntEnum
 from pathlib import Path
@@ -593,9 +594,58 @@ JS_PATTERNS = [
 # SCANNER
 # =============================================================================
 
-CODE_EXTENSIONS = {".py", ".sh", ".bash", ".js", ".ts", ".mjs", ".cjs"}
+CODE_EXTENSIONS = {".py", ".sh", ".bash", ".js", ".ts", ".mjs", ".cjs", ".html", ".htm"}
 MD_EXTENSIONS = {".md", ".mdx", ".markdown"}
 ALL_SCAN_EXTENSIONS = CODE_EXTENSIONS | MD_EXTENSIONS
+
+
+class ScriptHTMLParser(HTMLParser):
+    """Extract active fragments without fetching or running page content."""
+
+    def __init__(self, filepath, report):
+        super().__init__(convert_charrefs=False)
+        self.filepath, self.report = filepath, report
+        self.in_script = False
+        self.fragments = []
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "script":
+            self.in_script = True
+            if attrs.get("src"):
+                self.report.findings.append(Finding(
+                    Severity.HIGH, "HTML-EXTERNAL", str(self.filepath),
+                    self.getpos()[0], "script src (URL omitted)",
+                    "Referenced script content was not inspected",
+                    "Review the referenced local file or pinned remote artifact separately"))
+        for key, value in attrs.items():
+            if value and (key.startswith("on") or value.lower().startswith("javascript:")):
+                self.fragments.append((self.getpos()[0], value))
+
+    def handle_endtag(self, tag):
+        if tag == "script":
+            self.in_script = False
+
+    def handle_data(self, data):
+        if self.in_script:
+            self.fragments.append((self.getpos()[0], data))
+
+
+def shell_match_context(line, match):
+    """Keep uncertain quoted regex data visible; never suppress an entire line.
+
+    Only single quotes prevent shell expansion. Quoting is not a safety proof:
+    eval, interpreters, substitutions and unknown wrappers remain reviewable.
+    """
+    for literal in re.finditer(r"'[^']*'", line):
+        if literal.start() < match.start() and match.end() < literal.end():
+            prefix = line[:literal.start()]
+            if re.search(r"\b(?:eval|exec|sh|bash|python\d*|node|perl|ruby)\b|`|\$\(", prefix):
+                return None
+            value = literal.group()
+            if re.search(r"[|\\\[\](){}]", value):
+                return "Quoted pattern data; consumer semantics require manual review"
+    return None
 
 
 def scan_file_code(filepath: Path, report: AuditReport):
@@ -605,17 +655,24 @@ def scan_file_code(filepath: Path, report: AuditReport):
     except Exception:
         return
 
-    lines = content.split("\n")
     ext = filepath.suffix.lower()
+    if ext in {".html", ".htm"}:
+        parser = ScriptHTMLParser(filepath, report)
+        parser.feed(content)
+        fragments = parser.fragments
+    else:
+        fragments = [(1, content)]
+    lines = [(start + offset, line) for start, fragment in fragments
+             for offset, line in enumerate(fragment.split("\n"))]
 
     # Select pattern sets based on file type
     patterns = list(CODE_PATTERNS)
     if ext in {".sh", ".bash"}:
         patterns.extend(SHELL_PATTERNS)
-    if ext in {".js", ".ts", ".mjs", ".cjs"}:
+    if ext in {".js", ".ts", ".mjs", ".cjs", ".html", ".htm"}:
         patterns.extend(JS_PATTERNS)
 
-    for i, line in enumerate(lines, 1):
+    for i, line in lines:
         stripped = line.strip()
         # Skip comments
         if stripped.startswith("#") and ext in {".py", ".sh", ".bash"}:
@@ -629,15 +686,16 @@ def scan_file_code(filepath: Path, report: AuditReport):
             continue
 
         for pat in patterns:
-            if re.search(pat["regex"], line):
+            for match in re.finditer(pat["regex"], line):
+                context = shell_match_context(line, match) if ext in {".sh", ".bash"} else None
                 report.findings.append(
                     Finding(
-                        severity=pat["severity"],
-                        category=pat["category"],
+                        severity=Severity.HIGH if context else pat["severity"],
+                        category="PATTERN-CONTEXT" if context else pat["category"],
                         file=str(filepath),
                         line=i,
                         pattern=stripped[:120],
-                        risk=pat["risk"],
+                        risk=context or pat["risk"],
                         fix=pat["fix"],
                     )
                 )

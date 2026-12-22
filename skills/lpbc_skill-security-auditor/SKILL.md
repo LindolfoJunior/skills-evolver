@@ -39,7 +39,8 @@ python3 scripts/skill_security_auditor.py /path/to/skill-name/ --json
 
 ### 1. Code Execution Risks (Python/Bash Scripts)
 
-Scans all `.py`, `.sh`, `.bash`, `.js`, `.ts` files for:
+Scans `.py`, `.sh`, `.bash`, `.js`, `.ts`, `.mjs`, `.cjs` files and active
+fragments in `.html`/`.htm` for:
 
 | Category | Patterns Detected | Severity |
 |----------|-------------------|----------|
@@ -93,7 +94,7 @@ For skills with `requirements.txt`, `package.json`, or inline `pip install`:
 1. **Run the scanner** on the skill directory or repo URL
 2. **Review the report** — findings grouped by severity
 3. **Verdict interpretation:**
-   - **✅ PASS** — No critical or high findings. Safe to install.
+   - **✅ PASS** — No critical or high findings in covered patterns; not a safety guarantee.
    - **⚠️ WARN** — High/medium findings detected. Review manually before installing.
    - **❌ FAIL** — Critical findings. Do NOT install without remediation.
 4. **Remediation** — each finding includes specific fix guidance
@@ -163,6 +164,17 @@ done
 For the complete threat model, detection patterns, and known attack vectors against AI agent skills, see [references/threat-model.md](references/threat-model.md).
 
 ## Limitations
+
+- HTML inline scripts are scanned with source line numbers; event attributes
+  report the opening tag line (multiline attributes may require nearby inspection).
+  Script references produce an uninspected-content finding; nothing is downloaded.
+- Single-quoted shell regex matches are classified as `PATTERN-CONTEXT` (HIGH),
+  rather than asserted executable sinks. Review the consuming function before
+  dismissing them. Unknown helpers are never trusted based on their name.
+- This remains a line-based heuristic, not a shell/JavaScript parser or dataflow
+  analysis. Multiline calls, aliases, dynamically assembled code and HTML entity
+  edge cases need manual review. Suppression directives also need review when
+  supplied by an untrusted author. PowerShell is not covered by this scanner.
 
 - Cannot detect logic bombs or time-delayed payloads with certainty
 - Obfuscation detection is pattern-based — a sufficiently creative attacker may bypass it

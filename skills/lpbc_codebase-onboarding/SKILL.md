@@ -51,9 +51,9 @@ python3 scripts/codebase_analyzer.py /path/to/repo --json
 
 ## Recommended Workflow
 
-1. Run `scripts/codebase_analyzer.py` against the target repository.
-2. Capture key signals: file counts, detected languages, config files, top-level structure.
-3. Fill the onboarding template in `references/onboarding-template.md`.
+1. Read applicable `AGENTS.md` files and existing project documentation first; follow `references/repository-evidence.md` to establish scope and detect drift.
+2. Inspect manifests, entry points and tests, and trace one representative flow. Use `scripts/codebase_analyzer.py` through the repository's approved runtime as a supporting inventory, not as architectural proof.
+3. Fill `references/onboarding-template.md` with evidence, confidence labels and unresolved questions.
 4. Tailor output depth by audience:
    - Junior: setup + guardrails
    - Senior: architecture + operational concerns

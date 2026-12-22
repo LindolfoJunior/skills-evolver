@@ -28,6 +28,8 @@ Senior MCP (Model Context Protocol) developer with deep expertise in building se
 
 ## Reference Guide
 
+For consumer-side connection reviews, follow `references/consumer-audit.md`. Route cross-server inventories, access-policy reviews and context-cost analysis to `lpbc_mcp-governance`.
+
 Load detailed guidance based on context:
 
 | Topic | Reference | Load When |
@@ -120,7 +122,7 @@ Server → { "result": { "content": [{ "type": "text", "text": "{\"temp\": 18, \
 - Use proper transport mechanisms (stdio/HTTP/SSE)
 - Implement comprehensive error handling
 - Add authentication and authorization
-- Log protocol messages for debugging
+- Log redacted protocol metadata for debugging; avoid retaining credentials or sensitive payloads
 - Test protocol compliance thoroughly
 - Document server capabilities
 

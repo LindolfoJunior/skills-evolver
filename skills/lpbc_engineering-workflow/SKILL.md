@@ -17,7 +17,7 @@ Coordinate engineering work while preserving repository rules and user-owned cha
 6. Exchange only bounded artifacts through the common `operation-router/references/handoff.schema.json` contract.
 7. Run repository-derived quality gates according to `references/quality-gates.md`.
 8. Perform an independent review for material changes. Replan when a gate or review fails.
-9. Report changed artifacts, validation evidence, residual risks, and approvals still required.
+9. Verify completion claims using `references/evidence-contract.md`; report contradictions first, then changed artifacts, validation evidence, residual risks, and approvals still required.
 
 ## Planning rules
 
