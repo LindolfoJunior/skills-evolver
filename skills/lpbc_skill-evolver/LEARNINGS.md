@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 6 · Última evolução: 2026-12-22
+Nível: Júnior (0 regras promovidas) · Lições ativas: 7 · Última evolução: 2026-12-22
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -32,6 +32,10 @@ devem aprender juntas, porque cópias isolam os `LEARNINGS.md` por cliente.
 ### L-006 🟡 [hits: 1] [criada: 2026-12-22] [último hit: 2026-12-22]
 Sempre salvar scripts PowerShell com UTF-8 BOM quando precisarem rodar no
 Windows PowerShell 5.1 com texto acentuado, porque ele lê UTF-8 sem BOM incorretamente.
+
+### L-007 🟡 [hits: 1] [criada: 2026-12-20] [último hit: 2026-12-20]
+Sempre usar `ErrorActionPreference='Continue'` temporariamente ao testar comando
+nativo que escreve stderr no PowerShell 5.1, porque `Stop` pode interromper antes da checagem do exit code.
 
 ## Arquivo
 
