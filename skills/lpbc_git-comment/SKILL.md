@@ -1,14 +1,18 @@
 ---
 name: lpbc_git-comment
-description: Write Git commit titles and bodies from staged or unstaged changes and propose atomic commit groups. Use for commit-writer requests, commit messages, commit comments, or '/create git comment @<path>'.
+description: Write evidence-based Git commit messages and pull request titles or descriptions from diffs, repository conventions, and observed tests. Use for commit-writer requests, commit comments, PR summaries, reviewer handoffs, or drafting a PR. Use code-reviewer or pr-review-expert for defect review.
 ---
 
 # Git Comment
 
-Generate evidence-based commit messages while preserving the existing skill identifier.
+Generate evidence-based commit and pull request text while preserving the existing skill identifier.
 Read repository instructions and LEARNINGS.md, when present.
 
 ## Quick start
+
+For PR titles and descriptions, follow [Pull request writing](references/pull-request-writing.md)
+instead of the commit workflow below. A PR description is a writing task, not a
+defect review or permission to publish.
 
 1. Establish scope. Inspect `git status --short`, `git diff --cached --stat`,
    `git diff --stat`, and recent `git log -5 --format=%s`. Read the relevant full
@@ -21,7 +25,7 @@ Read repository instructions and LEARNINGS.md, when present.
 4. Write a concise imperative title, preferably at most 72 characters. Add an
    optional body explaining behavior and reason, with a blank line after the title.
 5. Return copyable messages. Include test claims only with observed output relevant
-   to this change. Route PR descriptions to `lpbc_pr-writer`.
+   to this change.
 
 ## Rules
 

@@ -1,10 +1,15 @@
 # LEARNINGS.md - lpbc_skill-creator
 
 Nível: Júnior (0 regras promovidas)
-Lições ativas: 2
+Lições ativas: 3
 Última evolução: 2026-12-23
 
 ## Lições ativas
+
+- id: L-004
+  hits: 1
+  last_seen: 2026-12-23
+  rule: Sempre compare a candidata com o conteúdo e as referências dos destinos existentes antes de promover; acrescente um modo delimitado quando houver dono adequado, porque um nome novo e metadados válidos não demonstram uma lacuna independente.
 
 - id: L-003
   hits: 1

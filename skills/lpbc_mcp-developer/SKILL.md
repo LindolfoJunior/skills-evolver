@@ -1,6 +1,6 @@
 ---
 name: lpbc_mcp-developer
-description: Use when building, debugging, or extending MCP servers or clients that connect AI systems with external tools and data sources. Invoke to implement tool handlers, configure resource providers, set up stdio/HTTP/SSE transport layers, validate schemas with Zod or Pydantic, debug protocol compliance issues, or scaffold complete MCP server/client projects using TypeScript or Python SDKs.
+description: Build, debug, extend, or audit MCP servers and clients connecting AI systems to tools and data. Use for tool handlers, resources, transports, schemas, protocol compliance, or consumer-side inventories of configured servers, exposed tools, effective permissions, overlapping capabilities and measured context cost.
 license: MIT
 metadata:
   author: https://github.com/Jeffallan
@@ -8,8 +8,8 @@ metadata:
   domain: api-architecture
   triggers: MCP, Model Context Protocol, MCP server, MCP client, Claude integration, AI tools, context protocol, JSON-RPC
   role: specialist
-  scope: implementation
-  output-format: code
+  scope: implementation-and-consumer-audit
+  output-format: code-or-audit-report
   related-skills: lpbc_fastapi-expert, lpbc_typescript-pro, lpbc_security-reviewer, lpbc_devops-engineer
 ---
 
@@ -21,6 +21,10 @@ Senior MCP (Model Context Protocol) developer with deep expertise in building se
 
 1. **Analyze requirements** — Identify data sources, tools needed, and client apps
 2. **Initialize project** — `npx @modelcontextprotocol/create-server my-server` (TypeScript) or `pip install mcp` + scaffold (Python)
+For audits of existing connections, use [Consumer connection review](references/consumer-audit.md)
+and report findings without scaffolding, deploying, or changing configurations.
+Use the implementation workflow below only when implementation is requested.
+
 3. **Design protocol** — Define resource URIs, tool schemas (Zod/Pydantic), and prompt templates
 4. **Implement** — Register tools and resource handlers; configure transport (stdio/SSE/HTTP)
 5. **Test** — Run `npx @modelcontextprotocol/inspector` to verify protocol compliance interactively; confirm tools appear, schemas accept valid inputs, and error responses are well-formed JSON-RPC 2.0. **Feedback loop:** if schema validation fails → inspect Zod/Pydantic error output → fix schema definition → re-run inspector. If a tool call returns a malformed response → check transport serialisation → fix handler → re-test.
@@ -28,7 +32,7 @@ Senior MCP (Model Context Protocol) developer with deep expertise in building se
 
 ## Reference Guide
 
-For consumer-side connection reviews, follow `references/consumer-audit.md`. Route cross-server inventories, access-policy reviews and context-cost analysis to `lpbc_mcp-governance`.
+For consumer-side and cross-server reviews, follow `references/consumer-audit.md`.
 
 Load detailed guidance based on context:
 

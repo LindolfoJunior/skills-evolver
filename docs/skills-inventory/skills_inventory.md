@@ -1,20 +1,20 @@
 # Inventário de Skills do Hub Compartilhado
 
-**Total de skills catalogadas:** 484 (na raiz de `skills/`)
-**Data:** 22/12/2026
+**Total de skills catalogadas:** 482 (na raiz de `skills/`)
+**Data:** 23/12/2026
 
 ## Sumário por categoria
 
 | Categoria | Quantidade |
 |---|---|
-| Automação de Agentes & Meta-skills | 39 |
+| Automação de Agentes & Meta-skills | 38 |
 | Ciência de Dados & IA/ML | 22 |
 | Dados & Banco de Dados | 11 |
 | Desenvolvimento Backend/Standalone/Linguagens | 25 |
 | Desenvolvimento Mobile | 4 |
 | Desenvolvimento Web | 33 |
 | Design & UX/UI | 16 |
-| DevOps & Infraestrutura | 40 |
+| DevOps & Infraestrutura | 39 |
 | Documentos & Produtividade de Escritório | 17 |
 | Executivo & Estratégia C-level | 53 |
 | Finanças & Operações de Negócio | 15 |
@@ -28,7 +28,7 @@
 | Segurança & Compliance Técnico | 20 |
 | Skills de Sistema do Hub | 5 |
 | Vendas & Comercial | 13 |
-| **Total** | **484** |
+| **Total** | **482** |
 
 ---
 
@@ -56,7 +56,6 @@
 | lpbc_manus-config | skills/lpbc_manus-config/SKILL.md | Gerencia conectores, configuração de projeto e tarefas agendadas via CLI manus-config. |
 | lpbc_mcp-builder | skills/lpbc_mcp-builder/SKILL.md | Guia a criação de servidores MCP de alta qualidade para integrar LLMs a serviços externos. |
 | lpbc_mcp-developer | skills/lpbc_mcp-developer/SKILL.md | Constrói e depura servidores e clientes MCP e audita integrações consumidoras com menor privilégio. |
-| lpbc_mcp-governance | skills/lpbc_mcp-governance/SKILL.md | Audita servidores MCP, ferramentas expostas, privilégios, uso e custo de contexto com evidências e recomendações. |
 | lpbc_mcp-server-builder | skills/lpbc_mcp-server-builder/SKILL.md | Cria servidores MCP prontos para produção a partir de contratos OpenAPI. |
 | lpbc_merge | skills/lpbc_merge/SKILL.md | Faz merge do branch vencedor de agentes e limpa worktrees ao final de uma sessão do AgentHub. |
 | lpbc_notebooklm | skills/lpbc_notebooklm/SKILL.md | Automatiza o Google NotebookLM via navegador: fontes, notebooks e outputs do Studio. |
@@ -234,7 +233,7 @@
 | lpbc_docker-development | skills/lpbc_docker-development/SKILL.md | Otimiza Dockerfiles, docker-compose, builds multi-stage e segurança de containers. |
 | lpbc_feature-flags-architect | skills/lpbc_feature-flags-architect/SKILL.md | Adiciona, audita e aposenta feature flags com planos de rollout e kill switch. |
 | lpbc_gcp-cloud-architect | skills/lpbc_gcp-cloud-architect/SKILL.md | Projeta arquiteturas GCP com GKE, Cloud Run, BigQuery e otimização de custo. |
-| lpbc_git-comment | skills/lpbc_git-comment/SKILL.md | Redige mensagens de commit a partir dos diffs e propõe agrupamentos atômicos conforme as convenções do repositório. |
+| lpbc_git-comment | skills/lpbc_git-comment/SKILL.md | Redige commits e descrições de PR a partir de diffs, convenções locais e evidências de validação. |
 | lpbc_git-worktree-manager | skills/lpbc_git-worktree-manager/SKILL.md | Gerencia worktrees git para trabalho paralelo isolado em múltiplos agentes. |
 | lpbc_gitlab-cli | skills/lpbc_gitlab-cli/SKILL.md | Trabalha com GitLab via CLI glab para MRs, issues, pipelines e releases. |
 | lpbc_google-workspace-cli | skills/lpbc_google-workspace-cli/SKILL.md | Administra Google Workspace via CLI gws: Gmail, Drive, Sheets e Calendar. |
@@ -251,7 +250,6 @@
 | lpbc_ms365-tenant-manager | skills/lpbc_ms365-tenant-manager/SKILL.md | Administra tenant Microsoft 365: Azure AD, Exchange, Teams e políticas de segurança. |
 | lpbc_observability-designer | skills/lpbc_observability-designer/SKILL.md | Projeta estratégias de observabilidade: métricas, logs, traces e SLI/SLO. |
 | lpbc_performance-profiler | skills/lpbc_performance-profiler/SKILL.md | Faz profiling sistemático de performance em Node.js, Python e Go. |
-| lpbc_pr-writer | skills/lpbc_pr-writer/SKILL.md | Redige pull requests a partir do diff contra a base correta, templates e evidências reais de validação. |
 | lpbc_runbook-generator | skills/lpbc_runbook-generator/SKILL.md | Gera runbooks operacionais de deploy, incidente e rollback a partir do nome do serviço. |
 | lpbc_senior-architect | skills/lpbc_senior-architect/SKILL.md | Projeta arquitetura de sistemas, ADRs e avaliação de stack tecnológico. |
 | lpbc_senior-devops | skills/lpbc_senior-devops/SKILL.md | Configura CI/CD, IaC, containerização e nuvem AWS/GCP/Azure. |

@@ -21,6 +21,25 @@ Não reabrir lotes concluídos sem motivo explícito; preservar a ordem combinad
 
 ### Kit IA Dev — registro das fases 1 e 2
 
+**Decisão vigente após revisão em 2026-12-23:** manter os aprimoramentos nas
+sete skills existentes e retirar as duas promoções próprias. O registro de
+2026-12-22 abaixo permanece como histórico, não como recomendação vigente.
+
+| Candidata | Decisão | Destino e justificativa |
+|---|---|---|
+| `lpbc_mcp-governance` | Não manter skill própria; absorver o ganho | `lpbc_mcp-developer/references/consumer-audit.md` já cobre inventário, permissões, origem, conteúdo externo, uso e custo. Acrescentados formato de relatório, limites de medição e rollback; nenhuma lacuna independente demonstrada. |
+| `lpbc_pr-writer` | Não manter skill própria; absorver o ganho | `lpbc_git-comment/references/pull-request-writing.md`: extensão delimitada da redação de mudanças Git, com base correta, escopo commitado e testes observados. Revisão de defeitos continua em `lpbc_code-reviewer`/`lpbc_pr-review-expert`. |
+
+As pastas candidatas completas, incluindo avaliações e LEARNINGS locais, estão em
+`work/kit_ia_dev_review/candidates/`; não são skills operacionais nem voltam
+automaticamente à fila. Reconsiderar promoção própria somente com demanda
+distinta, inadequação demonstrada do destino existente e validação de comportamento.
+As sete melhorias foram revisadas por ganho incremental e aderência ao destino;
+não há alegação de eficácia geral baseada apenas em testes estruturais.
+Relatório: `work/kit_ia_dev_review/review.md`. Um avaliador com contexto mínimo
+exercitou os fluxos consolidados e um caso adjacente de roteamento; isso não é
+benchmark comparativo nem validação de integrações reais.
+
 Demanda específica autorizada pelo usuário, sem alteração da fila Kimi/Manus.
 Fontes em `docs/kit_ia_dev/`; cópias para análise em
 `work/kit_ia_dev_analysis/unpacked/`. Implementação registrada no commit `a8de4b9`
