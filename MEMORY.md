@@ -61,7 +61,39 @@ Correção de processo: o MEMORY.md não foi consultado na execução original d
 lote. Este registro recupera o histórico; não equivale a uma nova avaliação de
 eficácia nem encerra as demais pendências da memória.
 
-Atualizado em: 2026-08-22 (ordem de trabalho combinada — ver seção abaixo). Ver também "Incorporações da sessão de 2026-08-20".
+### Kit IA Dev — fase 3 avaliada em 2026-12-23
+
+**Decisão vigente: não promover nem instalar os hooks do pacote.** A proposta
+anterior de criar diretamente `tools/agent-guardrails` fica substituída por uma
+etapa de experimentação local, ainda não implementada nem automaticamente aprovada
+para instalação. Não criar nova skill para nomear essa infraestrutura.
+
+- Vale prototipar em `work/`: avaliador puro de eventos e caminhos, sem executar
+  ações, com testes de contrato, escopo, autorização, precisão e privacidade.
+- Vale avaliar depois um recibo de testes vinculado ao projeto/conteúdo atual,
+  aproveitando Document Lab e o contrato da `lpbc_engineering-workflow`, em vez de
+  um executor paralelo acionado a cada Stop.
+- Permanecem em `work/`: os guardas regex originais, formatador automático, logger
+  de comandos brutos, gate que libera após duas falhas, adaptadores e instalação
+  multi-host. Seu ganho não justifica promoção no estado atual.
+- Não incorporar bloqueio geral de migrations ou autorização baseada apenas em
+  nomes de arquivo, regex de exceção ou presença de `--force-with-lease`.
+- Destinos comparados: Document Lab, `lpbc_security-guidance`,
+  `lpbc_env-secrets-manager`, `lpbc_engineering-workflow`, `lpbc_ship-gate` e
+  integração Kimi. O lembrete Kimi não é barreira de acesso; a skill security-guidance
+  não traz o executável descrito no diretório examinado. Não presumir instalação.
+- Correção factual do relatório antigo: configurações Claude do kit declaram
+  timeout de 600s; faltam controles próprios nos scripts e validação da expiração
+  no host. Não confundir timeout do host com controle do subprocesso.
+
+Relatório e critérios para eventual promoção:
+`work/kit_ia_dev_phase3_review/assessment.md`; evidências por arquivo/linha em
+`evidence.csv` e hashes dos dez scripts em `source-hashes.csv` na mesma pasta.
+Avaliação estática, sem executar hooks ou validar compatibilidade atual dos hosts.
+Nenhuma configuração foi alterada e nenhum protótipo operacional foi promovido.
+Essa demanda não muda a fila Kimi/Manus.
+
+Atualizado em: 2026-08-22 (ordem histórica de trabalho — ver seção abaixo). Ver também "Incorporações da sessão de 2026-08-20".
 
 ## Ordem de trabalho combinada (definida em 2026-08-22)
 
