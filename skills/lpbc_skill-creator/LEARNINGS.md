@@ -1,10 +1,16 @@
 # LEARNINGS.md - lpbc_skill-creator
 
 Nível: Júnior (0 regras promovidas)
-Lições ativas: 1
-Última evolução: 2026-12-22
+Lições ativas: 2
+Última evolução: 2026-12-23
 
 ## Lições ativas
+
+- id: L-003
+  hits: 1
+  last_seen: 2026-12-23
+  priority: promotion
+  rule: Sempre consulte MEMORY.md antes da curadoria do hub e registre fonte, destino e decisão de aprimorar, criar ou não incorporar; work contém candidatas, porque sua presença ali não comprova qualidade nem autoriza promoção.
 
 - id: L-002
   hits: 1

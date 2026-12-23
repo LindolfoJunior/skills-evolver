@@ -1,5 +1,47 @@
 # Memória — skills externas ainda não promovidas
 
+## Critério de curadoria reafirmado em 2026-12-23
+
+`work/` abriga fontes, documentos e skills candidatas para análise, além dos
+artefatos locais previstos no AGENTS.md. Estar nessa pasta não significa ser uma
+skill aprovada ou disponível para uso operacional. `skills/` contém o conteúdo
+promovido ao hub.
+
+Antes de analisar um lote, consultar esta memória, respeitar decisões e filas
+anteriores e comparar fonte e destino. Registrar um dos resultados:
+
+1. **Aprimorar skill existente:** incorporar somente o ganho concreto identificado.
+2. **Criar skill nova:** justificar uma lacuna real e a qualidade da candidata.
+3. **Não incorporar:** registrar insuficiência, redundância ou inadequação; não
+   criar atividade ou promover conteúdo apenas porque existe material em `work/`.
+
+Manter rastreabilidade entre fonte, destino, justificativa, validação e pendências.
+Testes de sintaxe, metadados ou scanner não demonstram, por si, eficácia de uma skill.
+Não reabrir lotes concluídos sem motivo explícito; preservar a ordem combinada abaixo.
+
+### Kit IA Dev — registro das fases 1 e 2
+
+Demanda específica autorizada pelo usuário, sem alteração da fila Kimi/Manus.
+Fontes em `docs/kit_ia_dev/`; cópias para análise em
+`work/kit_ia_dev_analysis/unpacked/`. Implementação registrada no commit `a8de4b9`
+em 2026-12-22:
+
+- **Aprimoramento:** `lpbc_engineering-workflow`, `lpbc_codebase-onboarding`,
+  `lpbc_dependency-auditor`, `lpbc_mcp-developer`, `lpbc_git-comment`,
+  `lpbc_skill-security-auditor` e `lpbc_scrum-master`.
+- **Novas capacidades:** `lpbc_mcp-governance` e `lpbc_pr-writer`, justificadas na
+  análise como lacunas de governança de integrações e redação de PRs.
+- **Sem importação em bloco:** fontes redundantes foram usadas seletivamente;
+  o conteúdo promovido foi redigido para o hub. Fase 3 de hooks não executada.
+- **Validação registrada:** seis testes do scanner e validação estrutural das
+  nove skills; benchmark comportamental das novas skills ainda não executado.
+- **Rastreabilidade detalhada:** `work/kit_ia_dev_analysis/analysis_report.md` e
+  `work/kit_ia_dev_implementation/completion_report.md`.
+
+Correção de processo: o MEMORY.md não foi consultado na execução original desse
+lote. Este registro recupera o histórico; não equivale a uma nova avaliação de
+eficácia nem encerra as demais pendências da memória.
+
 Atualizado em: 2026-08-22 (ordem de trabalho combinada — ver seção abaixo). Ver também "Incorporações da sessão de 2026-08-20".
 
 ## Ordem de trabalho combinada (definida em 2026-08-22)
