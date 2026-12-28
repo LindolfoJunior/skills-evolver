@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 9 · Última evolução: 2026-12-28
+Nível: Júnior (0 regras promovidas) · Lições ativas: 11 · Última evolução: 2026-12-28
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -42,6 +42,12 @@ Nunca contar lições de um LEARNINGS.md sem antes descartar os blocos de códig
 
 ### L-009 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
 Sempre confirme que a seção existe em cada arquivo antes de editar "o mesmo item" em documentos espelho (CLAUDE.md e AGENTS.md do hub), porque eles divergem: o item 8 só existe no CLAUDE.md e a edição falhou no AGENTS.md.
+
+### L-010 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
+Nunca interprete "arquivos modificados recentemente" como adoção do protocolo sem checar granularidade: centenas de LEARNINGS.md com o mesmo timestamp são sync em lote, não aprendizado — meça adoção por contagem de hits reais (`grep "\[hits: [1-9]"`).
+
+### L-011 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
+Sempre alinhe com o usuário a escala de níveis antes de reportar, porque o AGENTS.md global do usuário (Júnior 0–4, Pleno 5–14, Sênior 15–29, Especialista 30+) diverge do SKILL.md do evolver (0–50/51–100/101–200/200+) e relatórios de nível ficam ambíguos.
 
 ## Arquivo
 
