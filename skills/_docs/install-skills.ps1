@@ -137,8 +137,14 @@ foreach ($client in $Clients) {
         } else {
             # Never discard rules the user may have edited by hand.
             $backup = Join-Path (Split-Path $destination -Parent) ("{0}.backup-{1}" -f (Split-Path $destination -Leaf), $stamp)
-            if ($PSCmdlet.ShouldProcess($destination, "Back up to $backup")) { Move-Item -LiteralPath $destination -Destination $backup }
-            $ruleResults.Add([pscustomobject]@{ Client=$client; File=$map.Path; Action='backed-up'; Detail=$backup })
+            if ($PSCmdlet.ShouldProcess($destination, "Back up to $backup")) {
+                Move-Item -LiteralPath $destination -Destination $backup
+                $ruleResults.Add([pscustomobject]@{ Client=$client; File=$map.Path; Action='backed-up'; Detail=$backup })
+            } else {
+                # -WhatIf moved nothing: say so, instead of reporting a backup
+                # that does not exist.
+                $ruleResults.Add([pscustomobject]@{ Client=$client; File=$map.Path; Action='would-back-up'; Detail=$backup })
+            }
         }
     }
     $parent = Split-Path $destination -Parent
