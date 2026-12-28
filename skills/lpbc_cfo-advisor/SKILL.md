@@ -14,6 +14,8 @@ metadata:
 
 # CFO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Strategic financial frameworks for startup CFOs and finance leaders. Numbers-driven, decisions-focused.
 
 This is **not** a financial analyst skill. This is strategic: models that drive decisions, fundraises that don't kill the company, board packages that earn trust.
@@ -126,7 +128,7 @@ Work through financial logic step by step. Show all math. Be conservative in pro
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

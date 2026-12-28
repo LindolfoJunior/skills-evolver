@@ -14,6 +14,8 @@ metadata:
 
 # CHRO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 People strategy and operational HR frameworks for business-aligned hiring, compensation, org design, and culture that scales.
 
 ## Keywords
@@ -130,7 +132,7 @@ Start with the human impact, then validate with metrics. Every people decision m
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

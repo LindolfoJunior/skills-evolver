@@ -13,6 +13,8 @@ metadata:
 
 # Decision Logger
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Two-layer memory system. Layer 1 stores everything. Layer 2 stores only what the founder approved. Future meetings read Layer 2 only — this prevents hallucinated consensus from past debates bleeding into new deliberations.
 
 ## Keywords
@@ -46,7 +48,7 @@ python scripts/decision_tracker.py --search "pricing" # Search decisions
 
 ## Two-Layer Architecture
 
-Storage follows the canonical two-layer decision memory (see `../agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)") — the same layout `/cs:decide` writes.
+Storage follows the canonical two-layer decision memory (see `../lpbc_agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)") — the same layout `/cs:decide` writes.
 
 ### Layer 1 — Raw Transcripts
 **Location:** `~/.claude/decisions/raw/YYYY-MM-DD-<slug>.md`

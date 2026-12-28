@@ -5,6 +5,8 @@ description: "Use when hunting for threats in an environment, analyzing IOCs, or
 
 # Threat Detection
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Threat detection skill for proactive discovery of attacker activity through hypothesis-driven hunting, IOC analysis, and behavioral anomaly detection. This is NOT incident response (see incident-response) or red team operations (see red-team) — this is about finding threats that have evaded automated controls.
 
 ---
@@ -293,7 +295,7 @@ fi
 
 | Skill | Relationship |
 |-------|-------------|
-| [incident-response](../incident-response/SKILL.md) | Confirmed threats from hunting escalate to incident-response for triage and containment |
-| [red-team](../red-team/SKILL.md) | Red team exercises generate realistic TTPs that inform hunt hypothesis prioritization |
-| [cloud-security](../cloud-security/SKILL.md) | Cloud posture findings (open S3, IAM wildcards) create hunting targets for data exfiltration TTPs |
-| [security-pen-testing](../security-pen-testing/SKILL.md) | Pen test findings identify attack surfaces that threat hunting should monitor post-remediation |
+| [incident-response](../lpbc_incident-response/SKILL.md) | Confirmed threats from hunting escalate to incident-response for triage and containment |
+| [red-team](../lpbc_red-team/SKILL.md) | Red team exercises generate realistic TTPs that inform hunt hypothesis prioritization |
+| [cloud-security](../lpbc_cloud-security/SKILL.md) | Cloud posture findings (open S3, IAM wildcards) create hunting targets for data exfiltration TTPs |
+| [security-pen-testing](../lpbc_security-pen-testing/SKILL.md) | Pen test findings identify attack surfaces that threat hunting should monitor post-remediation |

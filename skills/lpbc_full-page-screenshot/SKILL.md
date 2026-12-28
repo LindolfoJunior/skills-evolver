@@ -5,6 +5,8 @@ description: "Use when the user asks to capture a full-page screenshot, long scr
 
 # Full Page Screenshot
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Capture a full-page screenshot of any web page via Chrome DevTools Protocol. Produces a single PNG that includes all content — even portions that require scrolling. Zero external dependencies beyond Node.js 22+ and Chrome with remote debugging enabled.
 
 ## Prerequisites
@@ -119,5 +121,5 @@ file /tmp/screenshot.png
 
 ## Cross-References
 
-- [`engineering/browser-automation`](../browser-automation/SKILL.md) — General browser automation patterns via CDP/Playwright
-- [`engineering/performance-profiler`](../performance-profiler/SKILL.md) — Performance analysis that may complement visual captures
+- [`engineering/browser-automation`](../lpbc_browser-automation/SKILL.md) — General browser automation patterns via CDP/Playwright
+- [`engineering/performance-profiler`](../lpbc_performance-profiler/SKILL.md) — Performance analysis that may complement visual captures

@@ -14,6 +14,8 @@ metadata:
 
 # CPO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Strategic product leadership. Vision, portfolio, PMF, org design. Not for feature-level work — for the decisions that determine what gets built, why, and by whom.
 
 ## Keywords
@@ -186,7 +188,7 @@ Decompose to fundamental user needs. Question every assumption about what custom
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

@@ -115,5 +115,5 @@ Loop the findings back into the negotiation-points table above before the next c
 ## Resources
 - `references/integration-playbook.md` — 100-day post-acquisition integration plan
 - `references/due-diligence-checklist.md` — comprehensive DD checklist by domain
-- `../general-counsel-advisor/SKILL.md` — term sheet analyzer + contract risk scanner
-- `../chief-data-officer-advisor/SKILL.md` — data diligence + data-asset valuation
+- `../lpbc_general-counsel-advisor/SKILL.md` — term sheet analyzer + contract risk scanner
+- `../lpbc_chief-data-officer-advisor/SKILL.md` — data diligence + data-asset valuation

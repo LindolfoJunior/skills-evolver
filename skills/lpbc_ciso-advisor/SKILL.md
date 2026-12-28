@@ -14,6 +14,8 @@ metadata:
 
 # CISO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Risk-based security frameworks for growth-stage companies. Quantify risk in dollars, sequence compliance for business value, and turn security into a sales enabler — not a checkbox exercise.
 
 ## Keywords
@@ -121,7 +123,7 @@ Evaluate every decision through probability × impact. Quantify risks in busines
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

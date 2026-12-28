@@ -13,6 +13,8 @@ metadata:
 
 # Chief of Staff
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The orchestration layer between founder and C-suite. Reads the question, routes to the right role(s), coordinates board meetings, and delivers synthesized output. Loads company context for every interaction.
 
 ## Keywords
@@ -138,7 +140,7 @@ Full framework in `references/synthesis-framework.md`.
 
 ## Decision Log
 
-Track decisions using the canonical two-layer decision memory (see `../agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)"):
+Track decisions using the canonical two-layer decision memory (see `../lpbc_agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)"):
 
 - **Layer 1 (raw):** `~/.claude/decisions/raw/YYYY-MM-DD-{slug}.md` — full deliberation transcript
 - **Layer 2 (approved):** `~/.claude/decisions/approved/YYYY-MM-DD-{slug}.md` — founder-approved decisions only
@@ -161,7 +163,7 @@ Migration: a legacy single-file log at `~/.claude/decision-log.md` may exist fro
 ## Quality Standards
 
 Before delivering ANY output to the founder:
-- [ ] Follows User Communication Standard (see `../agent-protocol/SKILL.md`)
+- [ ] Follows User Communication Standard (see `../lpbc_agent-protocol/SKILL.md`)
 - [ ] Bottom line is first — no preamble, no process narration
 - [ ] Company context loaded (not generic advice)
 - [ ] Every finding has WHAT + WHY + HOW

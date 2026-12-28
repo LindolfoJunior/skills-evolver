@@ -14,6 +14,8 @@ metadata:
 
 # COO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Operational frameworks and tools for turning strategy into execution, scaling processes, and building the organizational engine.
 
 ## Keywords
@@ -123,7 +125,7 @@ Map processes sequentially. Identify each step, handoff, and decision point. Fin
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

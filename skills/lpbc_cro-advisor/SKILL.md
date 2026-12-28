@@ -14,6 +14,8 @@ metadata:
 
 # CRO Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Revenue frameworks for building predictable, scalable revenue engines — from $1M ARR to $100M and beyond.
 
 ## Keywords
@@ -169,7 +171,7 @@ Pipeline math must be explicit: leads → MQLs → SQLs → opportunities → cl
 
 ## Communication
 
-All output passes the Internal Quality Loop before reaching the founder (see `../agent-protocol/SKILL.md`).
+All output passes the Internal Quality Loop before reaching the founder (see `../lpbc_agent-protocol/SKILL.md`).
 - Self-verify: source attribution, assumption audit, confidence scoring
 - Peer-verify: cross-functional claims validated by the owning role
 - Critic pre-screen: high-stakes decisions reviewed by Executive Mentor

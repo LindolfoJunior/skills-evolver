@@ -13,6 +13,8 @@ metadata:
 
 # Board Meeting Protocol
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Structured multi-agent deliberation that prevents groupthink, captures minority views, and produces clean, actionable decisions.
 
 ## Keywords
@@ -86,7 +88,7 @@ Checklist:
 ---
 
 ### PHASE 4: Synthesis
-Chief of Staff delivers using the **Board Meeting Output** format (defined in `../agent-protocol/SKILL.md`):
+Chief of Staff delivers using the **Board Meeting Output** format (defined in `../lpbc_agent-protocol/SKILL.md`):
 - Decision Required (one sentence)
 - Perspectives (one line per contributing role)
 - Where They Agree / Where They Disagree
@@ -124,7 +126,7 @@ After founder approval:
 
 ## Memory Structure
 
-Uses the canonical two-layer decision memory (see `../agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)"):
+Uses the canonical two-layer decision memory (see `../lpbc_agent-protocol/SKILL.md` → "Decision Memory (Canonical Layout)"):
 
 ```
 ~/.claude/decisions/
