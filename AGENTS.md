@@ -43,7 +43,7 @@ ele é a fonte de consulta rápida de "o que existe no hub".
 ## Workspace de demandas e política de versionamento
 
 **Escopo:** esta seção só vale quando a pasta de trabalho da tarefa atual é
-este próprio hub (`Documentos\Sistemas\AI` ou o clone apontado por
+este próprio hub (`Documents\Trabalhos\AI` ou o clone apontado por
 `AI_SKILLS_HOME`) — ou seja, quando a demanda é manter, criar ou consolidar
 skills do hub. Quando uma skill deste hub é usada a partir de outro projeto
 (pasta de trabalho fora do hub), esta política de `./work/` e de
@@ -76,6 +76,8 @@ específicos da demanda, torná-lo genérico e confirmar que ele integra o hub.
 Antes de concluir qualquer tarefa, verifique `git status --short` e corrija
 arquivos de demanda criados fora de `./work/`.
 
+Leia o `MEMORY.md` e também mantenha o mesmo atualizado.
+
 ## Execução reproduzível com Document Lab
 
 Antes de executar qualquer script Python criado ou utilizado por uma skill,
@@ -83,21 +85,23 @@ incluindo testes, validadores, conversores e scripts auxiliares:
 
 1. Resolva o diretório do Document Lab nesta ordem: `AI_DOCUMENT_LAB_HOME`;
    pasta `tools/document-lab` ao lado de `AI_SKILLS_HOME`; ou
-   `Documentos\Sistemas\AI\tools\document-lab`.
+   `Documents\Trabalhos\AI\tools\document-lab`.
 
    ```powershell
-   $DocumentLabHome = if ($env:AI_DOCUMENT_LAB_HOME) { $env:AI_DOCUMENT_LAB_HOME } elseif ($env:AI_SKILLS_HOME) { Join-Path (Split-Path $env:AI_SKILLS_HOME -Parent) 'tools\document-lab' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Sistemas\AI\tools\document-lab' }
+   $DocumentLabHome = if ($env:AI_DOCUMENT_LAB_HOME) { $env:AI_DOCUMENT_LAB_HOME } elseif ($env:AI_SKILLS_HOME) { Join-Path (Split-Path $env:AI_SKILLS_HOME -Parent) 'tools\document-lab' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Trabalhos\AI\tools\document-lab' }
    $DocumentLab = Join-Path $DocumentLabHome 'scripts\document-lab.ps1'
    & $DocumentLab --json doctor --capability python
    ```
 
 2. Execute `document-lab --json doctor --capability python`.
-3. Antes de qualquer teste ou operação que dependa de bibliotecas, verifique o
-   `test-runner`. Se ele não estiver rodando, execute
-   `tools/document-lab/scripts/test-container.ps1`; o script deve construir e
-   subir o container antes da primeira tentativa. Execute o teste no container
-   e instale nele dependências adicionais declaradas (`-PythonRequirements` ou
-   `-NpmPackages`) quando necessário.
+3. **Regra obrigatória para qualquer teste:** antes de executar testes ou outra
+   operação que dependa de bibliotecas, verifique se o container `test-runner`
+   está no ar. Se não estiver, execute
+   `tools/document-lab/scripts/test-container.ps1`; o script deve tentar
+   construir e subir o container antes da primeira execução. Rode no container
+   todos os testes compatíveis e instale somente nele as dependências adicionais
+   declaradas (`-PythonRequirements` ou `-NpmPackages`) quando necessário. Não
+   instale bibliotecas no host para preparar ou destravar testes.
 4. Prefira o executor Docker e use `document-lab python`, `test-python`,
    `validate-python`, `run` ou `test-container.ps1 -- COMANDO` antes de
    considerar execução direta local. Tente no container o máximo de testes
@@ -105,11 +109,13 @@ incluindo testes, validadores, conversores e scripts auxiliares:
 5. Monte o workspace como somente leitura e grave artefatos em
    `./work/.document-lab` ou em outro caminho dentro de `./work/` fornecido por
    `DOCUMENT_LAB_OUTPUT`.
-6. Use fallback local somente quando Docker continuar indisponível após a
-   tentativa de subida, ou quando a operação exigir uma API nativa do sistema.
-   Registre no relatório o executor, a tentativa feita no container e o motivo.
-   O bootstrap é bloqueante por padrão: somente depois desse registro autorize
-   conscientemente a execução local com
+6. Somente se não for possível construir ou subir o container após a tentativa
+   obrigatória, siga os procedimentos padrões no host. Uma falha do teste dentro
+   de um container funcional não autoriza repeti-lo localmente. O fallback local
+   também é permitido quando a operação exigir uma API nativa do sistema.
+   Registre no relatório o executor, a tentativa de bootstrap, o erro que tornou
+   o container indisponível e o motivo do fallback. O bootstrap é bloqueante por
+   padrão: somente depois desse registro autorize conscientemente a execução local com
    `DOCUMENT_LAB_ALLOW_LOCAL_FALLBACK=1`. Nunca defina essa variável como
    configuração permanente da máquina ou do repositório.
 7. Nunca instale dependências no Python global para atender uma skill.
@@ -132,7 +138,7 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
      existir, incremente o campo `hits` em vez de duplicar.
    - hits >= 3 → mova a lição para a seção "Regras aprendidas (promovidas)"
      do SKILL.md e atualize o painel de nível do LEARNINGS.md
-     (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 200+ regras promovidas).
+     (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 201+ regras promovidas).
    - Sem erros → não registre nada.
    - Candidatas sem hit há 45 dias → mover para a seção "Arquivo".
 
@@ -149,12 +155,35 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
 5. **Higiene**: nunca registrar segredos/credenciais em lições. Máximo de 25
    lições ativas por skill; deduplicar sempre.
 
+   **Formato canônico do LEARNINGS.md** (obrigatório, não criar variantes):
+
+   ```
+   # Learnings — <nome-da-skill>
+   Nível: <Júnior|Pleno|Sênior|Especialista> (<N> regras promovidas) · Lições ativas: <N> · Última evolução: <YYYY-MM-DD|nunca>
+
+   ## Lições ativas
+
+   - id: L-001
+     hits: 1
+     last_seen: YYYY-MM-DD
+     regra: "Sempre/Nunca X quando Y, porque Z."
+
+   ## Regras aprendidas (promovidas)   <- criar só quando houver promoção
+
+   ## Arquivo
+   ```
+
+   Título na linha 1, painel na linha 2. Campo da regra é `regra:` (nunca
+   `rule:`); ids são `L-NNN`. Os contadores do painel derivam do conteúdo:
+   ao editar lições, recalcule-os na mesma edição, e derive o nível das
+   **promovidas** (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 201+).
+
 6. **Comandos do usuário**:
    - "status das skills" = executar em PowerShell EXATAMENTE:
 
      ```powershell
      $RepoRoot = git rev-parse --show-toplevel 2>$null
-     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Sistemas\AI\skills' }
+     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Trabalhos\AI\skills' }
      Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
      ```
 
