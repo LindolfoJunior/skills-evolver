@@ -12,3 +12,7 @@ desktop.ini
 **/node_modules/
 **/__pycache__/
 *.py[cod]
+
+# Skill sync cache written by the app (per-session GUID folders, manifest.json,
+# .bucket-* and .last-complete-round). Regenerated on every sync.
+/skills/synced/
