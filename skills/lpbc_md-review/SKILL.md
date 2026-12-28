@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # md-review — Code-review markdown → 2-column HTML
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The code-review converter from Tier 2 of Shihipar's essay ("Code Review and PR Writeups"). Takes a markdown PR writeup with diff blocks + severity callouts and produces a single-file HTML review with a jump-nav, 2-column diff + annotation layout, and a named reviewer footer.
 
 Three stdlib tools pipeline together:
@@ -25,11 +27,11 @@ diff_parser.py  →  annotation_extractor.py  →  review_html_renderer.py
 
 | Symptom | Action |
 |---|---|
-| `markdown-html-orchestrator` routes input as REVIEW | Invoke this skill |
+| `lpbc_markdown-html-orchestrator` routes input as REVIEW | Invoke this skill |
 | User runs `/cs:md-review <path>.md` directly | Invoke this skill |
 | Input contains ` ```diff ` fenced blocks + `> [!MAJOR]`/`> [!BLOCKER]`/etc. callouts | Invoke this skill |
-| Input is a long-form spec / report (no diff blocks) | Route to `md-document` instead |
-| Input is a slide deck | Route to `md-slides` instead |
+| Input is a long-form spec / report (no diff blocks) | Route to `lpbc_md-document` instead |
+| Input is a slide deck | Route to `lpbc_md-slides` instead |
 | Input < 100 lines | Refuse (Shihipar threshold) |
 | Design-system not onboarded | Refuse; surface `/cs:design-system` |
 
@@ -63,7 +65,7 @@ python3 markdown-html/skills/md-review/scripts/review_html_renderer.py \
 ## Hard rules
 
 1. **`--reviewer` is mandatory.** A code review must name a human reviewer. Refuses with exit 3 otherwise. Mirrors research-ops's "named owner" discipline.
-2. **Refuses if no hunks present.** No `--- a/file` + `@@ ... @@` blocks means this isn't a code review — refuses with exit 4 and recommends `md-document`.
+2. **Refuses if no hunks present.** No `--- a/file` + `@@ ... @@` blocks means this isn't a code review — refuses with exit 4 and recommends `lpbc_md-document`.
 3. **Refuses input < 100 lines.** Markdown wins below the threshold (Shihipar).
 4. **Refuses without onboarding.** Same gate as every converter.
 5. **Severity is never color-only.** Each badge ships color + icon + `aria-label` + text. WCAG 1.4.1 enforced at the renderer level.
@@ -80,8 +82,8 @@ python3 markdown-html/skills/md-review/scripts/review_html_renderer.py \
 
 ## Distinct from
 
-- **`md-document`** — that converter renders prose + tables + code + callouts. This one renders diff hunks + margin annotations.
-- **`md-slides`** — that converter splits on `---` boundaries. This one is a single-page artifact.
+- **`lpbc_md-document`** — that converter renders prose + tables + code + callouts. This one renders diff hunks + margin annotations.
+- **`lpbc_md-slides`** — that converter splits on `---` boundaries. This one is a single-page artifact.
 - **GitHub PR comments** — those are a thread. This is a single-author snapshot artifact.
 
 ## Output artifact

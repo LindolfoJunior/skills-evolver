@@ -5,6 +5,8 @@ description: Designs and implements backend systems including REST APIs, microse
 
 # Senior Backend Engineer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Backend development patterns, API design, database optimization, and security practices.
 
 ---
@@ -425,7 +427,7 @@ This skill does NOT reimplement scope owned by the POWERFUL-tier specialists. It
 | SLO + SLI + error-budget | `engineering/slo-architect/` |
 | Observability / golden signals | `engineering/skills/observability-designer/` |
 | CI/CD pipeline | `engineering/skills/ci-cd-pipeline-builder/` |
-| Security / threat model | `engineering-team/skills/senior-security/`, `adversarial-reviewer` |
+| Security / threat model | `engineering-team/skills/senior-security/`, `lpbc_adversarial-reviewer` |
 | Compliance evidence (HIPAA / ISO 27001) | `ra-qm-team/` |
 | Pre-commit Karpathy review | `engineering/karpathy-coder/` |
 | Pre-flight architecture grill | `engineering/grill-me/` |

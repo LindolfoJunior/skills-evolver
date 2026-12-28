@@ -5,9 +5,11 @@ description: "/cs:boardroom <brief> — 6-phase multi-role deliberation across t
 
 # /cs:boardroom — Multi-Role Boardroom Deliberation
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:boardroom <brief-path>`
 
-Runs the `board-meeting` skill protocol across the C-suite for a single strategy brief. This is the **heart of the plugin** — the multi-role deliberation that gstack's review chain only approximates.
+Runs the `lpbc_board-meeting` skill protocol across the C-suite for a single strategy brief. This is the **heart of the plugin** — the multi-role deliberation that gstack's review chain only approximates.
 
 ## Pipeline Position
 
@@ -127,7 +129,7 @@ If advisors see each other's positions before forming their own, they anchor. Ph
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Skills: [`board-meeting`](../../../skills/board-meeting/SKILL.md), [`executive-mentor`](../../../executive-mentor/)
+- Skills: [`lpbc_board-meeting`](../../../skills/lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../../../executive-mentor/)
 
 ---
 

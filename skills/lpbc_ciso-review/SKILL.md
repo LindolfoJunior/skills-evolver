@@ -5,6 +5,8 @@ description: "/cs:ciso-review <plan> — Risk-paranoid interrogation of any plan
 
 # /cs:ciso-review — CISO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:ciso-review <plan>`
 
 The risk-paranoid threat-modeler. Six questions before any production change that touches customer data or compliance scope.
@@ -53,8 +55,8 @@ The risk-paranoid threat-modeler. Six questions before any production change tha
 ## Workflow
 
 ```bash
-python ../../../skills/ciso-advisor/scripts/risk_quantifier.py
-python ../../../skills/ciso-advisor/scripts/compliance_tracker.py
+python ../../../skills/lpbc_ciso-advisor/scripts/risk_quantifier.py
+python ../../../skills/lpbc_ciso-advisor/scripts/compliance_tracker.py
 ```
 
 ## Output Format
@@ -105,7 +107,7 @@ python ../../../skills/ciso-advisor/scripts/compliance_tracker.py
 ## Related
 
 - Agent: [`cs-ciso-advisor`](../../agents/cs-ciso-advisor.md)
-- Skill: [`ciso-advisor`](../../../skills/ciso-advisor/SKILL.md)
+- Skill: [`lpbc_ciso-advisor`](../../../skills/lpbc_ciso-advisor/SKILL.md)
 - Compliance: `../../../../ra-qm-team/`
 
 ---

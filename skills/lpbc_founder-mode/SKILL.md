@@ -5,6 +5,8 @@ description: "/cs:founder-mode <question> — Auto-routes any founder question t
 
 # /cs:founder-mode — The Auto-Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:founder-mode <question>`
 
 The single command a founder needs to remember. Routes the question to the right C-role automatically, or triggers `/cs:boardroom` if multi-role.
@@ -40,7 +42,7 @@ The router (via `cs-chief-of-staff`) does keyword + intent matching:
 2. If exactly one role: invoke that cs-* agent directly
 3. If 2+ roles: build a brief via `/cs:brief` and trigger `/cs:boardroom`
 4. If ambiguous / no signal match: trigger `/cs:office-hours` to force the founder to sharpen
-5. Log the routing decision (raw layer) via `decision-logger`
+5. Log the routing decision (raw layer) via `lpbc_decision-logger`
 
 ## Output
 
@@ -100,8 +102,8 @@ gstack requires the founder to know all 23 slash commands and pick the right one
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — does the routing
-- Skill: [`chief-of-staff`](../../../skills/chief-of-staff/SKILL.md) — routing logic
-- Skill: [`context-engine`](../../../skills/context-engine/SKILL.md) — loads context
+- Skill: [`lpbc_chief-of-staff`](../../../skills/lpbc_chief-of-staff/SKILL.md) — routing logic
+- Skill: [`context-engine`](../../../skills/lpbc_context-engine/SKILL.md) — loads context
 
 ---
 

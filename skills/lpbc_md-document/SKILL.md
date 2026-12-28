@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # md-document — Long-form Markdown to HTML
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The general-purpose converter — handles the 90% case Shihipar describes (specs, plans, RFCs, reports, explainers). Three stdlib tools pipeline together:
 
 ```
@@ -23,11 +25,11 @@ Output is one `.html` file with sticky TOC, search filter, scrollspy, code-copy 
 
 | Symptom | Action |
 |---|---|
-| `markdown-html-orchestrator` routes input as DOCUMENT | Invoke this skill |
+| `lpbc_markdown-html-orchestrator` routes input as DOCUMENT | Invoke this skill |
 | User runs `/cs:md-document <path>.md` directly | Invoke this skill |
 | User says "convert this spec/report/RFC/plan to HTML" | Invoke this skill |
-| Input is a code review (has ` ```diff ` blocks) | Route to `md-review` instead |
-| Input is a slide deck (clear `---` boundaries) | Route to `md-slides` instead |
+| Input is a code review (has ` ```diff ` blocks) | Route to `lpbc_md-review` instead |
+| Input is a slide deck (clear `---` boundaries) | Route to `lpbc_md-slides` instead |
 | Input is < 100 lines | Refuse (Shihipar threshold — markdown still wins) |
 | Design-system not onboarded | Refuse, surface `/cs:design-system` |
 
@@ -87,8 +89,8 @@ Out of scope: nested lists, HTML inlines, footnotes, definition lists, task list
 
 ## Distinct from
 
-- **`md-review`** — that converter renders diff blocks + severity-tagged margin annotations. This one renders prose + tables + code + callouts.
-- **`md-slides`** — that converter splits on `---` boundaries into slides. This one renders one continuous document.
+- **`lpbc_md-review`** — that converter renders diff blocks + severity-tagged margin annotations. This one renders prose + tables + code + callouts.
+- **`lpbc_md-slides`** — that converter splits on `---` boundaries into slides. This one renders one continuous document.
 - **`marketing/landing/`** — that generates landing pages from scratch (no markdown input). This converts existing markdown.
 
 ## Output artifact

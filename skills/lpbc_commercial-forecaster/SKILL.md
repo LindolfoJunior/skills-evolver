@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # commercial-forecaster
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Purpose
 
 Help Commercial leaders answer three questions at the forecast moment:
@@ -33,8 +35,8 @@ The skill recommends **three forecast numbers + an explicit assumption block**. 
 - Backward-looking financial close + reporting → `finance/financial-analysis`
 - Strategic financial planning (multi-year, scenario, fundraise) → `c-level-advisor/cfo-advisor`
 - "Should we hire a VP Sales?" / territory design / comp plan → `c-level-advisor/cro-advisor`
-- Setting prices → sibling `pricing-strategist` (projects revenue *at* prices already set)
-- Per-deal discount approval → sibling `deal-desk`
+- Setting prices → sibling `lpbc_pricing-strategist` (projects revenue *at* prices already set)
+- Per-deal discount approval → sibling `lpbc_deal-desk`
 
 ## Workflow
 
@@ -113,8 +115,8 @@ All scripts: stdlib only. `--help` and `--sample` work on all three.
 - **`finance/financial-analysis`** — backward-looking financial close, GAAP/IFRS reporting, variance vs. budget. commercial-forecaster is forward-looking pipeline math.
 - **`c-level-advisor/cfo-advisor`** — strategic multi-year financial planning, fundraise scenarios, runway. commercial-forecaster is one input to the CFO, not the strategy.
 - **`c-level-advisor/cro-advisor`** — strategic CRO judgment: "do we hire a VP Sales?", territory design, comp plan, when to add a sales engineer. commercial-forecaster is the math the CRO uses; cro-advisor is the judgment the CRO applies.
-- **sibling `pricing-strategist`** — sets the price (model + range). commercial-forecaster *projects revenue at those prices*. Pricing comes first; forecast comes after.
-- **sibling `deal-desk`** — per-deal scoring + discount approval routing. commercial-forecaster aggregates the pipeline that deal-desk operates on day-by-day.
+- **sibling `lpbc_pricing-strategist`** — sets the price (model + range). commercial-forecaster *projects revenue at those prices*. Pricing comes first; forecast comes after.
+- **sibling `lpbc_deal-desk`** — per-deal scoring + discount approval routing. commercial-forecaster aggregates the pipeline that deal-desk operates on day-by-day.
 
 ## Forcing-question library (Matt Pocock grill discipline)
 

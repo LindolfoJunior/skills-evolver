@@ -11,18 +11,20 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Business Operations — Domain Orchestrator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The BizOps surface is **internal**: how the company actually runs. This orchestrator forks its conversation context, routes your inquiry to one of six sub-skills, then returns a tight digest to the parent thread. The heavy ingestion (vendor catalogs, process interviews, multi-doc SOP intake) stays in the forked context.
 
 ## When to invoke
 
 | Symptom | Sub-skill to route to |
 |---|---|
-| "Where does the work spend most of its time waiting?" | `process-mapper` |
-| "Is this vendor delivering against the SLA?" | `vendor-management` |
-| "Do we have enough people to ship in Q3?" | `capacity-planner` |
-| "I need to brief the company on a re-org" | `internal-comms` |
-| "Write me a runbook for the incident response process" | `knowledge-ops` |
-| "Why is our software spend up 40% YoY?" | `procurement-optimizer` |
+| "Where does the work spend most of its time waiting?" | `lpbc_process-mapper` |
+| "Is this vendor delivering against the SLA?" | `lpbc_vendor-management` |
+| "Do we have enough people to ship in Q3?" | `lpbc_capacity-planner` |
+| "I need to brief the company on a re-org" | `lpbc_internal-comms` |
+| "Write me a runbook for the incident response process" | `lpbc_knowledge-ops` |
+| "Why is our software spend up 40% YoY?" | `lpbc_procurement-optimizer` |
 
 ## Routing logic (deterministic)
 
@@ -32,12 +34,12 @@ The orchestrator classifies the inquiry by **signals** detected in the prompt. T
 
 | Signal class | Keywords | Sub-skill |
 |---|---|---|
-| **PROCESS** | bottleneck, cycle time, waiting, handoff, BPMN, process map, workflow | `process-mapper` |
-| **VENDOR** | vendor, supplier, SLA, contract, third-party, MSA, SaaS subscription, renewal | `vendor-management` |
-| **CAPACITY** | headcount, capacity, utilization, planning, hiring sequence, FTE | `capacity-planner` |
-| **COMMS** | all-hands, internal newsletter, announcement, change management, FAQ, town hall | `internal-comms` |
-| **KNOWLEDGE** | SOP, runbook, knowledge base, wiki, playbook, documentation, onboarding doc | `knowledge-ops` |
-| **PROCUREMENT** | spend, procurement, purchase, supplier rationalization, software audit, SaaS sprawl | `procurement-optimizer` |
+| **PROCESS** | bottleneck, cycle time, waiting, handoff, BPMN, process map, workflow | `lpbc_process-mapper` |
+| **VENDOR** | vendor, supplier, SLA, contract, third-party, MSA, SaaS subscription, renewal | `lpbc_vendor-management` |
+| **CAPACITY** | headcount, capacity, utilization, planning, hiring sequence, FTE | `lpbc_capacity-planner` |
+| **COMMS** | all-hands, internal newsletter, announcement, change management, FAQ, town hall | `lpbc_internal-comms` |
+| **KNOWLEDGE** | SOP, runbook, knowledge base, wiki, playbook, documentation, onboarding doc | `lpbc_knowledge-ops` |
+| **PROCUREMENT** | spend, procurement, purchase, supplier rationalization, software audit, SaaS sprawl | `lpbc_procurement-optimizer` |
 
 If signals are mixed (e.g., "vendor SLA + spend audit"), run the **highest-confidence sub-skill first**, then chain into the second one in a follow-up forked turn.
 
@@ -47,13 +49,13 @@ If no signal class scores ≥ 2, ask **one** clarifying question naming the two 
 
 ## Workflow (Matt Pocock grill discipline)
 
-Derived from Matt Pocock's `grill-with-docs` pattern: **explore-then-ask, one question per turn with a recommended answer, walk the decision tree depth-first, track dependencies, anchor every challenge in the documented canon** (`references/`).
+Derived from Matt Pocock's `lpbc_grill-with-docs` pattern: **explore-then-ask, one question per turn with a recommended answer, walk the decision tree depth-first, track dependencies, anchor every challenge in the documented canon** (`references/`).
 
 ### Step 1 — Explore before asking
 
 Before any clarifying question, check:
 - Does the user's working directory already contain a process map, vendor catalog, SOP, or org chart we can grep?
-- Does the inquiry already disambiguate the lane (e.g., "vendor SLA review" — that's `vendor-management`, no question needed)?
+- Does the inquiry already disambiguate the lane (e.g., "vendor SLA review" — that's `lpbc_vendor-management`, no question needed)?
 - Is the lane unambiguous from filenames mentioned (`procurement-Q3.csv` → procurement)?
 
 If the codebase resolves the lane, **route silently**. Don't ask.
@@ -124,8 +126,8 @@ Never run a sub-skill until the lane-defining decision is locked.
 
 - **`business-growth/*`** — that's the **external sales motion** (CSM, sales engineering, RevOps). BizOps is **internal**.
 - **`c-level-advisor/coo-advisor`** — that's strategic COO judgment ("should we restructure?"). BizOps is tactical ("here's the process map with bottlenecks").
-- **`engineering/slo-architect`** — that's system reliability with SLO/SLI/error budgets. `process-mapper` is **business process** reliability, not system reliability.
-- **`engineering/llm-wiki`** — that's a **personal** PKM (Karpathy's pattern). `knowledge-ops` is **company-wide** SOP authoring.
+- **`engineering/slo-architect`** — that's system reliability with SLO/SLI/error budgets. `lpbc_process-mapper` is **business process** reliability, not system reliability.
+- **`engineering/llm-wiki`** — that's a **personal** PKM (Karpathy's pattern). `lpbc_knowledge-ops` is **company-wide** SOP authoring.
 
 ## Output artifacts
 

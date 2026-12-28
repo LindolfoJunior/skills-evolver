@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # partnerships-architect
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Purpose
 
 Help Head of Partnerships, Head of BD, and Founder-CEOs answer four questions when a
@@ -35,10 +37,10 @@ does **not** sign the deal. The human, after running this skill, decides.
 
 **Do not use for:**
 - Technical demos and POCs → `business-growth/sales-engineer`
-- Cost-to-serve and ROI math on existing channel → sibling `channel-economics`
+- Cost-to-serve and ROI math on existing channel → sibling `lpbc_channel-economics`
 - Whole-company revenue strategy → `c-level-advisor/cro-advisor`
 - Acquiring a company instead of partnering → `c-level-advisor/ma-playbook`
-- Per-deal discount approval inside a signed partner contract → `deal-desk`
+- Per-deal discount approval inside a signed partner contract → `lpbc_deal-desk`
 
 ## Workflow
 
@@ -113,7 +115,7 @@ cd commercial/skills/partnerships-architect && python3 scripts/partner_tier_clas
   primary relationship. "Partner-influenced" pays at a lower band. Pay attribution
   matters more than slide-deck claims.
 - This skill is for partnership design, not signed-partner deal management — once
-  signed, per-deal commercial review routes to `deal-desk`.
+  signed, per-deal commercial review routes to `lpbc_deal-desk`.
 - Kill criteria are mandatory. A partnership without a written unwind trigger compounds
   the bad-partner problem over years.
 
@@ -200,7 +202,7 @@ canon citation per question. Never bundled. Lock 1-3 before opening 4-6.
 7. **"Is this a partnership, or should this be an acquisition?"**
    Recommended: if the partner has independent moat you cannot replicate AND the
    partnership requires multi-year exclusivity AND the partnership requires equity-like
-   alignment, you're describing an acquisition. Re-route to `ma-playbook`.
+   alignment, you're describing an acquisition. Re-route to `lpbc_ma-playbook`.
    Canon: HP channel post-mortems (Indigo, EDS partial integrations) — partnerships
    structured as acquisitions-without-equity destroy more value than either pure path.
 

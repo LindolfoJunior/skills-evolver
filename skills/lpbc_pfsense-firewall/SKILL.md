@@ -5,6 +5,8 @@ description: Design, audit, troubleshoot, document and safely change pfSense CE 
 
 # pfSense Firewall
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 pfSense is a FreeBSD distribution whose entire runtime state is generated from a
 single XML document. Almost every question about a pfSense box — "why is this
 traffic dropped?", "what breaks if I fail over?", "what do we actually run?" —
@@ -75,7 +77,7 @@ see `references/config-xml.md`. It never prints secrets.
 
 **Migrating to OPNsense?** Use this skill for the inventory and for
 understanding what the pfSense side actually does, then switch to the
-`opnsense-firewall` skill, whose `references/migration-from-pfsense.md` carries
+`lpbc_opnsense-firewall` skill, whose `references/migration-from-pfsense.md` carries
 the mapping tables, order of work, and cutover/rollback plan.
 
 ## Versions matter more than they look

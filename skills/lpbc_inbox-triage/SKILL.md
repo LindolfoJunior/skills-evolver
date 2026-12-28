@@ -11,7 +11,9 @@ metadata:
 
 # Inbox-Triage — Recurring Email Triage
 
-> **Paired with `inbox-setup`.** This skill consumes the 7-file knowledge base that `inbox-setup` writes at `${WORKSPACE}/Email/`. The file contracts MUST match exactly. See [`references/kb_file_contract.md`](references/kb_file_contract.md) — this is the mirror of the setup-side contract, viewed from the read side.
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
+> **Paired with `lpbc_inbox-setup`.** This skill consumes the 7-file knowledge base that `lpbc_inbox-setup` writes at `${WORKSPACE}/Email/`. The file contracts MUST match exactly. See [`references/kb_file_contract.md`](references/kb_file_contract.md) — this is the mirror of the setup-side contract, viewed from the read side.
 
 Run on a recurring schedule (1–3x daily) or on demand. Classify recent emails, research new senders, generate decision recommendations, draft replies (**NEVER SEND**), deliver a clean report, and update the knowledge base with what was learned this run.
 
@@ -45,7 +47,7 @@ Required reads at start (fail-fast if missing):
 **Output:**
 - `${WORKSPACE}/Email/triage-log/<YYYY-MM-DD>-<run-label>.md` — per-run log
 
-If any core required file is missing → **halt**, direct user to run `inbox-setup` first. Use `scripts/kb_reader.py` to perform the read + validation.
+If any core required file is missing → **halt**, direct user to run `lpbc_inbox-setup` first. Use `scripts/kb_reader.py` to perform the read + validation.
 
 ## DRAFTS ONLY — Never Send
 
@@ -57,7 +59,7 @@ The `scripts/draft_safety_validator.py` enforces it post-run. Any send-shaped to
 
 ## Step 0: Grill-Me Intake (Light — 0–2 Optional Override Questions)
 
-Inbox-triage is **light-intake by design** — it runs on a recurring cadence with preferences pre-baked into the knowledge base from `inbox-setup`. The grill-me discipline here is asking ONLY the override questions that matter THIS run.
+Inbox-triage is **light-intake by design** — it runs on a recurring cadence with preferences pre-baked into the knowledge base from `lpbc_inbox-setup`. The grill-me discipline here is asking ONLY the override questions that matter THIS run.
 
 ### Q1 (optional, asked only when on-demand run is outside normal cadence)
 
@@ -266,7 +268,7 @@ Skip Steps 3–6 entirely on empty inbox.
 
 | Situation | Behavior |
 |---|---|
-| KB files missing | Halt; direct user to run `inbox-setup` |
+| KB files missing | Halt; direct user to run `lpbc_inbox-setup` |
 | Email tool unavailable | Halt with clear message about required tool |
 | Web search unavailable for sender research | Skip research step; note senders not researched |
 | Draft creation fails | Skip that draft; note in log; report continues |
@@ -309,4 +311,4 @@ Skip Steps 3–6 entirely on empty inbox.
 
 **Version:** 1.0.0
 **Source spec:** [`megaprompts/07-inbox-triage-megaprompt.md`](../../../../megaprompts/07-inbox-triage-megaprompt.md)
-**Build pattern:** Path B (direct conversion). Paired with `inbox-setup`.
+**Build pattern:** Path B (direct conversion). Paired with `lpbc_inbox-setup`.

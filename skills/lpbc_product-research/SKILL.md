@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # product-research
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Product / user research as an operational discipline: choosing the right method, sizing it honestly, and synthesizing findings into governed insights. The core rule: **method must match the goal**, and **an insight requires recurrence across independent participants** — a single quote is an anecdote.
 
 ## Purpose
@@ -31,7 +33,7 @@ Invoke this skill when:
 - You have raw coded observations and need to synthesize insights without over-claiming.
 - You are setting up or auditing a research repository and need the insight-vs-observation discipline.
 
-**Do NOT use this skill to**: generate personas / journey maps (use `product-team/ux-researcher-designer`), plan a discovery sprint or validate an opportunity (use `product-team/product-discovery`), design or analyze a live product A/B experiment (use `product-team/experiment-designer`), or do market sizing / surveys (use the `market-research` sibling).
+**Do NOT use this skill to**: generate personas / journey maps (use `product-team/ux-researcher-designer`), plan a discovery sprint or validate an opportunity (use `product-team/product-discovery`), design or analyze a live product A/B experiment (use `product-team/experiment-designer`), or do market sizing / surveys (use the `lpbc_market-research` sibling).
 
 ## Workflow
 
@@ -106,7 +108,7 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 | `product-team/ux-researcher-designer` | Personas, journey maps, usability frameworks tied to design output | That produces **artifacts**; this is **method + repository discipline** |
 | `product-team/product-discovery` | Opportunity validation, discovery-sprint planning | That plans **discovery sprints**; this designs and synthesizes the **research** |
 | `product-team/experiment-designer` | Live product A/B hypothesis + sample size | That runs **live experiments**; this runs **qualitative/evaluative research** |
-| `market-research` (sibling) | Market sizing, surveys, segmentation | That studies **the market**; this studies **users** |
+| `lpbc_market-research` (sibling) | Market sizing, surveys, segmentation | That studies **the market**; this studies **users** |
 
 ## Quick examples
 

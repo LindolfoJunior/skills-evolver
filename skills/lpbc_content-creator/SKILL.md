@@ -12,6 +12,8 @@ metadata:
 
 # Content Creator → Redirected
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 > **This skill has been split into two specialist skills.** Use the one that matches your intent:
 
 | You want to... | Use this instead |
@@ -24,7 +26,7 @@ metadata:
 
 ## Why the Change
 
-The original `content-creator` tried to do everything: planning, writing, SEO, social, brand voice. That made it a jack of all trades. The specialist skills do each job better:
+The original `lpbc_content-creator` tried to do everything: planning, writing, SEO, social, brand voice. That made it a jack of all trades. The specialist skills do each job better:
 
 - **content-production** — Full pipeline: research → brief → draft → optimize → publish. Includes all Python tools from the original content-creator.
 - **content-strategy** — Strategic planning: topic clusters, keyword research, content calendars, prioritization frameworks.

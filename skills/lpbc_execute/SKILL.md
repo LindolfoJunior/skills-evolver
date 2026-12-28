@@ -5,6 +5,8 @@ description: "/cs:execute <decision> — Generate a 90-day execution plan with w
 
 # /cs:execute — 90-Day Execution Plan
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:execute <decision-path>`
 
 Turns an approved decision into a 90-day plan with weekly milestones, named DRIs, and a check-in cadence. Where most decisions die: between "we decided" and "what's next Monday?"
@@ -91,7 +93,7 @@ Saved to `~/.claude/execution/YYYY-MM-DD-<slug>.md`:
 
 ## Related
 
-- Skills: [`coo-advisor`](../../../skills/coo-advisor/SKILL.md), [`strategic-alignment`](../../../skills/strategic-alignment/SKILL.md), [`change-management`](../../../skills/change-management/SKILL.md)
+- Skills: [`lpbc_coo-advisor`](../../../skills/lpbc_coo-advisor/SKILL.md), [`lpbc_strategic-alignment`](../../../skills/lpbc_strategic-alignment/SKILL.md), [`lpbc_change-management`](../../../skills/lpbc_change-management/SKILL.md)
 - Agent: [`cs-coo-advisor`](../../agents/cs-coo-advisor.md)
 
 ---

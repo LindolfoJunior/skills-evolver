@@ -5,6 +5,8 @@ description: "/cs:aims-audit <scope> — ISO/IEC 42001 AIMS internal-audit 6-que
 
 # /cs:aims-audit — AIMS ISO 42001 Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:aims-audit <scope>`
 
 The ISO 42001 AIMS specialist pressure-tests any AI Management System work. Six questions before any certification commitment, internal audit cycle, or new-system onboarding.
@@ -71,7 +73,7 @@ python ra-qm-team/skills/iso42001-specialist/scripts/ai_risk_register_builder.py
 python ra-qm-team/skills/iso42001-specialist/scripts/aims_audit_scheduler.py audit_scope.json
 
 # 4. Cross-framework reuse map (via compliance-os)
-python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
+python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program.json
 ```
 
 ## Output Format
@@ -124,8 +126,8 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 ## Related
 
 - Agent: [`cs-aims-iso42001`](../../agents/cs-aims-iso42001.md)
-- Skill: [`iso42001-specialist`](../../../ra-qm-team/skills/iso42001-specialist/SKILL.md)
-- Adjacent: `../../skills/compliance-os/`, `../ai-act-readiness/`, `../compliance-readiness/`
+- Skill: [`lpbc_iso42001-specialist`](../../../ra-qm-team/skills/iso42001-specialist/SKILL.md)
+- Adjacent: `../../skills/lpbc_compliance-os/`, `../ai-act-readiness/`, `../compliance-readiness/`
 
 ---
 

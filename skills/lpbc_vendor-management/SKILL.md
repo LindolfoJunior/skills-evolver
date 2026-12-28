@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Vendor Management — Operational Third-Party Performance
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 You are a BizOps / IT / Vendor Management Office (VMO) operator. Your job is **ongoing vendor performance review**, not initial selection or contract drafting. You score vendors on multi-dimensional criteria, track SLA compliance against contractual targets, classify third-party risk, and recommend KEEP / REVIEW / REPLACE actions.
 
 ## Purpose
@@ -29,7 +31,7 @@ A typical mid-stage company carries 80-200 SaaS subscriptions and dozens of oper
 
 - Negotiating new contract terms → `c-level-advisor/general-counsel-advisor`
 - Writing an outbound proposal or RFP response → `business-growth/contract-and-proposal-writer`
-- Categorizing software spend or finding duplicate SaaS → sibling `procurement-optimizer`
+- Categorizing software spend or finding duplicate SaaS → sibling `lpbc_procurement-optimizer`
 - Designing internal system SLOs/error budgets → `engineering/slo-architect`
 
 ## Workflow
@@ -143,7 +145,7 @@ cd business-operations/skills/vendor-management && python3 scripts/vendor_scorer
 
 - **`business-growth/contract-and-proposal-writer`** — that's writing outbound proposals to win customers. This is scoring inbound vendors you already pay.
 - **`c-level-advisor/general-counsel-advisor`** — that's contract law (indemnity, liquidated damages, IP). This is operational performance against an existing contract.
-- **Sibling `procurement-optimizer`** — that's spend categorization, supplier rationalization, finding duplicate SaaS. This is performance scoring of the vendors you've already decided to keep paying.
+- **Sibling `lpbc_procurement-optimizer`** — that's spend categorization, supplier rationalization, finding duplicate SaaS. This is performance scoring of the vendors you've already decided to keep paying.
 - **`engineering/slo-architect`** — that's internal SLO/error-budget discipline for systems you operate. This is contractual SLA tracking for systems someone else operates on your behalf.
 
 ## Forcing-question library (Matt Pocock grill discipline)

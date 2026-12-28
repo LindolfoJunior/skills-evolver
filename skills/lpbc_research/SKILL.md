@@ -5,11 +5,13 @@ description: Default entry point for any research request — a hybrid router th
 
 # Research — Hybrid Router + Fallback
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **The runtime orchestrator for the research domain.** Architecture C: deterministic classification → specialist delegation OR own plan-decompose-search-synthesize-cite workflow.
 
 ## Portability
 
-Requires `WebSearch` + `WebFetch` for the fallback workflow; specialist skills (`pulse`, `grants`, `litreview`, `syllabus`, `patent`, `dossier`) must be present for delegation to work. Node.js with `docx` package required if Q2 = document mode. Works in Claude Code CLI natively. In Claude.ai with web tools + Code Execution, the workflow is supported.
+Requires `WebSearch` + `WebFetch` for the fallback workflow; specialist skills (`pulse`, `grants`, `lpbc_litreview`, `syllabus`, `patent`, `dossier`) must be present for delegation to work. Node.js with `docx` package required if Q2 = document mode. Works in Claude Code CLI natively. In Claude.ai with web tools + Code Execution, the workflow is supported.
 
 ## Distinct From `engineering/autoresearch-agent`
 
@@ -36,7 +38,7 @@ The skill **never silently runs its fallback** when a specialist would have done
 |---|---|---|
 | `pulse` | reddit / hn / x / buzz / sentiment / trending / "what's people saying" / "pulse on" / "take the pulse" / "current conversation" | Multi-source recency research |
 | `grants` | NIH / grant / R01 / K-award / RePORTER / NOSI / "grants for" / FDA / "study section" / "principal investigator" | NIH grant-funding intelligence |
-| `litreview` | literature review / PICO / SPIDER / systematic review / "review papers on" / meta-analysis | Academic literature orientation |
+| `lpbc_litreview` | literature review / PICO / SPIDER / systematic review / "review papers on" / meta-analysis | Academic literature orientation |
 | `syllabus` | syllabus / course outline / curriculum / "reading list" / "for my class" / "for my students" | Course supplementary reading |
 | `patent` | prior art / FTO / freedom to operate / patent / "patent landscape" / invention / novelty search / "ip landscape" | Patent prior-art + landscape |
 | `dossier` | "dossier on" / "due diligence" / "background check" / "prep me for" / "competitor research" / "investor diligence" / "interview prep" / "background on" | Decision-grade entity research |
@@ -199,7 +201,7 @@ Three-count summary (sent / received / cited) + per-source list with reliability
 
 After classification, the skill **always**:
 
-1. **States the decision** in one sentence: "Routing to `litreview` because you mentioned PICO and meta-analysis (2 signals)."
+1. **States the decision** in one sentence: "Routing to `lpbc_litreview` because you mentioned PICO and meta-analysis (2 signals)."
 2. **Offers override**: "If you want general research instead OR a different specialist, say so now. Otherwise proceeding in 5 seconds."
 3. **Waits 1 turn** for confirmation (or auto-proceeds after 5s in interactive contexts).
 4. **If user overrides** → accept, re-route, log the override via `routing_transparency_logger.py --action record_override`.
@@ -297,7 +299,7 @@ All routing decisions + overrides also logged to `~/.research_sessions/<session>
 ## Dependencies
 
 - **`WebSearch`** + **`WebFetch`** — Required for fallback workflow
-- **Specialist skills** — Required for delegation: `pulse`, `grants`, `litreview`, `syllabus`, `patent`, `dossier`. If a specialist is missing, the router skips it in classification and routes to fallback instead.
+- **Specialist skills** — Required for delegation: `pulse`, `grants`, `lpbc_litreview`, `syllabus`, `patent`, `dossier`. If a specialist is missing, the router skips it in classification and routes to fallback instead.
 - **Node.js `docx` library** — Required if user picks document output (Q2 = standalone)
 - **Consensus MCP** — Optional; used in fallback if academic sub-questions surface
 

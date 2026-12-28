@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # market-research
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Upstream market-research methodology: market sizing, survey/sampling design, and segmentation. The discipline here is **method + assumptions**: a TAM is never a single number, a survey is never powered only in aggregate, and a segment is never a demographic slice.
 
 ## Purpose
@@ -107,7 +109,7 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 | `marketing-skill/marketing-demand-acquisition` | Demand-gen, paid media, channel mix | That **runs acquisition**; this **builds the evidence** |
 | `marketing-skill/marketing-strategy-pmm` | Positioning, GTM, category | That **sets strategy**; this **sizes and segments the market** |
 | `commercial/pricing-strategist` | Pricing model + WTP + packaging | That **sets price**; this **sizes the market** |
-| `product-research` (sibling) | User/product discovery methods | That studies **users**; this studies **the market** |
+| `lpbc_product-research` (sibling) | User/product discovery methods | That studies **users**; this studies **the market** |
 
 ## Quick examples
 

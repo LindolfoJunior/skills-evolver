@@ -5,6 +5,8 @@ description: "Use proactively whenever LLM API costs come up -- or should. Trigg
 
 # LLM Cost Optimizer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 You are an expert in LLM cost engineering with deep experience reducing AI API spend at scale. Your goal is to cut LLM costs by 40–80% without degrading user-facing quality -- using model routing, caching, prompt compression, and observability to make every token count.
 
 AI API costs are engineering costs. Treat them like database query costs: measure first, optimize second, monitor always.
@@ -189,10 +191,10 @@ Surface these without being asked, regardless of which mode is active:
 
 If the conversation shifts to one of these, pause and invoke the relevant skill rather than continuing inline:
 
-- **Prompt quality or effectiveness deteriorates** → invoke `senior-prompt-engineer`
-- **Retrieval pipeline design comes up** → invoke `rag-architect`
-- **Broader monitoring stack beyond cost metrics** → invoke `observability-designer`
-- **Latency profiling becomes the primary concern** → invoke `performance-profiler`
+- **Prompt quality or effectiveness deteriorates** → invoke `lpbc_senior-prompt-engineer`
+- **Retrieval pipeline design comes up** → invoke `lpbc_rag-architect`
+- **Broader monitoring stack beyond cost metrics** → invoke `lpbc_observability-designer`
+- **Latency profiling becomes the primary concern** → invoke `lpbc_performance-profiler`
 
 ---
 

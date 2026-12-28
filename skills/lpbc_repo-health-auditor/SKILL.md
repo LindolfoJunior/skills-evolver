@@ -5,6 +5,8 @@ description: Analyze a Git repository's commit history to find unstable/high-ris
 
 # Repo Health Auditor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Three git-history forensics techniques, all read-only, all operating on the repository's full commit log rather than a single diff or the current working tree:
 
 1. **Hotspot / churn analysis** — which files change the most, and by how much.
@@ -15,9 +17,9 @@ This skill never modifies the repository. It reports what it finds; any remediat
 
 ## When to use this vs. adjacent skills
 
-- **code-reviewer** looks at one diff or PR for correctness defects — bugs, style, security issues in the changed lines. It has no notion of history. Use `repo-health-auditor` instead when the question is about the repository *over time* — which files are chronically unstable, who owns what, whether a secret ever entered history.
-- **incident-response** / **ai-security** handle an active security incident (something bad happened, respond now). `repo-health-auditor`'s secret scan is proactive hygiene — it looks for standing risk before there's an incident, run on a schedule or before a release, not as incident triage. If a scan turns up a live, exploitable credential, that finding can trigger an incident response — but this skill itself stops at "here's what I found," not "here's how we're containing the breach."
-- Use `repo-health-auditor` when the object of study is git history itself: commits, blame, diffs across time. Use it *before* reaching for a linter or static analyzer, not instead of one — hotspot analysis tells you *where* to look harder, it doesn't replace looking.
+- **code-reviewer** looks at one diff or PR for correctness defects — bugs, style, security issues in the changed lines. It has no notion of history. Use `lpbc_repo-health-auditor` instead when the question is about the repository *over time* — which files are chronically unstable, who owns what, whether a secret ever entered history.
+- **incident-response** / **ai-security** handle an active security incident (something bad happened, respond now). `lpbc_repo-health-auditor`'s secret scan is proactive hygiene — it looks for standing risk before there's an incident, run on a schedule or before a release, not as incident triage. If a scan turns up a live, exploitable credential, that finding can trigger an incident response — but this skill itself stops at "here's what I found," not "here's how we're containing the breach."
+- Use `lpbc_repo-health-auditor` when the object of study is git history itself: commits, blame, diffs across time. Use it *before* reaching for a linter or static analyzer, not instead of one — hotspot analysis tells you *where* to look harder, it doesn't replace looking.
 
 ## 1. Hotspot / churn analysis
 
@@ -52,7 +54,7 @@ It walks every added line in every commit's diff — across all branches by defa
 
 ### Why full-history scanning is a different job than diffing a PR
 
-`code-reviewer` (or any single-diff scan) only ever sees the lines that changed in one commit or one PR. Git history does not work that way: every commit is a stored, addressable snapshot, and a later commit that deletes a line does not erase the earlier snapshot — it just adds a new one on top. The secret committed three months ago and "removed" in the next commit is still sitting in the object database, retrievable by anyone with clone access via `git show <old-commit>:<path>`, a checkout of that commit, or literally scrolling `git log -p`. The only way to actually remove it from history is to rewrite the history itself (and every clone that already has the old commits still has the secret regardless). That's why this scan walks the full log rather than just the tip of each branch, and why "we deleted it in a follow-up commit" is not a finding to close out — it's the exact scenario this scan exists to catch.
+`lpbc_code-reviewer` (or any single-diff scan) only ever sees the lines that changed in one commit or one PR. Git history does not work that way: every commit is a stored, addressable snapshot, and a later commit that deletes a line does not erase the earlier snapshot — it just adds a new one on top. The secret committed three months ago and "removed" in the next commit is still sitting in the object database, retrievable by anyone with clone access via `git show <old-commit>:<path>`, a checkout of that commit, or literally scrolling `git log -p`. The only way to actually remove it from history is to rewrite the history itself (and every clone that already has the old commits still has the secret regardless). That's why this scan walks the full log rather than just the tip of each branch, and why "we deleted it in a follow-up commit" is not a finding to close out — it's the exact scenario this scan exists to catch.
 
 ### What to do with a finding — and what not to do
 

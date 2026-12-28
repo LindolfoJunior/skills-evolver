@@ -5,6 +5,8 @@ description: "/cs:gdpr-audit-prep <scope> — GDPR audit 6-question Article-cite
 
 # /cs:gdpr-audit-prep — GDPR DPO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:gdpr-audit-prep <scope>`
 
 The GDPR DPO auditor pressure-tests any privacy compliance work. Six Article-cited questions before any internal audit, breach response, DPA investigation, or acquisition due diligence.
@@ -81,7 +83,7 @@ python ra-qm-team/skills/gdpr-dsgvo-expert/scripts/dpia_generator.py processing_
 python ra-qm-team/skills/gdpr-dsgvo-expert/scripts/data_subject_rights_tracker.py dsar_log.json
 
 # 4. Cross-framework reuse with ISO 27001 + SOC 2 + ISO 42001
-python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
+python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program.json
 ```
 
 ## Output Format
@@ -156,7 +158,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 ## Related
 
 - Agent: [`cs-dpo-gdpr`](../../agents/cs-dpo-gdpr.md)
-- Skill: [`gdpr-dsgvo-expert`](../../../ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md)
+- Skill: [`lpbc_gdpr-dsgvo-expert`](../../../ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md)
 - Playbook: [gdpr_audit_playbook.md](../../../ra-qm-team/skills/gdpr-dsgvo-expert/references/gdpr_audit_playbook.md)
 - Adjacent: `../iso27001-audit-prep/`, `../ai-act-readiness/`, `../soc2-audit-prep/`, `../compliance-readiness/`
 

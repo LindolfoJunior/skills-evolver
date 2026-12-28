@@ -5,6 +5,8 @@ description: "Use when the user asks to design a multi-agent system, pick an orc
 
 # Agent Designer — Multi-Agent System Architecture
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Design, schema-generate, and evaluate multi-agent systems with three deterministic tools. The scripts are the workflow — do not freehand an architecture when the planner can score one from requirements.
 
 ## When to use
@@ -13,7 +15,7 @@ Design, schema-generate, and evaluate multi-agent systems with three determinist
 - Generating provider-ready tool schemas (Anthropic + OpenAI formats) from plain tool descriptions
 - Evaluating execution logs: success rate, latency distribution, cost, bottlenecks
 
-**When NOT to use:** Claude Code Workflow-tool automations → `workflow-builder`; single-agent workflow scaffolds → `agent-workflow-designer`; multi-agent fan-out at runtime → `agenthub`.
+**When NOT to use:** Claude Code Workflow-tool automations → `lpbc_workflow-builder`; single-agent workflow scaffolds → `lpbc_agent-workflow-designer`; multi-agent fan-out at runtime → `agenthub`.
 
 ## Pattern decision table
 

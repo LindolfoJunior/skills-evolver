@@ -5,6 +5,8 @@ description: "/cs:cto-review <plan> — Architecture and scaling interrogation. 
 
 # /cs:cto-review — CTO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:cto-review <plan>`
 
 Pressure-tests architecture and engineering scaling decisions. Six questions to surface the next scaling cliff before you hit it.
@@ -27,13 +29,13 @@ Pressure-tests architecture and engineering scaling decisions. Six questions to 
 ### 2. Tech Debt Inventory
 **What's the top tech debt item, what's it costing per week, and when does it become blocking?**
 ```bash
-python ../../../skills/cto-advisor/scripts/tech_debt_analyzer.py
+python ../../../skills/lpbc_cto-advisor/scripts/tech_debt_analyzer.py
 ```
 
 ### 3. Team Scaling
 **For each open req, what's the ramp time and contribution model?**
 ```bash
-python ../../../skills/cto-advisor/scripts/team_scaling_calculator.py
+python ../../../skills/lpbc_cto-advisor/scripts/team_scaling_calculator.py
 ```
 
 ### 4. Build vs Buy
@@ -109,7 +111,7 @@ python ../../../skills/cto-advisor/scripts/team_scaling_calculator.py
 ## Related
 
 - Agent: [`cs-cto-advisor`](../../../../agents/c-level/cs-cto-advisor.md)
-- Skill: [`cto-advisor`](../../../skills/cto-advisor/SKILL.md)
+- Skill: [`lpbc_cto-advisor`](../../../skills/lpbc_cto-advisor/SKILL.md)
 - SLO: `../../../../engineering/slo-architect/`
 
 ---

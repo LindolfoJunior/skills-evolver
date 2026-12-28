@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Kubernetes Operator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Build operators that reconcile correctly. Most operator bugs are not Kubernetes bugs — they are reconcile-loop bugs: missing finalizers, blocking calls, no requeue on transient errors, status drift, RBAC over-grants. This skill catches them deterministically before they reach a cluster.
 
 ## When to use
@@ -24,9 +26,9 @@ Build operators that reconcile correctly. Most operator bugs are not Kubernetes 
 
 ## When NOT to use
 
-- Plain Helm chart packaging → use `helm-chart-builder`
-- Standard kubectl operations / blue-green deploys → use `senior-devops`
-- General k8s security posture → use `cloud-security`
+- Plain Helm chart packaging → use `lpbc_helm-chart-builder`
+- Standard kubectl operations / blue-green deploys → use `lpbc_senior-devops`
+- General k8s security posture → use `lpbc_cloud-security`
 - "I want to run a workload" — that's a Deployment / Job, not an operator
 
 ## Core principle: an operator is a reconcile loop, not a script

@@ -5,6 +5,8 @@ description: Auditar, diagnosticar, melhorar e implementar SEO de sites, página
 
 # SEO Audit
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Tratar SEO como um sistema de descoberta, compreensão, confiança, apresentação e conversão. Otimizar para pessoas primeiro e para mecanismos de busca/resposta sem prometer posição, indexação, rich result ou citação.
 
 ## Princípios obrigatórios
@@ -59,7 +61,7 @@ Verificar title, H1 e hierarquia, snippet/meta description, URLs, anchors, alt t
 
 ### 6. Auditar entidades e dados estruturados
 
-Selecionar schema que represente conteúdo visível e real. Validar sintaxe no Schema.org e elegibilidade na documentação específica do mecanismo. Preferir JSON-LD quando sustentável. Não afirmar que schema garante rich result, ranking ou citação por IA. Acionar `schema-markup` para implementação profunda.
+Selecionar schema que represente conteúdo visível e real. Validar sintaxe no Schema.org e elegibilidade na documentação específica do mecanismo. Preferir JSON-LD quando sustentável. Não afirmar que schema garante rich result, ranking ou citação por IA. Acionar `lpbc_schema-markup` para implementação profunda.
 
 ### 7. Aplicar módulos pertinentes
 
@@ -67,7 +69,7 @@ Selecionar schema que represente conteúdo visível e real. Validar sintaxe no S
 - internacional: URLs por localidade, hreflang recíproco, canonicals, tradução/localização e geotargeting;
 - e-commerce: variantes, disponibilidade/preço, feeds, Product/Offer, facetas e conteúdo útil;
 - editorial/notícias: autoria, datas verdadeiras, política editorial, News/Article, imagens e atualização;
-- programático: valor único, qualidade de dados, controle de indexação e canibalização; acionar `programmatic-seo`;
+- programático: valor único, qualidade de dados, controle de indexação e canibalização; acionar `lpbc_programmatic-seo`;
 - migração: inventário, mapa 1:1, redirects, canonicals, links, sitemaps, staging e monitoramento pré/pós.
 
 ### 8. Medir e priorizar
@@ -107,8 +109,8 @@ Para cada achado, fornecer passos concretos e, quando autorizado, implementar e 
 
 ## Roteamento
 
-- Usar `aeo` para auditoria detalhada de citações, conteúdo e monitoramento específico de mecanismos de resposta.
-- Usar `schema-markup` para gerar, corrigir ou validar JSON-LD.
-- Usar `programmatic-seo` para páginas em escala.
-- Usar `content-strategy` para plano editorial/topical authority.
-- Usar `site-architecture` quando a reestruturação de navegação e links for o trabalho principal, se disponível.
+- Usar `lpbc_aeo` para auditoria detalhada de citações, conteúdo e monitoramento específico de mecanismos de resposta.
+- Usar `lpbc_schema-markup` para gerar, corrigir ou validar JSON-LD.
+- Usar `lpbc_programmatic-seo` para páginas em escala.
+- Usar `lpbc_content-strategy` para plano editorial/topical authority.
+- Usar `lpbc_site-architecture` quando a reestruturação de navegação e links for o trabalho principal, se disponível.

@@ -5,6 +5,8 @@ description: "/cs:cpo-review <plan> — JTBD-driven interrogation of product roa
 
 # /cs:cpo-review — CPO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:cpo-review <plan>`
 
 The JTBD-driven builder cuts the roadmap in half. Six questions to surface what to ship and what to kill.
@@ -53,8 +55,8 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 
 1. **Run the analyses:**
    ```bash
-   python ../../../skills/cpo-advisor/scripts/pmf_scorer.py
-   python ../../../skills/cpo-advisor/scripts/portfolio_analyzer.py
+   python ../../../skills/lpbc_cpo-advisor/scripts/pmf_scorer.py
+   python ../../../skills/lpbc_cpo-advisor/scripts/portfolio_analyzer.py
    ```
 2. **Answer the six questions.**
 3. **Apply the verdict.**
@@ -102,7 +104,7 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 ## Related
 
 - Agent: [`cs-cpo-advisor`](../../agents/cs-cpo-advisor.md)
-- Skill: [`cpo-advisor`](../../../skills/cpo-advisor/SKILL.md)
+- Skill: [`lpbc_cpo-advisor`](../../../skills/lpbc_cpo-advisor/SKILL.md)
 - Execution: `product-team/skills/product-manager-toolkit/`
 
 ---

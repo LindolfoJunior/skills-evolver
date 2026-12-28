@@ -5,6 +5,8 @@ description: "/cs:iso27001-audit-prep <scope> — ISO 27001 ISMS audit readiness
 
 # /cs:iso27001-audit-prep — ISO 27001 ISMS Audit Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:iso27001-audit-prep <scope>`
 
 The ISO 27001 ISMS auditor pressure-tests any ISMS work. Six sample-driven questions before any internal audit, stage 1 readiness, or surveillance audit.
@@ -86,10 +88,10 @@ A finding is likely if Critical-tier controls (access review, supplier managemen
 python ra-qm-team/skills/isms-audit-expert/scripts/isms_audit_scheduler.py audit_scope.json
 
 # 2. Mock audit for readiness check
-python ../../skills/compliance-os/scripts/audit_simulator.py iso27001_scope.json
+python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py iso27001_scope.json
 
 # 3. Cross-framework reuse (SOC 2 = 75% overlap; ISO 42001 = 60% reuse)
-python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
+python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program.json
 ```
 
 ## Output Format
@@ -147,7 +149,7 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 ## Related
 
 - Agent: [`cs-ciso-iso27001`](../../agents/cs-ciso-iso27001.md)
-- Skill: [`isms-audit-expert`](../../../ra-qm-team/skills/isms-audit-expert/SKILL.md)
+- Skill: [`lpbc_isms-audit-expert`](../../../ra-qm-team/skills/isms-audit-expert/SKILL.md)
 - Playbook: [iso27001_audit_playbook.md](../../../ra-qm-team/skills/isms-audit-expert/references/iso27001_audit_playbook.md)
 - Adjacent: `../soc2-audit-prep/`, `../aims-audit/`, `../gdpr-audit-prep/`, `../compliance-readiness/`
 

@@ -5,9 +5,11 @@ description: "/cs:decide <memo> — Log a decision to two-layer memory via decis
 
 # /cs:decide — Log the Decision
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:decide <memo-path>`
 
-Logs the founder's decision via the `decision-logger` skill. This is the gate where in-session deliberation becomes durable company memory.
+Logs the founder's decision via the `lpbc_decision-logger` skill. This is the gate where in-session deliberation becomes durable company memory.
 
 ## Pipeline Position
 
@@ -18,7 +20,7 @@ Logs the founder's decision via the `decision-logger` skill. This is the gate wh
 
 ## Two-Layer Memory Model
 
-The `decision-logger` skill maintains two layers:
+The `lpbc_decision-logger` skill maintains two layers:
 
 1. **Raw transcripts** — every boardroom session, every advisor's Phase 2 position, every dissent. Stored under `~/.claude/decisions/raw/`. Reference only, never feeds back automatically.
 2. **Approved decisions** — only the founder-signed memos. Stored under `~/.claude/decisions/approved/`. Feeds into future `/cs:office-hours` and `/cs:founder-mode` calls.
@@ -95,7 +97,7 @@ The biggest risk in approved decisions is forgetting why someone disagreed. When
 
 ## Related
 
-- Skill: [`decision-logger`](../../../skills/decision-logger/SKILL.md)
+- Skill: [`lpbc_decision-logger`](../../../skills/lpbc_decision-logger/SKILL.md)
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
 - Bridge: [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
 

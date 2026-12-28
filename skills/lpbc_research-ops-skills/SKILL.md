@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Research Operations — Domain Orchestrator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The Research Operations surface is **how the enterprise plans, funds, scopes, and synthesizes research** across four workstreams: clinical R&D, R&D finance, market research, and product research. This orchestrator forks its context, routes your inquiry to one of four sub-skills, then returns a digest. Heavy intake (protocol drafts, program ledgers, survey exports, interview transcripts) stays in the forked context.
 
 This is the enterprise counterpart to the academic `research/` domain. If your question is about **finding** literature, grants, or patents, use `research/`. If it is about **planning, funding, scoping, or synthesizing** research as an operational discipline, you are in the right place.
@@ -19,33 +21,33 @@ This is the enterprise counterpart to the academic `research/` domain. If your q
 
 | Symptom | Sub-skill |
 |---|---|
-| "We're designing a Phase 2 trial — what's the endpoint and sample size?" | `clinical-research` |
-| "What's our R&D program burn, and is this cost CapEx or OpEx?" | `research-finance` |
-| "What's the TAM for this product, and how do we survey the segment?" | `market-research` |
-| "How many users do we interview, and how do we synthesize the findings?" | `product-research` |
+| "We're designing a Phase 2 trial — what's the endpoint and sample size?" | `lpbc_clinical-research` |
+| "What's our R&D program burn, and is this cost CapEx or OpEx?" | `lpbc_research-finance` |
+| "What's the TAM for this product, and how do we survey the segment?" | `lpbc_market-research` |
+| "How many users do we interview, and how do we synthesize the findings?" | `lpbc_product-research` |
 
 ## Routing logic (deterministic)
 
-Same two-signal threshold pattern as `commercial-skills`. Single-signal → clarifying question. Mixed signals → highest-confidence first, chain second in a follow-up turn. Never silently chain.
+Same two-signal threshold pattern as `lpbc_commercial-skills`. Single-signal → clarifying question. Mixed signals → highest-confidence first, chain second in a follow-up turn. Never silently chain.
 
 ### Signal table
 
 | Signal class | Keywords | Sub-skill |
 |---|---|---|
-| **CLINICAL** | clinical trial, study design, protocol, endpoint, sample size, power, phase 1/2/3, biostatistics, eligibility, feasibility, estimand | `clinical-research` |
-| **RD_FINANCE** | R&D budget, program budget, burn, runway, F&A, indirect rate, overhead, capitalize vs expense, R&D capex, portfolio ROI, rNPV | `research-finance` |
-| **MARKET** | TAM, SAM, SOM, market sizing, survey design, sampling, margin of error, segmentation, competitive intelligence, market research | `market-research` |
-| **PRODUCT** | user interview, JTBD, usability test, concept test, prototype test, discovery research, research repository, insight synthesis, saturation | `product-research` |
+| **CLINICAL** | clinical trial, study design, protocol, endpoint, sample size, power, phase 1/2/3, biostatistics, eligibility, feasibility, estimand | `lpbc_clinical-research` |
+| **RD_FINANCE** | R&D budget, program budget, burn, runway, F&A, indirect rate, overhead, capitalize vs expense, R&D capex, portfolio ROI, rNPV | `lpbc_research-finance` |
+| **MARKET** | TAM, SAM, SOM, market sizing, survey design, sampling, margin of error, segmentation, competitive intelligence, market research | `lpbc_market-research` |
+| **PRODUCT** | user interview, JTBD, usability test, concept test, prototype test, discovery research, research repository, insight synthesis, saturation | `lpbc_product-research` |
 
 ## Workflow (Matt Pocock grill discipline)
 
-Derived from Matt Pocock's `grill-with-docs` pattern: **explore-then-ask, one question per turn with a recommended answer, walk the decision tree depth-first, track dependencies, anchor every challenge in the research canon** (`references/` of each sub-skill).
+Derived from Matt Pocock's `lpbc_grill-with-docs` pattern: **explore-then-ask, one question per turn with a recommended answer, walk the decision tree depth-first, track dependencies, anchor every challenge in the research canon** (`references/` of each sub-skill).
 
 ### Step 1 — Explore before asking
 
 Check the user's working directory first:
 - Is there a protocol draft, program ledger, TAM model, or interview guide already in the workspace?
-- Does the inquiry already disambiguate the lane (e.g., "what sample size for a two-arm trial" — that's `clinical-research`, no question needed)?
+- Does the inquiry already disambiguate the lane (e.g., "what sample size for a two-arm trial" — that's `lpbc_clinical-research`, no question needed)?
 - Is there an artifact filename that resolves the lane (`protocol.json` → clinical; `program-budget.json` → finance; `tam-model.json` → market; `interview-guide.md` → product)?
 
 If the workspace resolves the lane, **route silently**.

@@ -5,6 +5,8 @@ description: "/cs:cmo-review <plan> — Narrative-first interrogation of positio
 
 # /cs:cmo-review — CMO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:cmo-review <plan>`
 
 The narrative-first strategist pressure-tests positioning before debating tactics.
@@ -51,8 +53,8 @@ The narrative-first strategist pressure-tests positioning before debating tactic
 
 1. **Run the models:**
    ```bash
-   python ../../../skills/cmo-advisor/scripts/marketing_budget_modeler.py
-   python ../../../skills/cmo-advisor/scripts/growth_model_simulator.py
+   python ../../../skills/lpbc_cmo-advisor/scripts/marketing_budget_modeler.py
+   python ../../../skills/lpbc_cmo-advisor/scripts/growth_model_simulator.py
    ```
 2. **Answer the six questions** in writing.
 3. **Apply the verdict:**
@@ -93,7 +95,7 @@ One-sentence statement: <here>
 ## Related
 
 - Agent: [`cs-cmo-advisor`](../../agents/cs-cmo-advisor.md)
-- Skill: [`cmo-advisor`](../../../skills/cmo-advisor/SKILL.md)
+- Skill: [`lpbc_cmo-advisor`](../../../skills/lpbc_cmo-advisor/SKILL.md)
 - Execution domain: `../../../../marketing-skill/`
 
 ---

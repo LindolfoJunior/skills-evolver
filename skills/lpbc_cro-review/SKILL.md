@@ -5,6 +5,8 @@ description: "/cs:cro-review <plan> — Pipeline-paranoid interrogation of reven
 
 # /cs:cro-review — CRO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:cro-review <plan>`
 
 The pipeline-paranoid operator pressure-tests revenue assumptions. Six questions that surface next-quarter pain this quarter.
@@ -52,8 +54,8 @@ The pipeline-paranoid operator pressure-tests revenue assumptions. Six questions
 ## Workflow
 
 ```bash
-python ../../../skills/cro-advisor/scripts/revenue_forecast_model.py
-python ../../../skills/cro-advisor/scripts/churn_analyzer.py
+python ../../../skills/lpbc_cro-advisor/scripts/revenue_forecast_model.py
+python ../../../skills/lpbc_cro-advisor/scripts/churn_analyzer.py
 ```
 
 ## Output Format
@@ -102,7 +104,7 @@ python ../../../skills/cro-advisor/scripts/churn_analyzer.py
 ## Related
 
 - Agent: [`cs-cro-advisor`](../../agents/cs-cro-advisor.md)
-- Skill: [`cro-advisor`](../../../skills/cro-advisor/SKILL.md)
+- Skill: [`lpbc_cro-advisor`](../../../skills/lpbc_cro-advisor/SKILL.md)
 - Execution: `../../../../business-growth/`
 
 ---

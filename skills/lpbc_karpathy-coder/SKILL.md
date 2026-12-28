@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Karpathy Coder — Active Coding Discipline
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Derived from [Andrej Karpathy's observations](https://x.com/karpathy/status/2015883857489522876) on LLM coding pitfalls. This is **not just guidelines** — it ships Python tools that detect violations, a review agent, a slash command, and a pre-commit hook.
 
 > "The models make wrong assumptions on your behalf and just run along with them without checking. They don't manage their confusion, don't seek clarifications, don't surface inconsistencies, don't present tradeoffs, don't push back when they should."
@@ -126,6 +128,6 @@ Installs via plugin for Claude Code. For other tools, copy the principles into y
 
 ## Related skills (chains via `context: fork`)
 
-- **`self-eval`** — honest quality scoring after completing work
-- **`code-reviewer`** — broader code review; karpathy-coder focuses on the 4 LLM-specific pitfalls
-- **`llm-wiki`** — compound knowledge; karpathy-coder ensures you don't overcomplicate while building it
+- **`lpbc_self-eval`** — honest quality scoring after completing work
+- **`lpbc_code-reviewer`** — broader code review; karpathy-coder focuses on the 4 LLM-specific pitfalls
+- **`lpbc_llm-wiki`** — compound knowledge; karpathy-coder ensures you don't overcomplicate while building it

@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # md-slides — Markdown deck → single-file HTML presentation
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The slide-deck converter. Reads a markdown deck (HR or H1 boundaries, optional presenter notes), emits a single-file HTML presentation that runs in any browser with keyboard navigation, presenter mode, and print-to-PDF.
 
 Three stdlib tools pipeline together:
@@ -25,12 +27,12 @@ slide_splitter.py  →  presenter_notes_parser.py  →  deck_html_renderer.py
 
 | Symptom | Action |
 |---|---|
-| `markdown-html-orchestrator` routes input as SLIDES | Invoke this skill |
+| `lpbc_markdown-html-orchestrator` routes input as SLIDES | Invoke this skill |
 | User runs `/cs:md-slides <path>.md` directly | Invoke this skill |
 | Input has 3+ `---` HR lines OR 5+ H1 headings with short bodies | Invoke this skill |
-| Input is a long-form spec | Route to `md-document` instead |
-| Input is a code review | Route to `md-review` instead |
-| Input has no clear slide boundaries | Refuse, route to `md-document` |
+| Input is a long-form spec | Route to `lpbc_md-document` instead |
+| Input is a code review | Route to `lpbc_md-review` instead |
+| Input has no clear slide boundaries | Refuse, route to `lpbc_md-document` |
 | Input would produce 1 slide | Refuse (it's a poster) |
 
 ## Pipeline
@@ -83,8 +85,8 @@ python3 markdown-html/skills/md-slides/scripts/deck_html_renderer.py \
 
 ## Distinct from
 
-- **`md-document`** — that's one continuous document. This is N discrete slides.
-- **`md-review`** — that renders diff hunks + annotations. This renders prose slides.
+- **`lpbc_md-document`** — that's one continuous document. This is N discrete slides.
+- **`lpbc_md-review`** — that renders diff hunks + annotations. This renders prose slides.
 - **`marketing/landing/`** — that's a landing page, not a deck.
 - **Keynote / PowerPoint** — those are graphic-design tools. This is for markdown-authored decks projected from a browser.
 

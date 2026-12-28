@@ -18,6 +18,8 @@ agents:
 
 # Business & Growth Skills — Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This plugin bundles **4 skills** (this router is the 5th folder under `business-growth/skills/`). Each skill is self-contained.
 
 ## Routing table
@@ -26,10 +28,10 @@ Match the request, then load `business-growth/skills/<skill>/SKILL.md`. If multi
 
 | Request signals | Skill | Path |
 |---|---|---|
-| Customer health scores, churn risk, expansion plays | customer-success-manager | `skills/customer-success-manager/` |
-| RFP/RFI coverage, competitive positioning, PoC plans | sales-engineer | `skills/sales-engineer/` |
-| Pipeline coverage, forecast accuracy (MAPE), GTM efficiency | revenue-operations | `skills/revenue-operations/` |
-| Proposals, contracts, statements of work, DPAs | contract-and-proposal-writer | `skills/contract-and-proposal-writer/` |
+| Customer health scores, churn risk, expansion plays | customer-success-manager | `skills/lpbc_customer-success-manager/` |
+| RFP/RFI coverage, competitive positioning, PoC plans | sales-engineer | `skills/lpbc_sales-engineer/` |
+| Pipeline coverage, forecast accuracy (MAPE), GTM efficiency | revenue-operations | `skills/lpbc_revenue-operations/` |
+| Proposals, contracts, statements of work, DPAs | contract-and-proposal-writer | `skills/lpbc_contract-and-proposal-writer/` |
 
 ## Quick start
 

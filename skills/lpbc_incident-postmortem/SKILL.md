@@ -5,7 +5,9 @@ description: Write a blameless postmortem / RCA document for a technical inciden
 
 # Incident Postmortem
 
-Write the post-incident RCA document once an incident is operationally closed (eradication and recovery complete — see `incident-response` for everything before this point). Core philosophy: **blameless** — the document exists to improve systems and processes, not to assign blame to a person.
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
+Write the post-incident RCA document once an incident is operationally closed (eradication and recovery complete — see `lpbc_incident-response` for everything before this point). Core philosophy: **blameless** — the document exists to improve systems and processes, not to assign blame to a person.
 
 ## Workflow
 

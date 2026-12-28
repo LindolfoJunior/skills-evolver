@@ -5,6 +5,8 @@ description: "/cs:onboard — Founder interview that populates ~/.claude/company
 
 # /cs:onboard — Founder Interview
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:onboard`
 
 The first command to run when adopting c-level-agents. A structured founder interview that produces `~/.claude/company-context.md` — the file every cs-* advisor reads before responding. Without this, the advisors are guessing.
@@ -40,7 +42,7 @@ The first command to run when adopting c-level-agents. A structured founder inte
 
 ## Output Format
 
-**Canonical schema:** `~/.claude/company-context.md` is owned by the [`cs-onboard`](../../../skills/cs-onboard/SKILL.md) skill and follows its 7-dimension schema (`../../../skills/cs-onboard/templates/company-context-template.md`): Company Identity, Stage & Scale, Founder Profile, Team & Culture, Market & Competition, Current Challenges, Goals & Ambition. The 12 questions above are a faster structured intake that populates that same file — Identity/Business/Financial → Stage & Scale, Team → Team & Culture, Quarter priorities/risks → Current Challenges + Goals & Ambition. Write `[not captured]` for dimensions the quick intake doesn't reach (Founder Profile, Market & Competition); run the full `cs-onboard` interview to fill them. Never create a second context file or a divergent layout.
+**Canonical schema:** `~/.claude/company-context.md` is owned by the [`lpbc_cs-onboard`](../../../skills/lpbc_cs-onboard/SKILL.md) skill and follows its 7-dimension schema (`../../../skills/lpbc_cs-onboard/templates/company-context-template.md`): Company Identity, Stage & Scale, Founder Profile, Team & Culture, Market & Competition, Current Challenges, Goals & Ambition. The 12 questions above are a faster structured intake that populates that same file — Identity/Business/Financial → Stage & Scale, Team → Team & Culture, Quarter priorities/risks → Current Challenges + Goals & Ambition. Write `[not captured]` for dimensions the quick intake doesn't reach (Founder Profile, Market & Competition); run the full `lpbc_cs-onboard` interview to fill them. Never create a second context file or a divergent layout.
 
 The intake summary captured by the 12 questions:
 
@@ -117,8 +119,8 @@ By default, `~/.claude/company-context.md` is local to the founder's machine. To
 
 ## Related
 
-- Skill: [`cs-onboard`](../../../skills/cs-onboard/SKILL.md) — the underlying interview protocol
-- Skill: [`context-engine`](../../../skills/context-engine/SKILL.md) — reads this file
+- Skill: [`lpbc_cs-onboard`](../../../skills/lpbc_cs-onboard/SKILL.md) — the underlying interview protocol
+- Skill: [`context-engine`](../../../skills/lpbc_context-engine/SKILL.md) — reads this file
 - Reference: [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
 
 ---

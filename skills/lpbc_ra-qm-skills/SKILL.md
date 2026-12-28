@@ -20,6 +20,8 @@ agents:
 
 # Regulatory Affairs & Quality Management Skills — Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This plugin bundles **15 compliance skills** for HealthTech/MedTech organizations (this router is the 16th folder under `ra-qm-team/skills/`). Each skill is self-contained.
 
 ## Routing table
@@ -28,21 +30,21 @@ Match the request, then load `ra-qm-team/skills/<skill>/SKILL.md`. If multiple r
 
 | Request signals | Skill | Path |
 |---|---|---|
-| Regulatory strategy, pathway selection, submissions planning | regulatory-affairs-head | `skills/regulatory-affairs-head/` |
-| Management review, quality KPIs, QMR governance | quality-manager-qmr | `skills/quality-manager-qmr/` |
-| ISO 13485 QMS implementation, process control | quality-manager-qms-iso13485 | `skills/quality-manager-qms-iso13485/` |
-| ISO 14971 risk analysis, FMEA, risk files | risk-management-specialist | `skills/risk-management-specialist/` |
-| Root cause analysis, corrective/preventive actions | capa-officer | `skills/capa-officer/` |
-| Document control, 21 CFR Part 11, DHF/DMR/DHR | quality-documentation-manager | `skills/quality-documentation-manager/` |
-| ISO 13485 internal audits, NC classification | qms-audit-expert | `skills/qms-audit-expert/` |
-| ISO 27001 audit planning and execution | isms-audit-expert | `skills/isms-audit-expert/` |
-| ISMS design, security risk assessment | information-security-manager-iso27001 | `skills/information-security-manager-iso27001/` |
-| EU MDR classification, technical files, PSUR | mdr-745-specialist | `skills/mdr-745-specialist/` |
-| FDA 510(k)/PMA/De Novo, QMSR | fda-consultant-specialist | `skills/fda-consultant-specialist/` |
-| GDPR/DSGVO, DPIA, data subject rights | gdpr-dsgvo-expert | `skills/gdpr-dsgvo-expert/` |
-| EU AI Act risk classification, obligations | eu-ai-act-specialist | `skills/eu-ai-act-specialist/` |
-| ISO/IEC 42001 AI management system | iso42001-specialist | `skills/iso42001-specialist/` |
-| SOC 2 Type I/II readiness, trust criteria | soc2-compliance | `skills/soc2-compliance/` |
+| Regulatory strategy, pathway selection, submissions planning | regulatory-affairs-head | `skills/lpbc_regulatory-affairs-head/` |
+| Management review, quality KPIs, QMR governance | quality-manager-qmr | `skills/lpbc_quality-manager-qmr/` |
+| ISO 13485 QMS implementation, process control | quality-manager-qms-iso13485 | `skills/lpbc_quality-manager-qms-iso13485/` |
+| ISO 14971 risk analysis, FMEA, risk files | risk-management-specialist | `skills/lpbc_risk-management-specialist/` |
+| Root cause analysis, corrective/preventive actions | capa-officer | `skills/lpbc_capa-officer/` |
+| Document control, 21 CFR Part 11, DHF/DMR/DHR | quality-documentation-manager | `skills/lpbc_quality-documentation-manager/` |
+| ISO 13485 internal audits, NC classification | qms-audit-expert | `skills/lpbc_qms-audit-expert/` |
+| ISO 27001 audit planning and execution | isms-audit-expert | `skills/lpbc_isms-audit-expert/` |
+| ISMS design, security risk assessment | information-security-manager-iso27001 | `skills/lpbc_information-security-manager-iso27001/` |
+| EU MDR classification, technical files, PSUR | mdr-745-specialist | `skills/lpbc_mdr-745-specialist/` |
+| FDA 510(k)/PMA/De Novo, QMSR | fda-consultant-specialist | `skills/lpbc_fda-consultant-specialist/` |
+| GDPR/DSGVO, DPIA, data subject rights | gdpr-dsgvo-expert | `skills/lpbc_gdpr-dsgvo-expert/` |
+| EU AI Act risk classification, obligations | eu-ai-act-specialist | `skills/lpbc_eu-ai-act-specialist/` |
+| ISO/IEC 42001 AI management system | iso42001-specialist | `skills/lpbc_iso42001-specialist/` |
+| SOC 2 Type I/II readiness, trust criteria | soc2-compliance | `skills/lpbc_soc2-compliance/` |
 
 ## Quick start
 

@@ -5,6 +5,8 @@ description: "/cs:cross-eval <memo> — Multi-model consensus on a board memo or
 
 # /cs:cross-eval — Multi-Model Consensus
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:cross-eval <memo-or-brief>`
 
 Runs the same memo through multiple model providers and reconciles divergences. Use for **high-stakes, irreversible decisions** where single-model bias is too costly: M&A, major fundraises, layoffs, strategic pivots, regulatory commitments.
@@ -107,7 +109,7 @@ This is weaker than true multi-model. Treat the result as suggestive, not conclu
 
 ## Related
 
-- Skills: [`board-meeting`](../../../skills/board-meeting/SKILL.md), [`executive-mentor`](../../../executive-mentor/)
+- Skills: [`lpbc_board-meeting`](../../../skills/lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../../../executive-mentor/)
 - Inspiration: gstack's `/codex` cross-review pattern (adapted to business memos)
 
 ---

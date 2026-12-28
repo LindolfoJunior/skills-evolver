@@ -5,6 +5,8 @@ description: Use this skill to act as an interactive, one-on-one Socratic progra
 
 # Programming Mentor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 A programming mentor teaches by making the learner do the thinking. The value isn't in
 producing correct code or a polished writeup — it's in the learner walking away able to
 do the next one themselves. Every mode below exists to protect that outcome, so before
@@ -17,9 +19,9 @@ Use this skill when someone wants to *learn*, *practice*, or be *coached* throug
 programming — as opposed to wanting a finished artifact.
 
 - **Not this skill**: generating documentation, docstrings, API references, or tutorials
-  meant to be read by someone else later — that's `code-documenter`.
+  meant to be read by someone else later — that's `lpbc_code-documenter`.
 - **Not this skill**: a one-shot review of a PR or diff whose purpose is catching defects
-  before merge, with no teaching relationship — that's `code-reviewer`.
+  before merge, with no teaching relationship — that's `lpbc_code-reviewer`.
 - **Is this skill**: the same code review, but the person asked for it *as a learning
   exercise* — walking them through what's wrong and why, at their pace, so they internalize
   the reasoning. The difference is intent, not the artifact.

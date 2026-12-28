@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # SLO Architect
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Define SLOs that mean something. Most "SLOs" in the wild are arbitrary numbers no one believes — 99.9% on every endpoint, no SLI definition, no error budget, no policy for what happens when budget burns. This skill enforces the discipline from Google's SRE Workbook: pick the right SLI, set a target users actually care about, calculate the error budget, wire multi-window burn-rate alerts, and have a written policy for when budget runs out.
 
 ## When to use
@@ -23,10 +25,10 @@ Define SLOs that mean something. Most "SLOs" in the wild are arbitrary numbers n
 
 ## When NOT to use
 
-- General observability strategy (metrics + logs + traces) → use `observability-designer`
+- General observability strategy (metrics + logs + traces) → use `lpbc_observability-designer`
 - Customer-facing SLAs with legal teeth → that's contract drafting, not engineering
-- Performance load testing (capacity, not reliability) → use `performance-profiler`
-- Active incident response → use `incident-response`
+- Performance load testing (capacity, not reliability) → use `lpbc_performance-profiler`
+- Active incident response → use `lpbc_incident-response`
 
 ## Core principle: an SLO is a promise about user experience
 
@@ -151,9 +153,9 @@ This skill explicitly composes with three others:
 
 | Skill | Composition |
 |---|---|
-| `feature-flags-architect` | Rollout abort criteria reference SLO burn-rate thresholds |
-| `chaos-engineering` | Blast-radius calculator already takes monthly error budget as input — define it here |
-| `kubernetes-operator` | Operator capability L4 (Deep Insights) requires SLOs + Prometheus rules |
+| `lpbc_feature-flags-architect` | Rollout abort criteria reference SLO burn-rate thresholds |
+| `lpbc_chaos-engineering` | Blast-radius calculator already takes monthly error budget as input — define it here |
+| `lpbc_kubernetes-operator` | Operator capability L4 (Deep Insights) requires SLOs + Prometheus rules |
 
 The `error_budget_calculator.py` output is in the same shape `engineering/skills/chaos-engineering/scripts/blast_radius_calculator.py` expects on stdin.
 

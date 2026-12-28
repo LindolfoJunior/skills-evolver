@@ -18,14 +18,16 @@ agents:
 
 # Finance Skills — Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This plugin bundles **2 finance skills** (this router is the 3rd folder under `finance/skills/`). Each skill is self-contained.
 
 ## Routing table
 
 | Request signals | Skill | Path |
 |---|---|---|
-| Ratio analysis, DCF valuation, budget variance, driver-based forecasts | financial-analyst | `skills/financial-analyst/` |
-| ARR/MRR, churn, CAC/LTV, NRR, quick ratio, SaaS benchmarks | saas-metrics-coach | `skills/saas-metrics-coach/` |
+| Ratio analysis, DCF valuation, budget variance, driver-based forecasts | financial-analyst | `skills/lpbc_financial-analyst/` |
+| ARR/MRR, churn, CAC/LTV, NRR, quick ratio, SaaS benchmarks | saas-metrics-coach | `skills/lpbc_saas-metrics-coach/` |
 
 If both match (e.g., "value my SaaS company"), ask whether the user wants statement-level analysis (financial-analyst) or SaaS operating metrics (saas-metrics-coach).
 

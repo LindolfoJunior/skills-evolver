@@ -11,6 +11,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Chaos Engineering
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Design experiments that surface real weaknesses in production systems — without becoming outages. Most "chaos engineering" attempts skip steady-state measurement, define no abort criteria, and have no blast-radius bound. This skill enforces the discipline that makes chaos experiments safe and useful.
 
 ## When to use
@@ -24,8 +26,8 @@ Design experiments that surface real weaknesses in production systems — withou
 
 ## When NOT to use
 
-- General incident response (use `incident-response`)
-- Threat hunting / red-team (use `red-team`, `threat-detection`)
+- General incident response (use `lpbc_incident-response`)
+- Threat hunting / red-team (use `lpbc_red-team`, `lpbc_threat-detection`)
 - Performance load testing (different goal — chaos is about failure modes, not capacity)
 - Production debugging (chaos discovers weaknesses preemptively, not after-the-fact)
 
@@ -188,9 +190,9 @@ This skill explicitly composes with two others in this library:
 
 | Skill | Composition |
 |---|---|
-| `feature-flags-architect` | Kill switches defined there are the abort triggers here |
-| `kubernetes-operator` | Operators are common chaos targets (test reconcile under fault) |
-| `incident-response` | Chaos experiments that escalate become incidents |
+| `lpbc_feature-flags-architect` | Kill switches defined there are the abort triggers here |
+| `lpbc_kubernetes-operator` | Operators are common chaos targets (test reconcile under fault) |
+| `lpbc_incident-response` | Chaos experiments that escalate become incidents |
 
 ## Anti-patterns
 

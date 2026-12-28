@@ -11,9 +11,11 @@ metadata:
 
 # Inbox-Setup — Email Triage Onboarding
 
-> **Paired with `inbox-triage`.** This skill writes the 7-file knowledge base at `${WORKSPACE}/Email/` that `inbox-triage` reads on every run. The file contracts (names, sections, fields) MUST match between the two skills exactly. See [`references/kb_file_contract.md`](references/kb_file_contract.md).
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
-Run once (or re-run when business/priorities change). Interview the user about their email patterns, business context, reply style, and priorities. Generate the structured knowledge base in `${WORKSPACE}/Email/` that captures everything `inbox-triage` needs to process the inbox effectively.
+> **Paired with `lpbc_inbox-triage`.** This skill writes the 7-file knowledge base at `${WORKSPACE}/Email/` that `lpbc_inbox-triage` reads on every run. The file contracts (names, sections, fields) MUST match between the two skills exactly. See [`references/kb_file_contract.md`](references/kb_file_contract.md).
+
+Run once (or re-run when business/priorities change). Interview the user about their email patterns, business context, reply style, and priorities. Generate the structured knowledge base in `${WORKSPACE}/Email/` that captures everything `lpbc_inbox-triage` needs to process the inbox effectively.
 
 ## Invocation Triggers
 
@@ -53,7 +55,7 @@ Exactly these files at `${WORKSPACE}/Email/`:
 | `tracker.md` | Active follow-ups, overdue items, deadlines | **Yes** (starts mostly empty) |
 | `triage-log/` | Directory for per-run logs | **Yes** (created empty) |
 
-The contract is identical to what `inbox-triage` expects — see [`references/kb_file_contract.md`](references/kb_file_contract.md) for the full spec.
+The contract is identical to what `lpbc_inbox-triage` expects — see [`references/kb_file_contract.md`](references/kb_file_contract.md) for the full spec.
 
 ## Stop Condition (Full Interview)
 
@@ -226,4 +228,4 @@ Re-running on an existing setup:
 
 **Version:** 1.0.0
 **Source spec:** [`megaprompts/06-inbox-setup-megaprompt.md`](../../../../megaprompts/06-inbox-setup-megaprompt.md)
-**Build pattern:** Path B (direct conversion). Paired with `inbox-triage`.
+**Build pattern:** Path B (direct conversion). Paired with `lpbc_inbox-triage`.

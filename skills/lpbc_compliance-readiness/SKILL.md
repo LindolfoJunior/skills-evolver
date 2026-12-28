@@ -5,6 +5,8 @@ description: "/cs:compliance-readiness <program> — Multi-framework compliance 
 
 # /cs:compliance-readiness — Compliance Officer Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:compliance-readiness <program>`
 
 The multi-framework compliance officer pressure-tests any compliance program. Six questions before any new-framework commitment, audit cycle planning, or certification readiness sign-off.
@@ -62,16 +64,16 @@ The multi-framework compliance officer pressure-tests any compliance program. Si
 
 ```bash
 # 1. Framework selection
-python ../../skills/compliance-os/scripts/framework_selector.py profile.json
+python ../../skills/lpbc_compliance-os/scripts/framework_selector.py profile.json
 
 # 2. Cross-framework overlap
-python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
+python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program.json
 
 # 3. Evidence pool consolidation
-python ../../skills/compliance-os/scripts/evidence_pool_generator.py program.json
+python ../../skills/lpbc_compliance-os/scripts/evidence_pool_generator.py program.json
 
 # 4. Mock audit (per framework)
-python ../../skills/compliance-os/scripts/audit_simulator.py scope.json
+python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py scope.json
 ```
 
 ## Output Format

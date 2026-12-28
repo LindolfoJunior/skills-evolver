@@ -19,6 +19,8 @@ agents:
 
 # Project Management Skills — Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This plugin bundles **8 PM skills** (this router is the 9th folder under `project-management/skills/`). Each skill is self-contained. The bundled `.mcp.json` wires the Atlassian Remote MCP (`https://mcp.atlassian.com/v1/sse`, OAuth handled by Claude Code).
 
 ## Routing table
@@ -27,14 +29,14 @@ Match the request, then load `project-management/skills/<skill>/SKILL.md`. If mu
 
 | Request signals | Skill | Path |
 |---|---|---|
-| Project health, risk EMV, three-point estimates | senior-pm | `skills/senior-pm/` |
-| Sprint velocity, retro analysis, ceremony health | scrum-master | `skills/scrum-master/` |
-| JQL queries, Jira workflows, boards | jira-expert | `skills/jira-expert/` |
-| Confluence spaces, page structure, content audits | confluence-expert | `skills/confluence-expert/` |
-| User/permission/scheme administration | atlassian-admin | `skills/atlassian-admin/` |
-| Reusable Confluence/Jira templates | atlassian-templates | `skills/atlassian-templates/` |
-| Meeting transcripts, talk-time, action items | meeting-analyzer | `skills/meeting-analyzer/` |
-| Status updates, 3P updates, stakeholder comms | team-communications | `skills/team-communications/` |
+| Project health, risk EMV, three-point estimates | senior-pm | `skills/lpbc_senior-pm/` |
+| Sprint velocity, retro analysis, ceremony health | scrum-master | `skills/lpbc_scrum-master/` |
+| JQL queries, Jira workflows, boards | jira-expert | `skills/lpbc_jira-expert/` |
+| Confluence spaces, page structure, content audits | confluence-expert | `skills/lpbc_confluence-expert/` |
+| User/permission/scheme administration | atlassian-admin | `skills/lpbc_atlassian-admin/` |
+| Reusable Confluence/Jira templates | atlassian-templates | `skills/lpbc_atlassian-templates/` |
+| Meeting transcripts, talk-time, action items | meeting-analyzer | `skills/lpbc_meeting-analyzer/` |
+| Status updates, 3P updates, stakeholder comms | team-communications | `skills/lpbc_team-communications/` |
 
 ## Quick start
 

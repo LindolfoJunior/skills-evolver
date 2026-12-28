@@ -11,6 +11,8 @@ metadata:
 
 # AgentHub — Multi-Agent Collaboration
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Spawn N parallel AI agents that compete on the same task. Each agent works in an isolated git worktree. The coordinator evaluates results and merges the winner.
 
 ## Slash Commands
@@ -234,7 +236,7 @@ The coordinator should act when:
 
 ```bash
 # Copy to your Claude Code skills directory
-cp -r engineering/agenthub ~/.claude/skills/agenthub
+cp -r engineering/agenthub ~/.claude/skills/lpbc_agenthub
 
 # Or install via ClawHub
 clawhub install agenthub

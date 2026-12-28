@@ -5,6 +5,8 @@ description: "/cs:soc2-audit-prep <scope> — SOC 2 Type II readiness 6-question
 
 # /cs:soc2-audit-prep — SOC 2 Type II Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:soc2-audit-prep <scope>`
 
 The SOC 2 Type II auditor pressure-tests any SOC 2 work. Six observation-period-disciplined questions before any Type II cycle.
@@ -77,7 +79,7 @@ python ra-qm-team/skills/soc2-compliance/scripts/control_matrix_builder.py progr
 python ra-qm-team/skills/soc2-compliance/scripts/evidence_tracker.py evidence_log.json
 
 # 4. Mock audit (pre-field-test month 10)
-python ../../skills/compliance-os/scripts/audit_simulator.py soc2_scope.json
+python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py soc2_scope.json
 ```
 
 ## Output Format
@@ -143,7 +145,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py soc2_scope.json
 ## Related
 
 - Agent: [`cs-soc2-auditor`](../../agents/cs-soc2-auditor.md)
-- Skill: [`soc2-compliance`](../../../ra-qm-team/skills/soc2-compliance/SKILL.md)
+- Skill: [`lpbc_soc2-compliance`](../../../ra-qm-team/skills/soc2-compliance/SKILL.md)
 - Playbook: [soc2_audit_playbook.md](../../../ra-qm-team/skills/soc2-compliance/references/soc2_audit_playbook.md)
 - Adjacent: `../iso27001-audit-prep/`, `../gdpr-audit-prep/`, `../compliance-readiness/`
 

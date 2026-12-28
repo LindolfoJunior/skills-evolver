@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # research-finance
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Financial management of internal R&D programs and portfolios: program budgeting with F&A, burn/runway tracking, and capitalize-vs-expense routing. Every number ships with its **assumptions block**, and accounting-treatment calls **route to a named finance owner** — this skill never books an entry.
 
 ## Purpose
@@ -105,7 +107,7 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 |---|---|---|
 | `finance/financial-analysis` | Corporate DCF, ratios, close, rolling forecast, SaaS metrics | That is **company-level**; this is **R&D-program-level** |
 | `research/grants` | NIH funding discovery + positioning | That **finds funding**; this **manages money already won** |
-| `clinical-research` (sibling) | Study design + feasibility + budget gate-check | That **scopes** the study; this **funds + tracks** the program |
+| `lpbc_clinical-research` (sibling) | Study design + feasibility + budget gate-check | That **scopes** the study; this **funds + tracks** the program |
 | `ra-qm-team` | Regulatory/QM submission | Unrelated — no financial scope |
 
 ## Quick examples

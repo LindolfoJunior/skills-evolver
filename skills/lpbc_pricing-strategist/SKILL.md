@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # pricing-strategist
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Purpose
 
 Help Commercial, Product Marketing, and CMO functions answer three questions at the pricing-design moment:
@@ -30,7 +32,7 @@ The skill recommends **a model and a range**. The human picks the number, owns t
 - You suspect your packaging has anti-patterns (decoy tier, feature dump, no upgrade trigger)
 
 **Do not use for:**
-- Per-deal discount approval → `deal-desk`
+- Per-deal discount approval → `lpbc_deal-desk`
 - Strategic CMO positioning, brand, category creation → `c-level-advisor/cmo-advisor`
 - Whole-company revenue strategy → `c-level-advisor/cro-advisor`
 - Technical-sale enablement → `business-growth/sales-engineer`

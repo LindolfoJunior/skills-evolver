@@ -14,6 +14,8 @@ metadata:
 
 # VP of Engineering Advisor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Strategic engineering operations leadership for startup VPEs and founders without one. **Four decisions, no generic engineering survey:**
 
 1. **Are we delivering at the right throughput?** — DORA 4 metrics + bottleneck identification (where work waits)
@@ -154,7 +156,7 @@ See `references/production_discipline.md` for the full operating model.
 
 ```bash
 # 1. Pull sprint metrics: deployment frequency, lead time, MTTR, change failure rate
-python ../../skills/vpe-advisor/scripts/delivery_throughput_analyzer.py sprint_metrics.json
+python ../../skills/lpbc_vpe-advisor/scripts/delivery_throughput_analyzer.py sprint_metrics.json
 # 2. Review DORA verdict per metric
 # 3. Identify top bottleneck (longest wait stage)
 # 4. Cross-check with cs-cto-advisor on architectural causes
@@ -167,7 +169,7 @@ python ../../skills/vpe-advisor/scripts/delivery_throughput_analyzer.py sprint_m
 
 ```bash
 # 1. Pull funnel data from ATS for last 90 days
-python ../../skills/vpe-advisor/scripts/eng_hiring_funnel_calculator.py funnel.json
+python ../../skills/lpbc_vpe-advisor/scripts/eng_hiring_funnel_calculator.py funnel.json
 # 2. Identify weakest conversion stage
 # 3. Compute pipeline volume needed for next quarter's hiring target
 # 4. Cross-check with cs-chro-advisor on comp/leveling competitiveness
@@ -180,7 +182,7 @@ python ../../skills/vpe-advisor/scripts/eng_hiring_funnel_calculator.py funnel.j
 
 ```bash
 # 1. Build team.json: headcount, work streams, manager count, IC distribution
-python ../../skills/vpe-advisor/scripts/eng_team_structure_designer.py team.json
+python ../../skills/lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team.json
 # 2. Check manager-trigger thresholds (5-7 IC rule)
 # 3. Identify squad sizes outside 5-9 range
 # 4. Cross-check with cs-cto-advisor on Conway's Law alignment

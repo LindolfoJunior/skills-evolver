@@ -5,6 +5,8 @@ description: Classify incoming work by domain, intent, artifact, risk, and actio
 
 # Operation Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Classify and route work without performing the domain specialist's analysis.
 
 ## Routing workflow
@@ -19,10 +21,10 @@ Classify and route work without performing the domain specialist's analysis.
 
 ## Domain rules
 
-- Route code, systems, infrastructure, incidents, and technical maintenance to `engineering-workflow`.
-- Route business documents, internal communications, procedures, and operational artifacts to `administrative-workflow` when coordination, review, or approval is required; route bounded production directly to the relevant document or business-operations skill.
-- Route Brazilian litigation records, court documents, procedural analysis, and draft submissions to `judicial-workflow-br`. Require qualified human review for legal strategy, deadlines, filings, and consequential conclusions.
-- Route creation or maintenance of skills, agents, evaluations, and AI workflows to `ai-governance-workflow` when the change is reusable or cross-cutting; route bounded specialist work directly to the relevant governance skill.
+- Route code, systems, infrastructure, incidents, and technical maintenance to `lpbc_engineering-workflow`.
+- Route business documents, internal communications, procedures, and operational artifacts to `lpbc_administrative-workflow` when coordination, review, or approval is required; route bounded production directly to the relevant document or business-operations skill.
+- Route Brazilian litigation records, court documents, procedural analysis, and draft submissions to `lpbc_judicial-workflow-br`. Require qualified human review for legal strategy, deadlines, filings, and consequential conclusions.
+- Route creation or maintenance of skills, agents, evaluations, and AI workflows to `lpbc_ai-governance-workflow` when the change is reusable or cross-cutting; route bounded specialist work directly to the relevant governance skill.
 - For mixed requests, name one coordinating domain. Do not run multiple complete workflows when a secondary specialist review is enough.
 
 ## Risk and authority

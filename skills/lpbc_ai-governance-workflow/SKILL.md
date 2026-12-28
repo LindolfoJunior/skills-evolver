@@ -5,6 +5,8 @@ description: Govern changes to skills, agents, prompts, multi-agent workflows, e
 
 # AI Governance Workflow
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Coordinate reusable AI capability changes without turning every request into a multi-agent system.
 
 ## Workflow
@@ -13,7 +15,7 @@ Coordinate reusable AI capability changes without turning every request into a m
 2. Inspect global and repository instructions, existing skills, plugins, workflows, evaluations, and active learnings before creating anything.
 3. Classify the change using `references/change-types.md` and prefer reuse or a bounded update over duplication.
 4. Create a plan using `references/governance-plan.schema.json` for material or cross-cutting changes.
-5. Apply the relevant specialist skill such as `skill-creator`, `agent-designer`, `agent-workflow-designer`, `eval`, `context-engine`, or `plugin-creator`.
+5. Apply the relevant specialist skill such as `lpbc_skill-creator`, `lpbc_agent-designer`, `lpbc_agent-workflow-designer`, `eval`, `context-engine`, or `lpbc_plugin-creator`.
 6. Validate structure and deterministic contracts through the prescribed reproducible runtime.
 7. Forward-test new or materially changed behavior using fresh, minimally informed agents and realistic inputs according to `references/evaluation-gates.md`.
 8. Correct failures, record one actionable learning when required, and version only the intended files.

@@ -5,6 +5,8 @@ description: Senior SecOps engineer skill for application security, vulnerabilit
 
 # Senior SecOps Engineer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Complete toolkit for Security Operations including vulnerability management, compliance verification, secure coding practices, and security automation.
 
 ---
@@ -430,7 +432,7 @@ Rapid 15-minute assessment — run through each category and note pass/fail. For
 | A09 | Logging & Monitoring | Validate audit logs capture auth events; alerts configured |
 | A10 | SSRF | Test internal URL filters; block metadata endpoints (169.254.169.254) |
 
-> **Deep dive needed?** Hand off to `security-pen-testing` for full OWASP Testing Guide coverage.
+> **Deep dive needed?** Hand off to `lpbc_security-pen-testing` for full OWASP Testing Guide coverage.
 
 ---
 
@@ -492,7 +494,7 @@ cosign verify ghcr.io/org/app:latest --certificate-identity=ci@org.com --certifi
 | 3 | Hardened build platform, non-falsifiable provenance | Tamper-proof build |
 | 4 | Two-party review, hermetic builds | Maximum supply-chain assurance |
 
-> **Cross-references:** `security-pen-testing` (vulnerability exploitation testing), `dependency-auditor` (license and CVE audit for dependencies).
+> **Cross-references:** `lpbc_security-pen-testing` (vulnerability exploitation testing), `lpbc_dependency-auditor` (license and CVE audit for dependencies).
 
 ---
 

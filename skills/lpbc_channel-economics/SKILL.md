@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # channel-economics
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Purpose
 
 Help Head of Commercial / RevOps / VP Sales answer three questions at the quarterly channel review:
@@ -30,12 +32,12 @@ The skill emits **per-channel verdicts** (DOUBLE-DOWN / MAINTAIN / DEFUND / EXIT
 - M&A diligence: target company claims "partner-led at 70% gross margin" — need to validate after loading
 
 **Do not use for:**
-- Designing partner tiers, joint GTM motion, revshare splits → `partnerships-architect`
+- Designing partner tiers, joint GTM motion, revshare splits → `lpbc_partnerships-architect`
 - SDR-to-AE routing, lead scoring, MQL definitions → `business-growth/revenue-operations`
 - Strategic CRO decisions ("should we hire a VP Sales?", comp plan design) → `c-level-advisor/cro-advisor`
 - Quarterly close, GAAP revenue recognition, channel-level P&L for historical reporting → `finance/financial-analysis`
-- Per-deal discount approval → `deal-desk`
-- Pricing model design → `pricing-strategist`
+- Per-deal discount approval → `lpbc_deal-desk`
+- Pricing model design → `lpbc_pricing-strategist`
 
 ## Workflow
 

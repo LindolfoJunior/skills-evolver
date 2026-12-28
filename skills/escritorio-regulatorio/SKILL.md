@@ -113,4 +113,4 @@ Conteúdo-fonte: pacote comercial "Skills Jurídicas" (importado em 2026-12-05),
 
 - `nucleo-obrigatorio.md`, `nucleo-teste-adversarial.md`, `nucleo-perspectivas-posteriores.md`
 - `escritorio-juridico/SKILL.md` — orquestrador master (casos multiárea)
-- `skill-creator` — para ajustar qualquer uma das skills específicas listadas acima
+- `lpbc_skill-creator` — para ajustar qualquer uma das skills específicas listadas acima

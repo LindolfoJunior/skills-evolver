@@ -5,6 +5,8 @@ description: "/cs:freeze <decision> <days> — Lock a strategic decision for a c
 
 # /cs:freeze — Cooldown Lock on a Decision
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:freeze <decision-path> <days>`
 
 Locks a decision for a defined cooldown period. During the freeze, the chief-of-staff router refuses to re-litigate the decision unless a kill criterion explicitly triggers.
@@ -93,7 +95,7 @@ Founders have authority. Without an explicit lock + log, every wobble produces a
 
 ## Related
 
-- Skill: [`decision-logger`](../../../skills/decision-logger/SKILL.md)
+- Skill: [`lpbc_decision-logger`](../../../skills/lpbc_decision-logger/SKILL.md)
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — enforces freezes in routing
 
 ---

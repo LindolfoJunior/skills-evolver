@@ -5,6 +5,8 @@ description: "Comprehensive incident response framework from detection through r
 
 # Incident Commander Skill
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Category:** Engineering Team  
 **Tier:** POWERFUL  
 **Author:** Claude Skills Team  
@@ -15,7 +17,7 @@ description: "Comprehensive incident response framework from detection through r
 
 Incident response framework for **availability/reliability incidents** (outages, degradations, failed deploys): severity classification, timeline reconstruction, and post-incident review.
 
-**This is NOT security incident triage.** For security events (ransomware, intrusion, data exfiltration, IOC analysis, NIST SP 800-61 forensics), route to `incident-response`. Both skills use SEV1-SEV4 labels; this one scores operational impact (users, revenue, SLA), while `incident-response` classifies attack types and forensic handling.
+**This is NOT security incident triage.** For security events (ransomware, intrusion, data exfiltration, IOC analysis, NIST SP 800-61 forensics), route to `lpbc_incident-response`. Both skills use SEV1-SEV4 labels; this one scores operational impact (users, revenue, SLA), while `lpbc_incident-response` classifies attack types and forensic handling.
 
 ## Key Features
 

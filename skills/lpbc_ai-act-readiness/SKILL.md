@@ -5,6 +5,8 @@ description: "/cs:ai-act-readiness <system> — EU AI Act 6-question forcing int
 
 # /cs:ai-act-readiness — EU AI Act Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:ai-act-readiness <system>`
 
 The EU AI Act compliance operator pressure-tests any AI system before EU deployment. Six Article-cited questions before any EU placement, conformity assessment, or annual compliance refresh.
@@ -77,7 +79,7 @@ python ra-qm-team/skills/eu-ai-act-specialist/scripts/conformity_assessment_plan
 python ra-qm-team/skills/eu-ai-act-specialist/scripts/ai_act_obligation_tracker.py roles.json
 
 # 4. Cross-framework reuse (ISO 42001 etc.)
-python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
+python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program.json
 ```
 
 ## Output Format
@@ -141,8 +143,8 @@ python ../../skills/compliance-os/scripts/cross_framework_mapper.py program.json
 ## Related
 
 - Agent: [`cs-ai-act-compliance`](../../agents/cs-ai-act-compliance.md)
-- Skill: [`eu-ai-act-specialist`](../../../ra-qm-team/skills/eu-ai-act-specialist/SKILL.md)
-- Adjacent: `../../skills/compliance-os/`, `../aims-audit/`, `../compliance-readiness/`, `../../../ra-qm-team/skills/gdpr-dsgvo-expert/`
+- Skill: [`lpbc_eu-ai-act-specialist`](../../../ra-qm-team/skills/eu-ai-act-specialist/SKILL.md)
+- Adjacent: `../../skills/lpbc_compliance-os/`, `../aims-audit/`, `../compliance-readiness/`, `../../../ra-qm-team/skills/gdpr-dsgvo-expert/`
 
 ---
 

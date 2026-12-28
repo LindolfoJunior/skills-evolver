@@ -5,6 +5,8 @@ description: "/cs:fda-qsr-audit-prep <scope> — FDA 21 CFR 820 (QSR / QMSR) aud
 
 # /cs:fda-qsr-audit-prep — FDA QSR Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:fda-qsr-audit-prep <scope>`
 
 The FDA QSR auditor pressure-tests any US medical-device QSR work. Six questions before any internal audit, FDA inspection, Form 483 response, or recall decision.
@@ -78,7 +80,7 @@ python ra-qm-team/skills/fda-consultant-specialist/scripts/fda_submission_tracke
 python ra-qm-team/skills/fda-consultant-specialist/scripts/hipaa_risk_assessment.py phi_inventory.json
 
 # 4. Mock FDA inspection
-python ../../skills/compliance-os/scripts/audit_simulator.py fda_qsr_scope.json
+python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py fda_qsr_scope.json
 ```
 
 ## Output Format
@@ -148,7 +150,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py fda_qsr_scope.json
 ## Related
 
 - Agent: [`cs-fda-qsr-auditor`](../../agents/cs-fda-qsr-auditor.md)
-- Skill: [`fda-consultant-specialist`](../../../ra-qm-team/skills/fda-consultant-specialist/SKILL.md)
+- Skill: [`lpbc_fda-consultant-specialist`](../../../ra-qm-team/skills/fda-consultant-specialist/SKILL.md)
 - Adjacent: `../iso13485-audit-prep/`, `../compliance-readiness/`
 
 ---

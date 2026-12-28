@@ -5,14 +5,16 @@ description: Build or update a complete browser/canvas game (Babylon.js, or the 
 
 # Browser Game Developer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Generate and evolve browser games from natural-language briefs using a staged, risk-first pipeline. The methodology is engine-agnostic; the concrete scaffold/architecture guidance below targets **Babylon.js + TypeScript + Vite**, the only engine this skill has fully verified — apply the same stages to Three.js, PixiJS, or Phaser with engine-appropriate substitutions (scene graph, loaders, physics plugin), and note in the project's `STRUCTURE.md` which engine was actually used.
 
 ## When to use / when not to use
 
 - Use for a playable 2D/3D game that runs in the browser via canvas/WebGL, built or substantially extended from a brief.
-- Not for native/mobile game engines (Unity, Unreal, Godot native) — see `game-developer`.
-- Not for a single decorative canvas animation, chart, or widget with no game loop — see `frontend-design` or `canvas-design`.
-- Not for the image/video/asset generation mechanics themselves — see `image-generation-toolkit` for choosing and calling an image-gen engine.
+- Not for native/mobile game engines (Unity, Unreal, Godot native) — see `lpbc_game-developer`.
+- Not for a single decorative canvas animation, chart, or widget with no game loop — see `lpbc_frontend-design` or `lpbc_canvas-design`.
+- Not for the image/video/asset generation mechanics themselves — see `lpbc_image-generation-toolkit` for choosing and calling an image-gen engine.
 
 ## Pipeline
 
@@ -38,7 +40,7 @@ Read each reference file only when you reach that stage — this keeps the worki
 - **Visual proof, not code proof.** A passing type-check or build is not evidence the game works. Verify every visible requirement from a browser screenshot or recorded gameplay video. When code and the captured media disagree, trust the media.
 - **Art direction comes from a reference image**, generated before scaffolding assets — every object visible in it becomes an asset requirement downstream. Skipping this step (shipping only flat placeholder colors, or a mismatched asset set) is a pipeline failure, not a shortcut.
 - **State files carry continuity across sessions**: keep `PLAN.md` (tasks + verify criteria), `STRUCTURE.md` (architecture reference), `MEMORY.md` (discoveries/quirks/what worked), and `ASSETS.md` (asset manifest with in-game sizes) in the project root, and update them as you go — not just at the end.
-- **Use whichever image-generation engine the project already has** (see `image-generation-toolkit`) for the visual target and asset generation — this skill does not prescribe a specific image API.
+- **Use whichever image-generation engine the project already has** (see `lpbc_image-generation-toolkit`) for the visual target and asset generation — this skill does not prescribe a specific image API.
 
 ## Quick reference
 
@@ -53,4 +55,4 @@ Read each reference file only when you reach that stage — this keeps the worki
 
 ## React/canvas integration
 
-If the game is embedded inside a React host (rather than a bare Vite shell), the imperative engine (Babylon/Three/Pixi) must be guarded against React StrictMode's double-effect in dev, or you get two engine instances on one canvas — see the "StrictMode Double-Mounts Imperative Engines" pattern in `react-expert`'s `references/hooks-patterns.md` rather than duplicating it here.
+If the game is embedded inside a React host (rather than a bare Vite shell), the imperative engine (Babylon/Three/Pixi) must be guarded against React StrictMode's double-effect in dev, or you get two engine instances on one canvas — see the "StrictMode Double-Mounts Imperative Engines" pattern in `lpbc_react-expert`'s `references/hooks-patterns.md` rather than duplicating it here.

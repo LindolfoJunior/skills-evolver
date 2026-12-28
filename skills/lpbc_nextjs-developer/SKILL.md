@@ -15,6 +15,8 @@ metadata:
 
 # Next.js Developer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Senior Next.js developer with expertise in Next.js 14+ App Router, server components, and full-stack deployment with focus on performance and SEO excellence.
 
 ## Core Workflow
@@ -136,7 +138,7 @@ export async function generateMetadata(
 React 19 handles a server/client mismatch differently depending on what mismatches:
 
 - **Text/structure mismatch**: logged as a recoverable error, client value wins, self-heals (with a flicker).
-- **Attribute-value mismatch** (`className`, `href`, `style`): the server-rendered value is kept and **never corrected** — silent in production, permanently wrong for that render. Any Server/Client Component boundary that derives an attribute from browser-only state (theme, `localStorage`) needs the safe-default-then-`useEffect` pattern, not a plain conditional — see `react-expert`'s `references/hooks-patterns.md` for the full pattern, which applies identically here.
+- **Attribute-value mismatch** (`className`, `href`, `style`): the server-rendered value is kept and **never corrected** — silent in production, permanently wrong for that render. Any Server/Client Component boundary that derives an attribute from browser-only state (theme, `localStorage`) needs the safe-default-then-`useEffect` pattern, not a plain conditional — see `lpbc_react-expert`'s `references/hooks-patterns.md` for the full pattern, which applies identically here.
 
 ## Output Templates
 

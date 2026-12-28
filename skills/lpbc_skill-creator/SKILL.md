@@ -5,6 +5,8 @@ description: Create new skills, modify and improve existing skills, and measure 
 
 # Skill Creator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 A skill for creating new skills and iteratively improving them.
 
 At a high level, the process of creating a skill goes like this:
@@ -427,7 +429,7 @@ After packaging, direct the user to the resulting `.skill` file path so they can
 
 Adapt the workflow to the current runtime instead of assuming Claude Code on Unix:
 
-- **Codex / Windows / PowerShell**: Prefer PowerShell-native commands (`Copy-Item`, `Remove-Item`, `Start-Process`) and request approval before opening GUI apps or running commands outside the sandbox. Use `python -m scripts...` from the `skill-creator` directory. If browser opening is unavailable, pass `--static <output_path>` to `eval-viewer/generate_review.py` and give the user the HTML path.
+- **Codex / Windows / PowerShell**: Prefer PowerShell-native commands (`Copy-Item`, `Remove-Item`, `Start-Process`) and request approval before opening GUI apps or running commands outside the sandbox. Use `python -m scripts...` from the `lpbc_skill-creator` directory. If browser opening is unavailable, pass `--static <output_path>` to `eval-viewer/generate_review.py` and give the user the HTML path.
 - **Headless or remote environments**: Generate static HTML review files instead of relying on `webbrowser.open()`. If there are no subagents, run the test prompts yourself in series, skip baseline benchmarks, and ask for qualitative feedback inline.
 - **Claude CLI-dependent steps**: Description optimization uses `claude -p`. Run it only when the CLI is installed, authenticated, and safe to call from the current session. If the current model ID is unavailable, use the CLI default or skip automated optimization and improve the description manually.
 - **Updating an existing skill**: Preserve the directory name and `name` frontmatter field. If the installed skill path is read-only, copy it to a writable temp location using the native copy command, edit there, and package from the copy.

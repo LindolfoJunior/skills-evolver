@@ -5,6 +5,8 @@ description: "/cs:iso13485-audit-prep <scope> — ISO 13485 QMS audit 6-question
 
 # /cs:iso13485-audit-prep — ISO 13485 QMS Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:iso13485-audit-prep <scope>`
 
 The ISO 13485 QMS auditor pressure-tests any medical-device QMS work. Six traceability-obsessed questions before any internal audit, MDR / FDA QSR review, or product launch.
@@ -72,7 +74,7 @@ The ISO 13485 QMS auditor pressure-tests any medical-device QMS work. Six tracea
 python ra-qm-team/skills/qms-audit-expert/scripts/audit_schedule_optimizer.py audit_scope.json
 
 # 2. Mock audit for readiness check
-python ../../skills/compliance-os/scripts/audit_simulator.py iso13485_scope.json
+python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py iso13485_scope.json
 
 # 3. CAPA system review
 # Route to ra-qm-team/skills/capa-officer/ tools
@@ -148,7 +150,7 @@ python ../../skills/compliance-os/scripts/audit_simulator.py iso13485_scope.json
 ## Related
 
 - Agent: [`cs-cqm-iso13485`](../../agents/cs-cqm-iso13485.md)
-- Skill: [`qms-audit-expert`](../../../ra-qm-team/skills/qms-audit-expert/SKILL.md)
+- Skill: [`lpbc_qms-audit-expert`](../../../ra-qm-team/skills/qms-audit-expert/SKILL.md)
 - Playbook: [iso13485_audit_playbook.md](../../../ra-qm-team/skills/qms-audit-expert/references/iso13485_audit_playbook.md)
 - Adjacent: `../fda-qsr-audit-prep/`, `../aims-audit/`, `../compliance-readiness/`
 

@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # clinical-research
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Prospective clinical study DESIGN: endpoints, sample size / power, and phase-gate feasibility. Every output is an **estimate with stated assumptions** routed to a **named human owner**. This skill never gives clinical advice as fact and never substitutes for a biostatistician or regulatory affairs.
 
 ## Purpose
@@ -106,7 +108,7 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 | `ra-qm-team` | ISO 13485 QMS, ISO 14971 risk, EU MDR tech docs + clinical evaluation, FDA 510(k)/PMA/De Novo/QSR submission | That is the **submission**; clinical-research designs the **study** beforehand |
 | `research/grants` | NIH funding discovery + positioning | That **finds funding**; this **designs the trial** |
 | `product-team/experiment-designer` | Live product A/B hypothesis + sample size | That is a **product experiment**; this is a **clinical trial** |
-| `research-finance` (sibling) | R&D program budget + burn | That **funds** the program; this **scopes** the study |
+| `lpbc_research-finance` (sibling) | R&D program budget + burn | That **funds** the program; this **scopes** the study |
 
 ## Quick examples
 

@@ -19,6 +19,8 @@ agents:
 
 # Product Skills — Router
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This plugin bundles **12 product skills** (this router is the 13th folder under `product-team/skills/`). Each skill is self-contained: read its `SKILL.md`, run its `scripts/`, apply its `references/` and `assets/`.
 
 ## Routing table
@@ -27,18 +29,18 @@ Match the request against the signals below, then load `product-team/skills/<ski
 
 | Request signals | Skill | Path |
 |---|---|---|
-| Prioritize features, RICE scores, interview synthesis | product-manager-toolkit | `skills/product-manager-toolkit/` |
-| OKRs, strategy cascade, objective alignment | product-strategist | `skills/product-strategist/` |
-| Personas, usability findings, research synthesis | ux-researcher-designer | `skills/ux-researcher-designer/` |
-| Design tokens, component specs, WCAG contrast | ui-design-system | `skills/ui-design-system/` |
-| Competitor analysis, feature/pricing matrix | competitive-teardown | `skills/competitive-teardown/` |
-| Retention, cohorts, funnel analysis | product-analytics | `skills/product-analytics/` |
-| A/B test design, sample size, hypothesis gates | experiment-designer | `skills/experiment-designer/` |
-| Opportunity trees, assumption mapping, discovery | product-discovery | `skills/product-discovery/` |
-| Roadmap formats per audience, changelogs | roadmap-communicator | `skills/roadmap-communicator/` |
-| Turn a written spec into a repo scaffold | spec-to-repo | `skills/spec-to-repo/` |
-| Landing page (Next.js TSX + Tailwind) | landing-page-generator | `skills/landing-page-generator/` |
-| Bootstrap a SaaS app skeleton | saas-scaffolder | `skills/saas-scaffolder/` |
+| Prioritize features, RICE scores, interview synthesis | product-manager-toolkit | `skills/lpbc_product-manager-toolkit/` |
+| OKRs, strategy cascade, objective alignment | product-strategist | `skills/lpbc_product-strategist/` |
+| Personas, usability findings, research synthesis | ux-researcher-designer | `skills/lpbc_ux-researcher-designer/` |
+| Design tokens, component specs, WCAG contrast | ui-design-system | `skills/lpbc_ui-design-system/` |
+| Competitor analysis, feature/pricing matrix | competitive-teardown | `skills/lpbc_competitive-teardown/` |
+| Retention, cohorts, funnel analysis | product-analytics | `skills/lpbc_product-analytics/` |
+| A/B test design, sample size, hypothesis gates | experiment-designer | `skills/lpbc_experiment-designer/` |
+| Opportunity trees, assumption mapping, discovery | product-discovery | `skills/lpbc_product-discovery/` |
+| Roadmap formats per audience, changelogs | roadmap-communicator | `skills/lpbc_roadmap-communicator/` |
+| Turn a written spec into a repo scaffold | spec-to-repo | `skills/lpbc_spec-to-repo/` |
+| Landing page (Next.js TSX + Tailwind) | landing-page-generator | `skills/lpbc_landing-page-generator/` |
+| Bootstrap a SaaS app skeleton | saas-scaffolder | `skills/lpbc_saas-scaffolder/` |
 
 ## Quick start
 

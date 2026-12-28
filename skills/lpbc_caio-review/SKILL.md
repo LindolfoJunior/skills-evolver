@@ -5,6 +5,8 @@ description: "/cs:caio-review <plan> — Eval-demanding Chief AI Officer interro
 
 # /cs:caio-review — CAIO Forcing Questions
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:caio-review <plan>`
 
 The eval-demanding CAIO pressure-tests any plan that involves AI. Six questions before any AI feature ships, any multi-year vendor commitment, or any AI team expansion.
@@ -68,13 +70,13 @@ The eval-demanding CAIO pressure-tests any plan that involves AI. Six questions 
 
 ```bash
 # 1. Model selection check
-python ../../../skills/chief-ai-officer-advisor/scripts/model_buildvsbuy_calculator.py use_case.json
+python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/model_buildvsbuy_calculator.py use_case.json
 
 # 2. Regulatory classification
-python ../../../skills/chief-ai-officer-advisor/scripts/ai_risk_classifier.py use_case.json
+python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/ai_risk_classifier.py use_case.json
 
 # 3. Cost projection
-python ../../../skills/chief-ai-officer-advisor/scripts/ai_cost_economics.py workload.json
+python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/ai_cost_economics.py workload.json
 ```
 
 ## Output Format
@@ -132,8 +134,8 @@ python ../../../skills/chief-ai-officer-advisor/scripts/ai_cost_economics.py wor
 ## Related
 
 - Agent: [`cs-caio-advisor`](../../agents/cs-caio-advisor.md)
-- Skill: [`chief-ai-officer-advisor`](../../../skills/chief-ai-officer-advisor/SKILL.md)
-- Adjacent: `../../../skills/chief-data-officer-advisor/` (training data rights, data strategy)
+- Skill: [`lpbc_chief-ai-officer-advisor`](../../../skills/lpbc_chief-ai-officer-advisor/SKILL.md)
+- Adjacent: `../../../skills/lpbc_chief-data-officer-advisor/` (training data rights, data strategy)
 
 ---
 

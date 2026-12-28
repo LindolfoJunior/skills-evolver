@@ -5,6 +5,8 @@ description: "/cs:post-mortem <decision> — Honest retrospective on an executed
 
 # /cs:post-mortem — Honest Retrospective
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:post-mortem <decision-path>`
 
 Closes the strategic sprint loop. Scores a decision against the success and kill criteria written **before** the decision (not retro-fitted) and revisits the preserved dissent. This is the rigor that compounds over time.
@@ -102,11 +104,11 @@ The dissent column from `/cs:boardroom` is the single most useful piece of organ
 
 - `/cs:brief` — if the post-mortem surfaces a new decision
 - `/cs:freeze` — if the post-mortem reveals a process gap that needs cooldown enforcement
-- Updates to company-context.md via `cs-onboard`
+- Updates to company-context.md via `lpbc_cs-onboard`
 
 ## Related
 
-- Skill: [`decision-logger`](../../../skills/decision-logger/SKILL.md)
+- Skill: [`lpbc_decision-logger`](../../../skills/lpbc_decision-logger/SKILL.md)
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
 - Sibling: [`/em:postmortem`](../../../executive-mentor/skills/postmortem/SKILL.md) — adversarial single-decision post-mortem
 

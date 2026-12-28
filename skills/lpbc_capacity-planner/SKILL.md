@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # capacity-planner
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Sizing tool for **ops teams that handle queued work** — Support, CX,
 Customer Success, BizOps, IT ops, Finance ops. Built on Erlang-C
 queueing theory, Little's Law, and the operational-leadership canon
@@ -155,7 +157,7 @@ sources. Top eight:
 - **`project-management/*`** tracks delivery throughput on projects
   (Jira velocity, sprint capacity). This skill sizes around steady-
   state queued work.
-- **Sibling `process-mapper`** *finds* the bottleneck. This skill
+- **Sibling `lpbc_process-mapper`** *finds* the bottleneck. This skill
   *sizes the team around* a known bottleneck. Order of operations:
   process-mapper first → capacity-planner second. Hiring around the
   wrong constraint wastes the hires.
@@ -178,7 +180,7 @@ take too long". An actual measured queue.
 **Why it's the first question**: Goldratt (*The Goal*, 1984) — every
 system has exactly one binding constraint at a time. Sizing around the
 wrong constraint wastes hires entirely. If you do not know your
-bottleneck, run `process-mapper` BEFORE this skill.
+bottleneck, run `lpbc_process-mapper` BEFORE this skill.
 
 **Canon**: Eli Goldratt, *The Goal* (1984); Reinertsen, *Principles of
 Product Development Flow* (2009).

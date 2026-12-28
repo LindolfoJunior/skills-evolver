@@ -11,7 +11,9 @@ metadata:
 
 # X/Twitter Growth Engine
 
-X-specific growth skill. For general social media content across platforms, see `social-content`. For social strategy and calendar planning, see `social-media-manager`. This skill goes deep on X.
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
+X-specific growth skill. For general social media content across platforms, see `lpbc_social-content`. For social strategy and calendar planning, see `lpbc_social-media-manager`. This skill goes deep on X.
 
 ## When to Use This vs Other Skills
 
@@ -219,8 +221,8 @@ Generates a 2-week posting plan with:
 
 ## Related Skills
 
-- `social-content` — Multi-platform content creation
-- `social-media-manager` — Overall social strategy
-- `social-media-analyzer` — Cross-platform analytics
-- `content-production` — Long-form content that feeds X threads
+- `lpbc_social-content` — Multi-platform content creation
+- `lpbc_social-media-manager` — Overall social strategy
+- `lpbc_social-media-analyzer` — Cross-platform analytics
+- `lpbc_content-production` — Long-form content that feeds X threads
 - `copywriting` — Headline and hook writing techniques

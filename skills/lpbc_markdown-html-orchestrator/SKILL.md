@@ -11,19 +11,21 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # Markdown → HTML — Domain Orchestrator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Thariq Shihipar's argument (Claude Code HTML output essay, Medium 2026): **markdown collapses past 100 lines for agent-generated artifacts.** Long specs, code reviews, and architecture explainers lose density, hierarchy, and lightweight interaction the moment they exceed a screen of text. HTML restores all three — single-file, browser-native, shareable.
 
 This orchestrator forks context, classifies the input markdown deterministically, routes to the right converter sub-skill, and returns a digest with the output path. Heavy intake (full markdown bodies, diffs, slide decks) stays in the forked context.
 
-**Domain status (complete):** all five skills are live — orchestrator + `design-system` (onboarding + shared brand tokens) + the three converter sub-skills (`md-document`, `md-review`, `md-slides`). Always route conversions to the shipped converter's scripts; never hand-render HTML inline.
+**Domain status (complete):** all five skills are live — orchestrator + `design-system` (onboarding + shared brand tokens) + the three converter sub-skills (`lpbc_md-document`, `lpbc_md-review`, `lpbc_md-slides`). Always route conversions to the shipped converter's scripts; never hand-render HTML inline.
 
 ## When to invoke
 
 | Symptom | Sub-skill |
 |---|---|
-| "Convert this RFC / spec / report / explainer to HTML" — long-form doc | `md-document` |
-| "Turn this PR writeup / code review into HTML" — markdown with diff blocks | `md-review` |
-| "Make a slide deck from this markdown" — `---` boundaries or H1 cadence | `md-slides` |
+| "Convert this RFC / spec / report / explainer to HTML" — long-form doc | `lpbc_md-document` |
+| "Turn this PR writeup / code review into HTML" — markdown with diff blocks | `lpbc_md-review` |
+| "Make a slide deck from this markdown" — `---` boundaries or H1 cadence | `lpbc_md-slides` |
 
 ## Pre-flight gates (hard refusals)
 
@@ -39,9 +41,9 @@ Two-signal threshold pattern lifted from `research-ops/skills/research-ops-skill
 
 | Signal class | Filename hints | Content signals | Sub-skill |
 |---|---|---|---|
-| DOCUMENT | `report.md`, `*-doc.md`, `spec.md`, `rfc-*.md`, `*-analysis.md`, `*-explainer.md` | `## Table of Contents` (2), `^# `, `^## `, markdown table rows, `> [!NOTE]/[!TIP]/[!IMPORTANT]` callouts | `md-document` |
-| REVIEW | `review.md`, `*-pr-*.md`, `*.diff.md`, `code-review*.md` | ` ```diff ` (2), `^[-+]{3} ` (2), `^@@` (2), `> [!BLOCKER]/[!MAJOR]/[!MINOR]/[!NIT]` (2), `LGTM`/`nit:`/`blocker:` | `md-review` |
-| SLIDES | `deck.md`, `slides.md`, `*-talk.md`, `presentation*.md` | `^---$` ≥ 3 (2 + per-boundary), `<!-- notes:` (2), H1 count ≥ 5 with median gap ≤ 12 lines (2) | `md-slides` |
+| DOCUMENT | `report.md`, `*-doc.md`, `spec.md`, `rfc-*.md`, `*-analysis.md`, `*-explainer.md` | `## Table of Contents` (2), `^# `, `^## `, markdown table rows, `> [!NOTE]/[!TIP]/[!IMPORTANT]` callouts | `lpbc_md-document` |
+| REVIEW | `review.md`, `*-pr-*.md`, `*.diff.md`, `code-review*.md` | ` ```diff ` (2), `^[-+]{3} ` (2), `^@@` (2), `> [!BLOCKER]/[!MAJOR]/[!MINOR]/[!NIT]` (2), `LGTM`/`nit:`/`blocker:` | `lpbc_md-review` |
+| SLIDES | `deck.md`, `slides.md`, `*-talk.md`, `presentation*.md` | `^---$` ≥ 3 (2 + per-boundary), `<!-- notes:` (2), H1 count ≥ 5 with median gap ≤ 12 lines (2) | `lpbc_md-slides` |
 
 The pipeline:
 
@@ -128,9 +130,9 @@ Never run a sub-skill before the lane is locked.
 
 | Sub-skill | Artifact | Status |
 |---|---|---|
-| `md-document` | `doc-<slug>.html` (single file, sticky TOC, collapsibles, search, code-copy, scrollspy) | ✓ live |
-| `md-review` | `review-<slug>.html` (2-col diff + severity margin notes + jump-nav) | ✓ live |
-| `md-slides` | `deck-<slug>.html` (arrow-key nav + presenter mode + print-to-PDF) | ✓ live |
+| `lpbc_md-document` | `doc-<slug>.html` (single file, sticky TOC, collapsibles, search, code-copy, scrollspy) | ✓ live |
+| `lpbc_md-review` | `review-<slug>.html` (2-col diff + severity margin notes + jump-nav) | ✓ live |
+| `lpbc_md-slides` | `deck-<slug>.html` (arrow-key nav + presenter mode + print-to-PDF) | ✓ live |
 
 ## Anti-patterns (do not)
 

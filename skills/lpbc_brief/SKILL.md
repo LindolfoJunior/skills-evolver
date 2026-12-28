@@ -5,6 +5,8 @@ description: "/cs:brief <topic> — Generate a one-page strategy brief from an o
 
 # /cs:brief — One-Page Strategy Brief
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/cs:brief <topic>` or `/cs:brief <office-hours-output>`
 
 Turns intake (raw question or office-hours output) into a one-page strategy brief that the boardroom can deliberate on. This is **Step 1** of the strategic sprint pipeline.
@@ -111,7 +113,7 @@ This is also the **artifact handoff** — the next command consumes this file, n
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Skills: [`context-engine`](../../../skills/context-engine/SKILL.md), [`board-meeting`](../../../skills/board-meeting/SKILL.md)
+- Skills: [`context-engine`](../../../skills/lpbc_context-engine/SKILL.md), [`lpbc_board-meeting`](../../../skills/lpbc_board-meeting/SKILL.md)
 
 ---
 
