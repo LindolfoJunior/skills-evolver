@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 10 · Última evolução: 2026-12-28
+Nível: Júnior (0 regras promovidas) · Lições ativas: 11 · Última evolução: 2026-12-28
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -45,6 +45,9 @@ Sempre confirme que a seção existe em cada arquivo antes de editar "o mesmo it
 
 ### L-010 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
 Nunca interprete "arquivos modificados recentemente" como adoção do protocolo sem checar granularidade: centenas de LEARNINGS.md com o mesmo timestamp são sync em lote, não aprendizado — meça adoção por contagem de hits reais (`grep "\[hits: [1-9]"`).
+
+### L-012 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
+Nunca declarar que um caminho quebrado "não tem destino no hub" sem testar o nome candidato com `Test-Path`: dito das 156 referências a pasta, 66 tinham `lpbc_<nome>` existente, e o usuário teve de perguntar para a verificação ser feita. Classificar como intratável custa mais que a checagem.
 
 ## Arquivo
 
