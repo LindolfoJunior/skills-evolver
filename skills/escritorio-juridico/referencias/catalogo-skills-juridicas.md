@@ -1,0 +1,1620 @@
+# Catálogo de Skills Jurídicas — 1551 skills em 22 áreas
+
+Fonte: pacote comercial "Skills Jurídicas" (importado em 2026-12-05).
+
+## Administrativo (69)
+
+- `administrativo-impugnacao-de-edital-de-licitacao` — Impugnação de Edital de Licitação
+- `administrativo-recurso-licitatorio` — Recurso Licitatório
+- `administrativo-mandado-de-seguranca-em-concurso-publico` — Mandado de Segurança em Concurso Público
+- `administrativo-anulacao-de-ato-administrativo` — Anulação de Ato Administrativo
+- `administrativo-recurso-de-auto-de-infracao-administrativo` — Recurso de Auto de Infração Administrativo
+- `administrativo-defesa-em-acao-de-improbidade-administrativa` — Defesa em Ação de Improbidade Administrativa
+- `administrativo-defesa-em-processo-administrativo-disciplinar-pad` — Defesa em Processo Administrativo Disciplinar (PAD)
+- `administrativo-recurso-administrativo-em-processo-licitatorio` — Recurso Administrativo em Processo Licitatório
+- `administrativo-mandado-de-seguranca-contra-ato-administrativo` — Mandado de Segurança contra Ato Administrativo
+- `administrativo-acao-popular-improbidade-lesao-ao-patrimonio-publico` — Ação Popular (Improbidade / Lesão ao Patrimônio Público)
+- `administrativo-acao-de-improbidade-administrativa` — Ação de Improbidade Administrativa
+- `administrativo-recurso-contra-penalidade-em-contrato-administrativo` — Recurso contra Penalidade em Contrato Administrativo
+- `administrativo-acao-anulatoria-de-ato-administrativo` — Ação Anulatória de Ato Administrativo
+- `administrativo-pedido-de-acesso-a-informacao-lai-recurso` — Pedido de Acesso à Informação (LAI) + Recurso
+- `administrativo-direito-de-transito-defesa-de-autuacao-e-recursos-de-multa-jari-e-2a-instancia` — Direito de Trânsito: Defesa de Autuação e Recursos de Multa (JARI e 2ª Instância)
+- `administrativo-analise-de-edital-de-licitacao-nova-lei-14-133-2021` — Análise de Edital de Licitação (Nova Lei 14.133/2021)
+- `administrativo-recurso-contra-inabilitacao-em-licitacao` — Recurso contra Inabilitação em Licitação
+- `administrativo-recurso-contra-desclassificacao-de-proposta-em-licitacao` — Recurso contra Desclassificação de Proposta em Licitação
+- `administrativo-pedido-de-reequilibrio-economico-financeiro-de-contrato-administrativo` — Pedido de Reequilíbrio Econômico-Financeiro de Contrato Administrativo
+- `administrativo-defesa-em-processo-administrativo-de-penalidade-licitatoria-suspensao-impedimento` — Defesa em Processo Administrativo de Penalidade Licitatória (Suspensão/Impedimento)
+- `administrativo-impugnacao-de-ata-de-registro-de-precos` — Impugnação de Ata de Registro de Preços
+- `administrativo-rescisao-unilateral-de-contrato-administrativo-defesa-do-contratado` — Rescisão Unilateral de Contrato Administrativo — Defesa do Contratado
+- `administrativo-credenciamento-e-qualificacao-perante-orgao-publico-nova-llca` — Credenciamento e Qualificação perante Órgão Público (Nova LLCA)
+- `administrativo-defesa-em-sindicancia-administrativa-disciplinar` — Defesa em Sindicância Administrativa Disciplinar
+- `administrativo-acao-de-reintegracao-de-servidor-publico-demitido` — Ação de Reintegração de Servidor Público Demitido
+- `administrativo-mandado-de-seguranca-para-nomeacao-em-concurso-publico-pretericao-e-prazo-de-validade` — Mandado de Segurança para Nomeação em Concurso Público (Preterição e Prazo de Validade)
+- `administrativo-acao-de-revisao-de-enquadramento-remuneratorio-de-servidor-publico` — Ação de Revisão de Enquadramento Remuneratório de Servidor Público
+- `administrativo-acao-de-cobranca-de-diferencas-remuneratorias-de-servidor-publico` — Ação de Cobrança de Diferenças Remuneratórias de Servidor Público
+- `administrativo-recurso-contra-avaliacao-de-desempenho-de-servidor` — Recurso contra Avaliação de Desempenho de Servidor
+- `administrativo-acao-de-reconhecimento-de-estabilidade-de-servidor-publico` — Ação de Reconhecimento de Estabilidade de Servidor Público
+- `administrativo-pedido-de-reconducao-ao-cargo-publico` — Pedido de Recondução ao Cargo Público
+- `administrativo-acao-de-indenizacao-contra-o-estado-por-responsabilidade-civil-objetiva-art-37-6-cf` — Ação de Indenização contra o Estado por Responsabilidade Civil Objetiva (art. 37, §6° CF)
+- `administrativo-acao-de-indenizacao-contra-o-estado-por-omissao` — Ação de Indenização contra o Estado por Omissão
+- `administrativo-acao-de-indenizacao-por-morte-ou-lesao-de-preso-sob-custodia-do-estado` — Ação de Indenização por Morte ou Lesão de Preso sob Custódia do Estado
+- `administrativo-acao-regressiva-do-estado-contra-agente-publico-por-dolo-ou-culpa` — Ação Regressiva do Estado contra Agente Público por Dolo ou Culpa
+- `administrativo-contestacao-defesa-em-acao-de-desapropriacao-por-necessidade-ou-utilidade-publica` — Contestação/Defesa em Ação de Desapropriação por Necessidade ou Utilidade Pública
+- `administrativo-acao-de-indenizacao-por-desapropriacao-indireta-urbana` — Ação de Indenização por Desapropriação Indireta Urbana
+- `administrativo-defesa-em-tomada-de-contas-especial-perante-tcu-ou-tce` — Defesa em Tomada de Contas Especial perante TCU ou TCE
+- `administrativo-recurso-de-reconsideracao-e-pedido-de-reexame-ao-tcu` — Recurso de Reconsideração e Pedido de Reexame ao TCU
+- `administrativo-medida-cautelar-contra-deliberacao-do-tcu-perante-o-stf` — Medida Cautelar contra Deliberação do TCU perante o STF
+- `administrativo-pedido-de-sequestro-de-verbas-publicas-por-descumprimento-de-precatorio` — Pedido de Sequestro de Verbas Públicas por Descumprimento de Precatório
+- `administrativo-habilitacao-de-credito-cessao-e-preferencia-em-precatorio` — Habilitação de Crédito, Cessão e Preferência em Precatório
+- `administrativo-acao-de-cobranca-de-rpv-requisicao-de-pequeno-valor-contra-ente-publico` — Ação de Cobrança de RPV (Requisição de Pequeno Valor) contra Ente Público
+- `administrativo-parecer-juridico-sobre-contrato-de-concessao-e-ppp` — Parecer Jurídico sobre Contrato de Concessão e PPP
+- `administrativo-recurso-em-processo-de-outorga-ou-renovacao-de-concessao-de-servico-publico` — Recurso em Processo de Outorga ou Renovação de Concessão de Serviço Público
+- `administrativo-requerimento-de-autorizacao-de-uso-de-bem-publico-e-defesa-de-permissionario` — Requerimento de Autorização de Uso de Bem Público e Defesa de Permissionário
+- `administrativo-defesa-em-processo-de-responsabilizacao-de-pessoa-juridica-lei-anticorrupcao-lei-12-846-2013` — Defesa em Processo de Responsabilização de Pessoa Jurídica — Lei Anticorrupção (Lei 12.846/2013)
+- `administrativo-acordo-de-leniencia-negociacao-e-formalizacao-lei-12-846-2013` — Acordo de Leniência — Negociação e Formalização (Lei 12.846/2013)
+- `administrativo-recurso-contra-cassacao-de-licenca-de-funcionamento-ou-alvara-poder-de-policia` — Recurso contra Cassação de Licença de Funcionamento ou Alvará (Poder de Polícia)
+- `administrativo-recurso-contra-embargo-de-obra-pela-autoridade-publica` — Recurso contra Embargo de Obra pela Autoridade Pública
+- `administrativo-defesa-em-auto-de-infracao-de-vigilancia-sanitaria-anvisa-visa-estadual-municipal` — Defesa em Auto de Infração de Vigilância Sanitária (ANVISA/VISA Estadual/Municipal)
+- `administrativo-reclamacao-ao-cnj-por-ato-ou-omissao-de-magistrado` — Reclamação ao CNJ por Ato ou Omissão de Magistrado
+- `administrativo-habeas-data-contra-orgao-publico-para-acesso-ou-retificacao-de-dados` — Habeas Data contra Órgão Público para Acesso ou Retificação de Dados
+- `administrativo-mandado-de-injuncao-em-materia-administrativa` — Mandado de Injunção em Matéria Administrativa
+- `administrativo-pedido-de-suspensao-de-seguranca-contracautela-administrativa` — Pedido de Suspensão de Segurança (Contracautela Administrativa)
+- `administrativo-acao-civil-publica-contra-administracao-publica-por-omissao-ilegal` — Ação Civil Pública contra Administração Pública por Omissão Ilegal
+- `administrativo-notificacao-extrajudicial-ao-poder-publico-previa-a-acao-indenizatoria` — Notificação Extrajudicial ao Poder Público (Prévia à Ação Indenizatória)
+- `administrativo-parecer-juridico-administrativo-consulta-interna-de-orgao-ou-entidade-publica` — Parecer Jurídico Administrativo (Consulta Interna de Órgão ou Entidade Pública)
+- `administrativo-recurso-administrativo-hierarquico-lei-9-784-1999-processo-administrativo-federal` — Recurso Administrativo Hierárquico (Lei 9.784/1999 — Processo Administrativo Federal)
+- `administrativo-acao-de-anulacao-de-multa-administrativa-pessoa-juridica-poder-de-policia` — Ação de Anulação de Multa Administrativa (Pessoa Jurídica — Poder de Polícia)
+- `administrativo-defesa-em-processo-de-desqualificacao-de-organizacao-social-os-ou-oscip` — Defesa em Processo de Desqualificação de Organização Social (OS) ou OSCIP
+- `administrativo-contrato-de-gestao-e-termo-de-parceria-com-poder-publico-analise-e-negociacao` — Contrato de Gestão e Termo de Parceria com Poder Público — Análise e Negociação
+- `administrativo-mandado-de-seguranca-por-omissao-de-autoridade-coatora-dever-de-agir` — Mandado de Segurança por Omissão de Autoridade Coatora (Dever de Agir)
+- `administrativo-reclamacao-constitucional-em-materia-administrativa-stf-stj-tj` — Reclamação Constitucional em Matéria Administrativa (STF/STJ/TJ)
+- `administrativo-acao-de-indenizacao-por-dano-a-aluno-em-escola-publica-responsabilidade-estatal` — Ação de Indenização por Dano a Aluno em Escola Pública (Responsabilidade Estatal)
+- `administrativo-impugnacao-de-decreto-expropriatorio-e-contestacao-de-utilidade-publica` — Impugnação de Decreto Expropriatório e Contestação de Utilidade Pública
+- `administrativo-acao-de-cobranca-de-indenizacao-por-sacrificio-especial-de-direito-limitacao-administrativa` — Ação de Cobrança de Indenização por Sacrifício Especial de Direito (Limitação Administrativa)
+- `administrativo-elaboracao-e-revisao-de-programa-de-integridade-compliance-administrativo-lei-12-846-2013` — Elaboração e Revisão de Programa de Integridade (Compliance Administrativo — Lei 12.846/2013)
+- `administrativo-recurso-em-procedimento-de-manifestacao-de-interesse-privado-pmi-mip` — Recurso em Procedimento de Manifestação de Interesse Privado (PMI/MIP)
+
+## Aeronáutico (59)
+
+- `aeronautico-indenizacao-por-cancelamento-de-voo` — Indenização por Cancelamento de Voo
+- `aeronautico-indenizacao-por-atraso-de-voo` — Indenização por Atraso de Voo
+- `aeronautico-indenizacao-por-extravio-de-bagagem` — Indenização por Extravio de Bagagem
+- `aeronautico-indenizacao-por-overbooking` — Indenização por Overbooking
+- `aeronautico-indenizacao-por-negativa-de-embarque` — Indenização por Negativa de Embarque
+- `aeronautico-recurso-no-jecrim-infracao-aeronautica` — Recurso no JECrim — Infração Aeronáutica
+- `aeronautico-acao-contra-companhia-aerea-por-escala-perdida-conexao-perdida` — Ação contra Companhia Aérea por Escala Perdida (Conexão Perdida)
+- `aeronautico-acao-de-indenizacao-por-acidente-aereo-vitimas-e-familiares` — Ação de Indenização por Acidente Aéreo (Vítimas e Familiares)
+- `aeronautico-acao-de-cobranca-de-milhas-e-pontos-cancelamento-expiracao-indevida` — Ação de Cobrança de Milhas e Pontos (Cancelamento/Expiração Indevida)
+- `aeronautico-recurso-anac-impugnacao-de-multa-administrativa` — Recurso ANAC — Impugnação de Multa Administrativa
+- `aeronautico-acao-de-reembolso-de-passagem-recusa-indevida-de-reembolso` — Ação de Reembolso de Passagem (Recusa Indevida de Reembolso)
+- `aeronautico-habeas-data-contra-companhia-aerea-dados-de-passageiro` — Habeas Data contra Companhia Aérea (Dados de Passageiro)
+- `aeronautico-indenizacao-por-avaria-de-bagagem-despachada` — Indenização por Avaria de Bagagem Despachada
+- `aeronautico-indenizacao-por-atraso-na-entrega-de-bagagem-despachada` — Indenização por Atraso na Entrega de Bagagem Despachada
+- `aeronautico-indenizacao-por-downgrade-rebaixamento-de-classe-sem-consentimento` — Indenização por Downgrade — Rebaixamento de Classe sem Consentimento
+- `aeronautico-indenizacao-por-negativa-de-embarque-a-passageiro-com-deficiencia-ou-mobilidade-reduzida` — Indenização por Negativa de Embarque a Passageiro com Deficiência ou Mobilidade Reduzida
+- `aeronautico-indenizacao-por-morte-ou-lesao-de-animal-de-estimacao-no-transporte-aereo` — Indenização por Morte ou Lesão de Animal de Estimação no Transporte Aéreo
+- `aeronautico-acao-coletiva-de-passageiros-contra-companhia-aerea` — Ação Coletiva de Passageiros contra Companhia Aérea
+- `aeronautico-habilitacao-de-credito-de-passageiro-em-falencia-ou-recuperacao-judicial-de-companhia-aerea` — Habilitação de Crédito de Passageiro em Falência ou Recuperação Judicial de Companhia Aérea
+- `aeronautico-indenizacao-por-avaria-ou-extravio-de-carga-aerea` — Indenização por Avaria ou Extravio de Carga Aérea
+- `aeronautico-indenizacao-por-atraso-na-entrega-de-carga-aerea` — Indenização por Atraso na Entrega de Carga Aérea
+- `aeronautico-elaboracao-e-revisao-de-conhecimento-aereo-awb-e-contrato-de-transporte-de-carga` — Elaboração e Revisão de Conhecimento Aéreo (AWB) e Contrato de Transporte de Carga
+- `aeronautico-registro-de-aeronave-no-rab-assessoria-juridica` — Registro de Aeronave no RAB — Assessoria Jurídica
+- `aeronautico-contrato-de-compra-e-venda-de-aeronave` — Contrato de Compra e Venda de Aeronave
+- `aeronautico-contrato-de-arrendamento-de-aeronave-dry-lease-e-wet-lease` — Contrato de Arrendamento de Aeronave — Dry Lease e Wet Lease
+- `aeronautico-constituicao-e-execucao-de-hipoteca-aeronautica` — Constituição e Execução de Hipoteca Aeronáutica
+- `aeronautico-registro-de-garantia-internacional-sobre-aeronave-protocolo-de-cabo-town-decreto-8-008-2013` — Registro de Garantia Internacional sobre Aeronave — Protocolo de Cabo Town (Decreto 8.008/2013)
+- `aeronautico-acao-de-busca-e-apreensao-de-aeronave` — Ação de Busca e Apreensão de Aeronave
+- `aeronautico-defesa-em-processo-de-suspensao-ou-cassacao-de-licenca-aeronautica-de-piloto` — Defesa em Processo de Suspensão ou Cassação de Licença Aeronáutica de Piloto
+- `aeronautico-recurso-contra-negativa-de-emissao-ou-renovacao-de-licenca-aeronautica-pela-anac` — Recurso contra Negativa de Emissão ou Renovação de Licença Aeronáutica pela ANAC
+- `aeronautico-defesa-em-processo-administrativo-de-cassacao-do-certificado-de-operador-aereo-coa` — Defesa em Processo Administrativo de Cassação do Certificado de Operador Aéreo (COA)
+- `aeronautico-recurso-contra-suspensao-de-certificado-de-aeronavegabilidade-de-aeronave` — Recurso contra Suspensão de Certificado de Aeronavegabilidade de Aeronave
+- `aeronautico-defesa-em-auto-de-infracao-seguranca-da-aviacao-civil-avsec-rbac-107` — Defesa em Auto de Infração — Segurança da Aviação Civil (AVSEC — RBAC 107)
+- `aeronautico-defesa-em-processo-administrativo-por-infracao-ao-rbac-regulamento-brasileiro-de-aviacao-civil` — Defesa em Processo Administrativo por Infração ao RBAC (Regulamento Brasileiro de Aviação Civil)
+- `aeronautico-representacao-juridica-no-processo-de-investigacao-de-acidente-incidente-aeronautico-cenipa` — Representação Jurídica no Processo de Investigação de Acidente/Incidente Aeronáutico (CENIPA)
+- `aeronautico-tac-termo-de-ajustamento-de-conduta-perante-a-anac` — TAC — Termo de Ajustamento de Conduta perante a ANAC
+- `aeronautico-acao-de-indenizacao-por-acidente-em-area-aeroportuaria-responsabilidade-do-operador` — Ação de Indenização por Acidente em Área Aeroportuária — Responsabilidade do Operador
+- `aeronautico-acao-de-indenizacao-por-ruido-aeronautico-vizinhanca-de-aerodromo` — Ação de Indenização por Ruído Aeronáutico — Vizinhança de Aeródromo
+- `aeronautico-acao-de-indenizacao-por-restricoes-aeronauticas-ao-imovel` — Ação de Indenização por Restrições Aeronáuticas ao Imóvel
+- `aeronautico-defesa-em-acao-penal-por-crime-de-atentado-contra-a-seguranca-de-transporte-aereo-cp-art-261` — Defesa em Ação Penal por Crime de Atentado contra a Segurança de Transporte Aéreo (CP art. 261)
+- `aeronautico-defesa-em-processo-por-passageiro-indisciplinado-aspecto-criminal-e-administrativo` — Defesa em Processo por Passageiro Indisciplinado — Aspecto Criminal e Administrativo
+- `aeronautico-acao-trabalhista-de-tripulante-horas-de-voo-repouso-e-adicionais-cba-e-rbac-117` — Ação Trabalhista de Tripulante — Horas de Voo, Repouso e Adicionais (CBA e RBAC 117)
+- `aeronautico-elaboracao-e-revisao-de-contrato-de-trabalho-de-tripulante-aeronautico` — Elaboração e Revisão de Contrato de Trabalho de Tripulante Aeronáutico
+- `aeronautico-impugnacao-de-cobranca-indevida-de-icms-na-importacao-de-aeronave-ou-pecas-aeronauticas` — Impugnação de Cobrança Indevida de ICMS na Importação de Aeronave ou Peças Aeronáuticas
+- `aeronautico-defesa-em-processo-de-cobranca-de-ipi-e-imposto-de-importacao-sobre-aeronave-ou-componentes` — Defesa em Processo de Cobrança de IPI e Imposto de Importação sobre Aeronave ou Componentes
+- `aeronautico-regularizacao-e-registro-de-aerodromo-privado-junto-a-anac` — Regularização e Registro de Aeródromo Privado junto à ANAC
+- `aeronautico-defesa-em-auto-de-infracao-por-voo-em-espaco-aereo-restrito-decea` — Defesa em Auto de Infração por Voo em Espaço Aéreo Restrito (DECEA)
+- `aeronautico-regularizacao-juridica-de-operacao-de-rpas-drone-para-fins-comerciais` — Regularização Jurídica de Operação de RPAS/Drone para Fins Comerciais
+- `aeronautico-acao-de-cobranca-de-seguro-aeronautico-reta-e-seguro-de-casco` — Ação de Cobrança de Seguro Aeronáutico — RETA e Seguro de Casco
+- `aeronautico-analise-e-revisao-de-apolice-de-seguro-aeronautico` — Análise e Revisão de Apólice de Seguro Aeronáutico
+- `aeronautico-aplicacao-da-convencao-de-montreal-em-demanda-internacional-analise-do-conflito-com-o-cdc` — Aplicação da Convenção de Montreal em Demanda Internacional — Análise do Conflito com o CDC
+- `aeronautico-recurso-contra-decisao-da-anac-em-processo-administrativo-segunda-instancia-asjin` — Recurso contra Decisão da ANAC em Processo Administrativo: Segunda Instância (ASJIN)
+- `aeronautico-mandado-de-seguranca-contra-ato-administrativo-da-anac` — Mandado de Segurança contra Ato Administrativo da ANAC
+- `aeronautico-representacao-ao-cade-por-pratica-anticoncorrencial-no-mercado-de-aviacao-civil` — Representação ao CADE por Prática Anticoncorrencial no Mercado de Aviação Civil
+- `aeronautico-elaboracao-de-contrato-de-prestacao-de-servicos-de-handling-aeroportuario` — Elaboração de Contrato de Prestação de Serviços de Handling Aeroportuário
+- `aeronautico-defesa-penal-em-caso-de-transporte-aereo-de-artigos-perigosos` — Defesa Penal em Caso de Transporte Aéreo de Artigos Perigosos
+- `aeronautico-acao-indenizatoria-por-dano-fisico-a-passageiro-durante-o-voo-acidente-a-bordo` — Ação Indenizatória por Dano Físico a Passageiro Durante o Voo (Acidente a Bordo)
+- `aeronautico-acao-de-indenizacao-por-morte-de-passageiro-em-acidente-aereo-espolio-e-dependentes` — Ação de Indenização por Morte de Passageiro em Acidente Aéreo — Espólio e Dependentes
+- `aeronautico-analise-juridica-de-codeshare-e-acordo-de-cooperacao-entre-companhias-aereas` — Análise Jurídica de Codeshare e Acordo de Cooperação entre Companhias Aéreas
+
+## Agrário (60)
+
+- `agrario-usucapiao-rural-pro-labore` — Usucapião Rural (Pro Labore)
+- `agrario-contrato-de-arrendamento-e-parceria-agricola` — Contrato de Arrendamento e Parceria Agrícola
+- `agrario-reintegracao-de-posse-rural` — Reintegração de Posse Rural
+- `agrario-regularizacao-fundiaria-rural` — Regularização Fundiária Rural
+- `agrario-defesa-em-desapropriacao-rural` — Defesa em Desapropriação Rural
+- `agrario-indenizacao-por-desapropriacao-indireta-rural` — Indenização por Desapropriação Indireta Rural
+- `agrario-inventario-de-imovel-rural` — Inventário de Imóvel Rural
+- `agrario-mandado-de-seguranca-contra-vistoria-do-incra` — Mandado de Segurança contra Vistoria do INCRA
+- `agrario-acao-de-nulidade-de-decreto-expropriatorio-por-vicios-formais` — Ação de Nulidade de Decreto Expropriatório por Vícios Formais
+- `agrario-impugnacao-ao-laudo-agronomico-em-desapropriacao-para-reforma-agraria` — Impugnação ao Laudo Agronômico em Desapropriação para Reforma Agrária
+- `agrario-revisao-do-cumprimento-de-sentenca-e-do-pagamento-em-desapropriacao-rural` — Revisão do Cumprimento de Sentença e do Pagamento em Desapropriação Rural
+- `agrario-georreferenciamento-de-imovel-rural-recurso-e-impugnacao-ao-incra` — Georreferenciamento de Imóvel Rural — Recurso e Impugnação ao INCRA
+- `agrario-retificacao-de-area-de-imovel-rural-no-registro-de-imoveis` — Retificação de Área de Imóvel Rural no Registro de Imóveis
+- `agrario-sncr-retificacao-de-dados-cadastrais-no-sistema-nacional-de-cadastro-rural` — SNCR — Retificação de Dados Cadastrais no Sistema Nacional de Cadastro Rural
+- `agrario-itr-impugnacao-de-lancamento-e-defesa-administrativa` — ITR — Impugnação de Lançamento e Defesa Administrativa
+- `agrario-itr-acao-de-repeticao-de-indebito` — ITR — Ação de Repetição de Indébito
+- `agrario-analise-de-cadeia-dominial-de-imovel-rural` — Análise de Cadeia Dominial de Imóvel Rural
+- `agrario-due-diligence-juridica-em-compra-e-venda-de-terra-rural` — Due Diligence Jurídica em Compra e Venda de Terra Rural
+- `agrario-contrato-de-compra-e-venda-de-imovel-rural` — Contrato de Compra e Venda de Imóvel Rural
+- `agrario-cancelamento-de-matricula-de-imovel-rural-por-sobreposicao-ou-grilagem` — Cancelamento de Matrícula de Imóvel Rural por Sobreposição ou Grilagem
+- `agrario-acao-reivindicatoria-rural` — Ação Reivindicatória Rural
+- `agrario-acao-de-demarcacao-e-divisao-de-imovel-rural` — Ação de Demarcação e Divisão de Imóvel Rural
+- `agrario-acao-de-discriminacao-de-terras-devolutas` — Ação de Discriminação de Terras Devolutas
+- `agrario-regularizacao-de-ocupacao-em-terra-devoluta-ou-publica-rural` — Regularização de Ocupação em Terra Devoluta ou Pública Rural
+- `agrario-recurso-administrativo-no-incra` — Recurso Administrativo no INCRA
+- `agrario-defesa-de-assentado-em-processo-de-cancelamento-de-titulo-de-concessao` — Defesa de Assentado em Processo de Cancelamento de Título de Concessão
+- `agrario-interdito-proibitorio-rural` — Interdito Proibitório Rural
+- `agrario-acao-possessoria-em-conflito-fundiario-coletivo-rural` — Ação Possessória em Conflito Fundiário Coletivo Rural
+- `agrario-conflito-de-divisa-e-cerca-rural-acao-de-danos-e-obrigacao-de-fazer` — Conflito de Divisa e Cerca Rural — Ação de Danos e Obrigação de Fazer
+- `agrario-acao-de-indenizacao-por-dano-a-lavoura-ou-rebanho-por-ato-de-vizinho` — Ação de Indenização por Dano à Lavoura ou Rebanho por Ato de Vizinho
+- `agrario-acao-de-indenizacao-por-deriva-de-agrotoxico-em-area-alheia` — Ação de Indenização por Deriva de Agrotóxico em Área Alheia
+- `agrario-acao-de-indenizacao-por-furto-de-gado-abigeato` — Ação de Indenização por Furto de Gado / Abigeato
+- `agrario-acao-de-preferencia-em-arrendamento-rural` — Ação de Preferência em Arrendamento Rural
+- `agrario-renovacao-e-revisao-de-contrato-de-arrendamento-rural` — Renovação e Revisão de Contrato de Arrendamento Rural
+- `agrario-despejo-rural-por-infracao-de-arrendamento` — Despejo Rural por Infração de Arrendamento
+- `agrario-acao-de-cobranca-e-prestacao-de-contas-em-parceria-agricola` — Ação de Cobrança e Prestação de Contas em Parceria Agrícola
+- `agrario-cedula-de-produto-rural-cpr-defesa-em-execucao` — Cédula de Produto Rural (CPR) — Defesa em Execução
+- `agrario-cedula-de-credito-rural-revisao-e-contestacao` — Cédula de Crédito Rural — Revisão e Contestação
+- `agrario-penhor-agricola-e-pecuario-defesa-em-execucao` — Penhor Agrícola e Pecuário — Defesa em Execução
+- `agrario-pronaf-defesa-em-execucao-de-contrato-de-credito-rural` — PRONAF — Defesa em Execução de Contrato de Crédito Rural
+- `agrario-proagro-impugnacao-de-decisao-e-recursos` — PROAGRO — Impugnação de Decisão e Recursos
+- `agrario-seguro-rural-acao-de-indenizacao` — Seguro Rural — Ação de Indenização
+- `agrario-alienacao-fiduciaria-de-imovel-rural-defesa-em-consolidacao-da-propriedade` — Alienação Fiduciária de Imóvel Rural — Defesa em Consolidação da Propriedade
+- `agrario-contrato-de-integracao-agroindustrial` — Contrato de Integração Agroindustrial
+- `agrario-acao-de-indenizacao-por-rescisao-abusiva-de-contrato-de-integracao-agroindustrial` — Ação de Indenização por Rescisão Abusiva de Contrato de Integração Agroindustrial
+- `agrario-arrendamento-de-terras-publicas-federais-ou-estaduais-contrato-e-recurso` — Arrendamento de Terras Públicas Federais ou Estaduais — Contrato e Recurso
+- `agrario-tutela-de-urgencia-para-protecao-de-safra-em-risco` — Tutela de Urgência para Proteção de Safra em Risco
+- `agrario-recuperacao-judicial-de-produtor-rural` — Recuperação Judicial de Produtor Rural
+- `agrario-registro-do-produtor-rural-na-junta-comercial-para-habilitacao-a-recuperacao` — Registro do Produtor Rural na Junta Comercial para Habilitação à Recuperação
+- `agrario-creditos-do-produtor-rural-contra-cooperativa-em-crise-ou-liquidacao` — Créditos do Produtor Rural contra Cooperativa em Crise ou Liquidação
+- `agrario-warrant-agropecuario-e-cda-defesa-em-execucao` — Warrant Agropecuário e CDA — Defesa em Execução
+- `agrario-acao-de-indenizacao-por-perda-de-safra-por-responsabilidade-de-armazem-geral` — Ação de Indenização por Perda de Safra por Responsabilidade de Armazém Geral
+- `agrario-contrato-de-comodato-rural` — Contrato de Comodato Rural
+- `agrario-reintegracao-de-posse-de-imovel-rural-apos-extincao-do-comodato` — Reintegração de Posse de Imóvel Rural após Extinção do Comodato
+- `agrario-parecer-juridico-agrario` — Parecer Jurídico Agrário
+- `agrario-acao-de-adjudicacao-compulsoria-de-imovel-rural` — Ação de Adjudicação Compulsória de Imóvel Rural
+- `agrario-contrato-de-parceria-pecuaria` — Contrato de Parceria Pecuária
+- `agrario-acao-de-indenizacao-por-desapropriacao-para-construcao-de-obras-publicas-em-area-rural` — Ação de Indenização por Desapropriação para Construção de Obras Públicas em Área Rural
+- `agrario-notificacao-extrajudicial-agraria` — Notificação Extrajudicial Agrária
+- `agrario-aquisicao-de-terra-rural-por-estrangeiro-assessoria-e-compliance` — Aquisição de Terra Rural por Estrangeiro — Assessoria e Compliance
+
+## Ambiental (65)
+
+- `ambiental-defesa-em-auto-de-infracao-ambiental` — Defesa em Auto de Infração Ambiental
+- `ambiental-termo-de-ajustamento-de-conduta-ambiental-tac` — Termo de Ajustamento de Conduta Ambiental (TAC)
+- `ambiental-licenciamento-ambiental-recurso-e-impugnacao` — Licenciamento Ambiental — Recurso e Impugnação
+- `ambiental-defesa-em-acao-civil-publica-ambiental` — Defesa em Ação Civil Pública Ambiental
+- `ambiental-defesa-em-crime-ambiental` — Defesa em Crime Ambiental
+- `ambiental-licenca-de-operacao-corretiva-e-regularizacao-ambiental` — Licença de Operação Corretiva e Regularização Ambiental
+- `ambiental-acao-de-indenizacao-por-dano-ambiental` — Ação de Indenização por Dano Ambiental
+- `ambiental-auditoria-ambiental-e-compliance` — Auditoria Ambiental e Compliance
+- `ambiental-acao-civil-publica-ambiental-dano-coletivo` — Ação Civil Pública Ambiental (Dano Coletivo)
+- `ambiental-recurso-administrativo-contra-auto-de-infracao-do-ibama` — Recurso Administrativo contra Auto de Infração do IBAMA
+- `ambiental-acao-de-regularizacao-de-reserva-legal-car` — Ação de Regularização de Reserva Legal (CAR)
+- `ambiental-mandado-de-seguranca-contra-licenca-ambiental` — Mandado de Segurança contra Licença Ambiental
+- `ambiental-defesa-em-processo-administrativo-ambiental-sisnama` — Defesa em Processo Administrativo Ambiental (SISNAMA)
+- `ambiental-acao-de-indenizacao-por-dano-ambiental-individual-vizinhanca` — Ação de Indenização por Dano Ambiental Individual (Vizinhança)
+- `ambiental-outorga-de-uso-de-recursos-hidricos-pedido-e-recurso` — Outorga de Uso de Recursos Hídricos — Pedido e Recurso
+- `ambiental-recurso-contra-embargo-de-atividade-pelo-orgao-ambiental` — Recurso contra Embargo de Atividade pelo Órgão Ambiental
+- `ambiental-analise-juridica-de-eia-rima-e-impugnacao-de-conclusoes` — Análise Jurídica de EIA/RIMA e Impugnação de Conclusões
+- `ambiental-impugnacao-de-eia-rima-em-audiencia-publica` — Impugnação de EIA/RIMA em Audiência Pública
+- `ambiental-habeas-corpus-em-crime-ambiental-trancamento-de-inquerito-ou-acao-penal` — Habeas Corpus em Crime Ambiental — Trancamento de Inquérito ou Ação Penal
+- `ambiental-recurso-especial-ambiental-stj` — Recurso Especial Ambiental (STJ)
+- `ambiental-recurso-extraordinario-ambiental-stf-repercussao-geral` — Recurso Extraordinário Ambiental (STF — Repercussão Geral)
+- `ambiental-defesa-em-crime-de-poluicao-art-54-lei-9-605-98` — Defesa em Crime de Poluição (art. 54, Lei 9.605/98)
+- `ambiental-defesa-em-crime-de-extracao-mineral-ilegal-e-garimpo-irregular` — Defesa em Crime de Extração Mineral Ilegal e Garimpo Irregular
+- `ambiental-defesa-em-crime-de-trafico-de-animais-silvestres-art-29-lei-9-605-98` — Defesa em Crime de Tráfico de Animais Silvestres (art. 29, Lei 9.605/98)
+- `ambiental-defesa-em-crime-de-maus-tratos-a-animais-art-32-lei-9-605-98` — Defesa em Crime de Maus-Tratos a Animais (art. 32, Lei 9.605/98)
+- `ambiental-defesa-em-crime-de-supressao-irregular-de-vegetacao-arts-38-50-lei-9-605-98` — Defesa em Crime de Supressão Irregular de Vegetação (arts. 38-50, Lei 9.605/98)
+- `ambiental-defesa-em-crime-de-queimada-irregular-art-41-lei-9-605-98` — Defesa em Crime de Queimada Irregular (art. 41, Lei 9.605/98)
+- `ambiental-defesa-em-processo-por-poluicao-sonora-e-perturbacao-do-sossego` — Defesa em Processo por Poluição Sonora e Perturbação do Sossego
+- `ambiental-acao-de-reparacao-de-dano-ambiental-por-contaminacao-de-solo-e-aguas-subterraneas` — Ação de Reparação de Dano Ambiental por Contaminação de Solo e Águas Subterrâneas
+- `ambiental-acao-de-reparacao-por-desastre-ambiental-rompimento-de-barragem-e-derramamento` — Ação de Reparação por Desastre Ambiental — Rompimento de Barragem e Derramamento
+- `ambiental-acao-de-indenizacao-por-vazamento-de-oleo-em-corpo-hidrico-ou-mar` — Ação de Indenização por Vazamento de Óleo em Corpo Hídrico ou Mar
+- `ambiental-acao-popular-ambiental` — Ação Popular Ambiental
+- `ambiental-habilitacao-de-entidade-como-assistente-ou-litisconsorte-em-acao-civil-publica-ambiental` — Habilitação de Entidade como Assistente ou Litisconsorte em Ação Civil Pública Ambiental
+- `ambiental-acao-de-responsabilidade-civil-ambiental-contra-o-estado-por-omissao-fiscalizatoria` — Ação de Responsabilidade Civil Ambiental contra o Estado por Omissão Fiscalizatória
+- `ambiental-responsabilidade-ambiental-de-socio-e-administrador-defesa-e-desconsideracao` — Responsabilidade Ambiental de Sócio e Administrador — Defesa e Desconsideração
+- `ambiental-acao-declaratoria-de-area-consolidada-codigo-florestal-lei-12-651-12` — Ação Declaratória de Área Consolidada (Código Florestal — Lei 12.651/12)
+- `ambiental-regularizacao-ambiental-via-pra-programa-de-regularizacao-ambiental` — Regularização Ambiental via PRA (Programa de Regularização Ambiental)
+- `ambiental-elaboracao-e-analise-juridica-de-prad-plano-de-recuperacao-de-area-degradada` — Elaboração e Análise Jurídica de PRAD (Plano de Recuperação de Área Degradada)
+- `ambiental-processo-de-compensacao-ambiental-em-unidades-de-conservacao-snuc-art-36` — Processo de Compensação Ambiental em Unidades de Conservação (SNUC — art. 36)
+- `ambiental-indenizacao-por-desapropriacao-de-area-para-criacao-de-unidade-de-conservacao` — Indenização por Desapropriação de Área para Criação de Unidade de Conservação
+- `ambiental-parecer-ambiental-para-due-diligence-em-m-a-e-aquisicao-de-imoveis` — Parecer Ambiental para Due Diligence em M&A e Aquisição de Imóveis
+- `ambiental-analise-de-passivo-ambiental-em-inventario-arrolamento-ou-partilha` — Análise de Passivo Ambiental em Inventário, Arrolamento ou Partilha
+- `ambiental-notificacao-extrajudicial-por-dano-ambiental-recomposicao-voluntaria` — Notificação Extrajudicial por Dano Ambiental — Recomposição Voluntária
+- `ambiental-contrato-de-pagamento-por-servicos-ambientais-psa-lei-14-119-2021` — Contrato de Pagamento por Serviços Ambientais (PSA — Lei 14.119/2021)
+- `ambiental-contrato-e-cessao-de-credito-de-carbono-mercado-voluntario-e-regulado` — Contrato e Cessão de Crédito de Carbono — Mercado Voluntário e Regulado
+- `ambiental-regularizacao-de-empreendimento-em-zona-costeira-e-area-marinha` — Regularização de Empreendimento em Zona Costeira e Área Marinha
+- `ambiental-licenciamento-ambiental-de-empreendimento-de-energia-renovavel-solar-e-eolica` — Licenciamento Ambiental de Empreendimento de Energia Renovável (Solar e Eólica)
+- `ambiental-defesa-em-fiscalizacao-da-marinha-por-poluicao-aquatica-normam-e-marpol` — Defesa em Fiscalização da Marinha por Poluição Aquática (NORMAM e MARPOL)
+- `ambiental-regularizacao-de-atividade-de-aquicultura-e-outorga-aquicola` — Regularização de Atividade de Aquicultura e Outorga Aquícola
+- `ambiental-recurso-contra-indeferimento-de-outorga-de-uso-de-recursos-hidricos` — Recurso contra Indeferimento de Outorga de Uso de Recursos Hídricos
+- `ambiental-acao-de-nulidade-de-licenca-ambiental` — Ação de Nulidade de Licença Ambiental
+- `ambiental-pedido-de-suspensao-de-liminar-ambiental-stj-stf-art-12-1o-lei-7-347-85` — Pedido de Suspensão de Liminar Ambiental (STJ/STF — art. 12, §1º, Lei 7.347/85)
+- `ambiental-agravo-de-instrumento-em-materia-ambiental` — Agravo de Instrumento em Matéria Ambiental
+- `ambiental-producao-antecipada-de-prova-ambiental-pericia-cautelar` — Produção Antecipada de Prova Ambiental (Perícia Cautelar)
+- `ambiental-impugnacao-de-laudo-pericial-ambiental-em-acao-judicial` — Impugnação de Laudo Pericial Ambiental em Ação Judicial
+- `ambiental-recurso-contra-decisao-de-primeira-instancia-do-ibama` — Recurso contra Decisão de Primeira Instância do IBAMA
+- `ambiental-consulta-previa-livre-e-informada-cpli-povos-indigenas-e-comunidades-tradicionais-em-licenciamento` — Consulta Prévia, Livre e Informada (CPLI) — Povos Indígenas e Comunidades Tradicionais em Licenciamento
+- `ambiental-conformidade-com-pnrs-plano-de-gerenciamento-de-residuos-solidos-lei-12-305-10` — Conformidade com PNRS — Plano de Gerenciamento de Resíduos Sólidos (Lei 12.305/10)
+- `ambiental-regularizacao-de-atividade-com-dispensa-ou-autorizacao-ambiental-simplificada` — Regularização de Atividade com Dispensa ou Autorização Ambiental Simplificada
+- `ambiental-mediacao-e-negociacao-ambiental-extrajudicial-com-orgao-ambiental` — Mediação e Negociação Ambiental Extrajudicial com Órgão Ambiental
+- `ambiental-defesa-em-processo-por-dragagem-ilegal-em-rio-lago-ou-porto` — Defesa em Processo por Dragagem Ilegal em Rio, Lago ou Porto
+- `ambiental-recurso-ao-conselho-estadual-de-meio-ambiente-contra-decisao-do-orgao-ambiental` — Recurso ao Conselho Estadual de Meio Ambiente contra Decisão do Órgão Ambiental
+- `ambiental-criacao-de-rppn-reserva-particular-do-patrimonio-natural-e-contrato-de-psa-associado` — Criação de RPPN: Reserva Particular do Patrimônio Natural e Contrato de PSA Associado
+- `ambiental-defesa-em-processo-administrativo-por-infracao-de-orgao-ambiental-estadual-cetesb-inea-fepam-etc` — Defesa em Processo Administrativo por Infração de Órgão Ambiental Estadual (CETESB, INEA, FEPAM, etc.)
+- `ambiental-acao-de-reparacao-por-dano-ambiental-em-unidade-de-conservacao` — Ação de Reparação por Dano Ambiental em Unidade de Conservação
+
+## Bancário (65)
+
+- `bancario-contestacao-de-busca-e-apreensao` — Contestação de Busca e Apreensão
+- `bancario-acao-revisional-de-contrato-bancario` — Ação Revisional de Contrato Bancário
+- `bancario-repeticao-de-indebito-bancario` — Repetição de Indébito Bancário
+- `bancario-defesa-em-execucao-com-alienacao-fiduciaria` — Defesa em Execução com Alienação Fiduciária
+- `bancario-consignacao-e-purgacao-da-mora` — Consignação e Purgação da Mora
+- `bancario-indenizacao-por-inscricao-indevida-em-cadastros-de-inadimplentes` — Indenização por Inscrição Indevida em Cadastros de Inadimplentes
+- `bancario-contestacao-de-acao-monitoria-bancaria` — Contestação de Ação Monitória Bancária
+- `bancario-renegociacao-extrajudicial-de-divida-bancaria` — Renegociação Extrajudicial de Dívida Bancária
+- `bancario-acao-de-indenizacao-por-inscricao-indevida-no-scr-banco-central` — Ação de Indenização por Inscrição Indevida no SCR (Banco Central)
+- `bancario-reclamacao-ao-banco-central-contra-instituicao-supervisionada` — Reclamação ao Banco Central contra Instituição Supervisionada
+- `bancario-acao-de-revisao-de-contrato-de-credito-imobiliario-fgts-sfh` — Ação de Revisão de Contrato de Crédito Imobiliário (FGTS/SFH)
+- `bancario-acao-contra-banco-por-fraude-em-conta-transferencia-nao-autorizada` — Ação contra Banco por Fraude em Conta (Transferência Não Autorizada)
+- `bancario-medida-cautelar-de-bloqueio-de-transacao-suspeita` — Medida Cautelar de Bloqueio de Transação Suspeita
+- `bancario-acao-de-indenizacao-por-abertura-indevida-de-conta-conta-fantasma` — Ação de Indenização por Abertura Indevida de Conta (Conta Fantasma)
+- `bancario-acao-de-revisao-de-contrato-de-credito-consignado-inss-e-servidor-publico` — Ação de Revisão de Contrato de Crédito Consignado (INSS e Servidor Público)
+- `bancario-defesa-em-acao-de-busca-e-apreensao-de-bem-financiado-com-alienacao-fiduciaria-decreto-lei-911-69` — Defesa em Ação de Busca e Apreensão de Bem Financiado com Alienação Fiduciária (Decreto-Lei 911/69)
+- `bancario-execucao-de-cedula-de-credito-bancario-ccb-lei-10-931-2004` — Execução de Cédula de Crédito Bancário (CCB — Lei 10.931/2004)
+- `bancario-contestacao-de-execucao-de-cheque-por-prescricao-ou-nulidade-cambial` — Contestação de Execução de Cheque por Prescrição ou Nulidade Cambial
+- `bancario-acao-de-execucao-de-cheque-sem-fundos` — Ação de Execução de Cheque sem Fundos
+- `bancario-habilitacao-de-credito-bancario-em-recuperacao-judicial` — Habilitação de Crédito Bancário em Recuperação Judicial
+- `bancario-habilitacao-de-credito-bancario-em-falencia` — Habilitação de Crédito Bancário em Falência
+- `bancario-acao-de-revisao-de-contrato-de-arrendamento-mercantil-leasing-financeiro` — Ação de Revisão de Contrato de Arrendamento Mercantil (Leasing Financeiro)
+- `bancario-acao-de-indenizacao-por-clonagem-de-cartao-de-credito-ou-debito` — Ação de Indenização por Clonagem de Cartão de Crédito ou Débito
+- `bancario-cancelamento-de-protesto-indevido-de-titulo-bancario` — Cancelamento de Protesto Indevido de Título Bancário
+- `bancario-acao-de-indenizacao-por-protesto-indevido-de-titulo-bancario` — Ação de Indenização por Protesto Indevido de Título Bancário
+- `bancario-impugnacao-de-quebra-de-sigilo-bancario-lc-105-2001` — Impugnação de Quebra de Sigilo Bancário (LC 105/2001)
+- `bancario-defesa-em-processo-administrativo-sancionador-do-banco-central-bacen` — Defesa em Processo Administrativo Sancionador do Banco Central (BACEN)
+- `bancario-acao-de-indenizacao-por-golpe-do-boleto-falso-phishing-bancario` — Ação de Indenização por Golpe do Boleto Falso (Phishing Bancário)
+- `bancario-acao-de-indenizacao-por-emprestimo-consignado-fraudulento-em-nome-de-idoso` — Ação de Indenização por Empréstimo Consignado Fraudulento em Nome de Idoso
+- `bancario-acao-de-prestacao-de-contas-bancaria-art-550-cpc` — Ação de Prestação de Contas Bancária (Art. 550 CPC)
+- `bancario-revisao-de-contrato-de-cheque-especial-juros-abusivos-e-spread` — Revisão de Contrato de Cheque Especial — Juros Abusivos e Spread
+- `bancario-contestacao-de-tarifas-bancarias-indevidas-res-cmn-3-919-2010` — Contestação de Tarifas Bancárias Indevidas (Res. CMN 3.919/2010)
+- `bancario-acao-de-indenizacao-por-falha-no-pix-transacao-indevida-ou-devolucao-recusada` — Ação de Indenização por Falha no Pix (Transação Indevida ou Devolução Recusada)
+- `bancario-impugnacao-de-bloqueio-de-conta-por-investigacao-de-lavagem-de-dinheiro-coaf-sisbacen` — Impugnação de Bloqueio de Conta por Investigação de Lavagem de Dinheiro (COAF/SISBACEN)
+- `bancario-defesa-em-processo-administrativo-por-infracao-cambial-regime-temporal` — Defesa em Processo Administrativo por Infração Cambial: Regime Temporal
+- `bancario-revisao-do-custo-efetivo-total-cet-em-operacao-de-credito` — Revisão do Custo Efetivo Total (CET) em Operação de Crédito
+- `bancario-cancelamento-de-contrato-bancario-por-vicio-de-consentimento-dolo-ou-erro` — Cancelamento de Contrato Bancário por Vício de Consentimento (Dolo ou Erro)
+- `bancario-acao-de-indenizacao-por-contrato-bancario-firmado-com-roubo-de-identidade` — Ação de Indenização por Contrato Bancário Firmado com Roubo de Identidade
+- `bancario-defesa-de-fiador-em-execucao-bancaria-beneficio-de-ordem-e-exoneracao` — Defesa de Fiador em Execução Bancária — Benefício de Ordem e Exoneração
+- `bancario-parecer-sobre-anatocismo-e-capitalizacao-de-juros-em-contrato-bancario-sumula-539-stj` — Parecer sobre Anatocismo e Capitalização de Juros em Contrato Bancário (Súmula 539 STJ)
+- `bancario-defesa-em-execucao-de-duplicata-em-poder-de-banco-circulacao-e-endosso` — Defesa em Execução de Duplicata em Poder de Banco: Circulação e Endosso
+- `bancario-acao-de-indenizacao-por-desconto-indevido-em-beneficio-previdenciario-pelo-banco` — Ação de Indenização por Desconto Indevido em Benefício Previdenciário pelo Banco
+- `bancario-acao-de-revisao-de-financiamento-de-veiculo-cdc-com-alienacao-fiduciaria` — Ação de Revisão de Financiamento de Veículo — CDC com Alienação Fiduciária
+- `bancario-acao-contra-fintech-por-cobranca-abusiva-em-emprestimo-digital-plataforma-peer-to-peer` — Ação contra Fintech por Cobrança Abusiva em Empréstimo Digital (Plataforma Peer-to-Peer)
+- `bancario-pedido-de-desbloqueio-de-conta-bancaria-sisbajud-penhora-on-line` — Pedido de Desbloqueio de Conta Bancária (SISBAJUD — Penhora On-line)
+- `bancario-mandado-de-seguranca-contra-decisao-judicial-de-penhora-on-line-excessiva-sisbajud` — Mandado de Segurança contra Decisão Judicial de Penhora On-line Excessiva (SISBAJUD)
+- `bancario-acao-de-indenizacao-por-mora-do-banco-na-liberacao-de-credito-imobiliario` — Ação de Indenização por Mora do Banco na Liberação de Crédito Imobiliário
+- `bancario-analise-de-cessao-de-credito-bancario-e-securitizacao` — Análise de Cessão de Crédito Bancário e Securitização
+- `bancario-elaboracao-de-contrato-de-factoring-fomento-mercantil` — Elaboração de Contrato de Factoring (Fomento Mercantil)
+- `bancario-revisao-de-contrato-de-credito-rural-cedulas-nota-de-credito-rural-e-cpr` — Revisão de Contrato de Crédito Rural: Cédulas, Nota de Crédito Rural e CPR
+- `bancario-portabilidade-de-operacao-de-credito-analise-e-impugnacao-de-obstaculo-indevido` — Portabilidade de Operação de Crédito: Análise e Impugnação de Obstáculo Indevido
+- `bancario-defesa-em-inquerito-ou-acao-penal-por-crime-contra-o-sistema-financeiro-nacional-lei-7-492-1986` — Defesa em Inquérito ou Ação Penal por Crime contra o Sistema Financeiro Nacional (Lei 7.492/1986)
+- `bancario-acao-de-nulidade-de-clausula-de-vencimento-antecipado-em-contrato-bancario` — Ação de Nulidade de Cláusula de Vencimento Antecipado em Contrato Bancário
+- `bancario-compliance-bancario-politica-de-pld-ft-prevencao-a-lavagem-de-dinheiro-e-financiamento-ao-terrorismo` — Compliance Bancário — Política de PLD/FT (Prevenção à Lavagem de Dinheiro e Financiamento ao Terrorismo)
+- `bancario-elaboracao-de-penhor-bancario-e-penhor-mercantil-como-garantia-de-operacao-de-credito` — Elaboração de Penhor Bancário e Penhor Mercantil como Garantia de Operação de Crédito
+- `bancario-defesa-em-acao-de-execucao-hipotecaria` — Defesa em Ação de Execução Hipotecária
+- `bancario-revisao-de-dados-e-score-de-credito-informacao-correcao-e-recusa-discriminatoria` — Revisão de Dados e Score de Crédito: Informação, Correção e Recusa Discriminatória
+- `bancario-acao-de-repeticao-de-indebito-por-cobranca-de-iof-indevido-em-operacao-de-credito` — Ação de Repetição de Indébito por Cobrança de IOF Indevido em Operação de Crédito
+- `bancario-elaboracao-de-nota-promissoria-vinculada-a-contrato-bancario` — Elaboração de Nota Promissória Vinculada a Contrato Bancário
+- `bancario-defesa-de-avalista-em-acao-de-execucao-cambial-bancaria` — Defesa de Avalista em Ação de Execução Cambial Bancária
+- `bancario-impugnacao-de-cessao-de-credito-bancario-oposicao-do-devedor-cedido` — Impugnação de Cessão de Crédito Bancário — Oposição do Devedor Cedido
+- `bancario-analise-de-conformidade-com-open-finance-dados-consentimento-e-seguranca` — Análise de Conformidade com Open Finance: Dados, Consentimento e Segurança
+- `bancario-acao-revisional-de-contrato-de-emprestimo-pessoal-nao-consignado-juros-abusivos` — Ação Revisional de Contrato de Empréstimo Pessoal Não Consignado — Juros Abusivos
+- `bancario-notificacao-extrajudicial-por-cobranca-abusiva-de-correspondente-bancario` — Notificação Extrajudicial por Cobrança Abusiva de Correspondente Bancário
+- `bancario-contrato-de-cessao-fiduciaria-de-direitos-creditorios-em-garantia` — Contrato de Cessão Fiduciária de Direitos Creditórios em Garantia
+
+## Cível (86)
+
+- `civel-peticao-inicial-civel` — Petição Inicial Cível
+- `civel-contestacao-civel` — Contestação Cível
+- `civel-recurso-de-apelacao-civel` — Recurso de Apelação Cível
+- `civel-analise-de-contrato-civel` — Análise de Contrato Cível
+- `civel-acordo-judicial-e-extrajudicial-civel` — Acordo Judicial e Extrajudicial Cível
+- `civel-replica-a-contestacao-civel` — Réplica à Contestação Cível
+- `civel-parecer-juridico-civel` — Parecer Jurídico Cível
+- `civel-cumprimento-de-sentenca` — Cumprimento de Sentença
+- `civel-tutela-antecipada` — Tutela Antecipada
+- `civel-tutela-cautelar-antecedente` — Tutela Cautelar Antecedente
+- `civel-tutela-antecipada-antecedente` — Tutela Antecipada Antecedente
+- `civel-execucao-de-titulo-extrajudicial` — Execução de Título Extrajudicial
+- `civel-impugnacao-ao-cumprimento-de-sentenca` — Impugnação ao Cumprimento de Sentença
+- `civel-embargos-a-execucao-civel` — Embargos à Execução Cível
+- `civel-excecao-de-pre-executividade` — Exceção de Pré-Executividade
+- `civel-agravo-de-instrumento` — Agravo de Instrumento
+- `civel-embargos-de-declaracao-civel` — Embargos de Declaração Cível
+- `civel-agravo-interno` — Agravo Interno
+- `civel-recurso-especial` — Recurso Especial
+- `civel-recurso-extraordinario` — Recurso Extraordinário
+- `civel-acao-de-cobranca` — Ação de Cobrança
+- `civel-acao-indenizatoria` — Ação Indenizatória
+- `civel-acao-de-obrigacao-de-fazer-ou-nao-fazer` — Ação de Obrigação de Fazer ou Não Fazer
+- `civel-acao-declaratoria` — Ação Declaratória
+- `civel-acao-monitoria` — Ação Monitória
+- `civel-reintegracao-de-posse` — Reintegração de Posse
+- `civel-manutencao-de-posse` — Manutenção de Posse
+- `civel-usucapiao-civel` — Usucapião Cível
+- `civel-acao-rescisoria-civel` — Ação Rescisória Cível
+- `civel-consignacao-em-pagamento` — Consignação em Pagamento
+- `civel-prestacao-de-contas` — Prestação de Contas
+- `civel-producao-antecipada-de-provas` — Produção Antecipada de Provas
+- `civel-desconsideracao-da-personalidade-juridica` — Desconsideração da Personalidade Jurídica
+- `civel-habilitacao-de-credito` — Habilitação de Crédito
+- `civel-embargos-de-terceiro` — Embargos de Terceiro
+- `civel-oposicao` — Oposição
+- `civel-mandado-de-seguranca-civel` — Mandado de Segurança Cível
+- `civel-notificacao-extrajudicial-civel` — Notificação Extrajudicial Cível
+- `civel-substabelecimento` — Substabelecimento
+- `civel-analise-de-laudo-pericial` — Análise de Laudo Pericial
+- `civel-tutela-inibitoria-impedir-ato-ilicito-futuro` — Tutela Inibitória — Impedir Ato Ilícito Futuro
+- `civel-acao-pauliana-fraude-contra-credores` — Ação Pauliana — Fraude contra Credores
+- `civel-acao-de-anulacao-de-negocio-juridico-por-vicio-de-vontade` — Ação de Anulação de Negócio Jurídico por Vício de Vontade
+- `civel-acao-de-nulidade-de-negocio-juridico` — Ação de Nulidade de Negócio Jurídico
+- `civel-acao-de-enriquecimento-sem-causa` — Ação de Enriquecimento sem Causa
+- `civel-acao-de-peticao-de-heranca` — Ação de Petição de Herança
+- `civel-acao-de-sonegados` — Ação de Sonegados
+- `civel-acao-de-reducao-de-liberalidade-inoficiosa` — Ação de Redução de Liberalidade Inoficiosa
+- `civel-acao-reivindicatoria` — Ação Reivindicatória
+- `civel-interdito-proibitorio` — Interdito Proibitório
+- `civel-acao-demarcatoria` — Ação Demarcatória
+- `civel-acao-divisoria` — Ação Divisória
+- `civel-acao-negatoria-de-servidao` — Ação Negatória de Servidão
+- `civel-acao-confessoria-de-servidao` — Ação Confessória de Servidão
+- `civel-acao-de-nunciacao-de-obra-nova-embargo-de-obra-nova` — Ação de Nunciação de Obra Nova (Embargo de Obra Nova)
+- `civel-acao-de-responsabilidade-civil-por-ato-de-terceiro-art-932-cc` — Ação de Responsabilidade Civil por Ato de Terceiro (art. 932 CC)
+- `civel-acao-de-indenizacao-por-dano-estetico` — Ação de Indenização por Dano Estético
+- `civel-acao-de-indenizacao-por-abuso-de-direito` — Ação de Indenização por Abuso de Direito
+- `civel-acao-de-regresso-e-sub-rogacao` — Ação de Regresso e Sub-rogação
+- `civel-denunciacao-da-lide` — Denunciação da Lide
+- `civel-chamamento-ao-processo` — Chamamento ao Processo
+- `civel-incidente-de-falsidade-documental` — Incidente de Falsidade Documental
+- `civel-incidente-de-fraude-a-execucao` — Incidente de Fraude à Execução
+- `civel-incidente-de-resolucao-de-demandas-repetitivas-irdr-instauracao-e-sustentacao` — Incidente de Resolução de Demandas Repetitivas (IRDR) — Instauração e Sustentação
+- `civel-reclamacao-constitucional-por-desrespeito-a-precedente-vinculante` — Reclamação Constitucional por Desrespeito a Precedente Vinculante
+- `civel-pedido-de-distincao-distinguishing-de-precedente-vinculante` — Pedido de Distinção (Distinguishing) de Precedente Vinculante
+- `civel-negocio-juridico-processual-art-190-cpc-elaboracao` — Negócio Jurídico Processual (art. 190 CPC) — Elaboração
+- `civel-excecao-de-compromisso-arbitral-arguicao-de-convencao-de-arbitragem` — Exceção de Compromisso Arbitral (Arguição de Convenção de Arbitragem)
+- `civel-impugnacao-ao-valor-da-causa` — Impugnação ao Valor da Causa
+- `civel-reconhecimento-de-prescricao-intercorrente-na-execucao` — Reconhecimento de Prescrição Intercorrente na Execução
+- `civel-penhora-online-via-sisbajud-peticao-e-impugnacao` — Penhora Online via SISBAJUD — Petição e Impugnação
+- `civel-impugnacao-a-penhora-e-pedido-de-substituicao` — Impugnação à Penhora e Pedido de Substituição
+- `civel-hasta-publica-impugnacao-a-arrematacao` — Hasta Pública — Impugnação à Arrematação
+- `civel-adjudicacao-de-bem-penhorado-pelo-exequente` — Adjudicação de Bem Penhorado pelo Exequente
+- `civel-liquidacao-de-sentenca-por-artigos` — Liquidação de Sentença por Artigos
+- `civel-liquidacao-de-sentenca-por-arbitramento` — Liquidação de Sentença por Arbitramento
+- `civel-recurso-adesivo-civel` — Recurso Adesivo Cível
+- `civel-embargos-de-divergencia-stj-stf` — Embargos de Divergência (STJ/STF)
+- `civel-acao-de-exibicao-de-documento-ou-coisa` — Ação de Exibição de Documento ou Coisa
+- `civel-prova-emprestada-peticao-de-admissao-e-impugnacao` — Prova Emprestada — Petição de Admissão e Impugnação
+- `civel-suspensao-do-processo-por-questao-prejudicial-art-313-cpc` — Suspensão do Processo por Questão Prejudicial (art. 313 CPC)
+- `civel-amicus-curiae-civel-peticao-de-habilitacao` — Amicus Curiae Cível — Petição de Habilitação
+- `civel-acao-de-responsabilidade-civil-do-estado-fazenda-publica` — Ação de Responsabilidade Civil do Estado (Fazenda Pública)
+- `civel-acao-de-repeticao-de-indebito-civil` — Ação de Repetição de Indébito Civil
+- `civel-excecao-de-litispendencia-e-coisa-julgada` — Exceção de Litispendência e Coisa Julgada
+- `civel-carta-precatoria-e-carta-de-ordem-expedicao-e-cumprimento` — Carta Precatória e Carta de Ordem — Expedição e Cumprimento
+
+## Consumidor (72)
+
+- `consumidor-peticao-inicial-consumerista` — Petição Inicial Consumerista
+- `consumidor-contestacao-em-acao-consumerista` — Contestação em Ação Consumerista
+- `consumidor-acordo-em-acao-consumerista` — Acordo em Ação Consumerista
+- `consumidor-recurso-inominado-apelacao-consumerista` — Recurso Inominado / Apelação Consumerista
+- `consumidor-notificacao-extrajudicial-consumerista` — Notificação Extrajudicial Consumerista
+- `consumidor-parecer-de-direito-do-consumidor` — Parecer de Direito do Consumidor
+- `consumidor-vicio-de-produto-ou-servico` — Vício de Produto ou Serviço
+- `consumidor-negativacao-indevida-em-cadastros-de-protecao-ao-credito` — Negativação Indevida em Cadastros de Proteção ao Crédito
+- `consumidor-superendividamento-do-consumidor` — Superendividamento do Consumidor
+- `consumidor-acao-coletiva-consumerista` — Ação Coletiva Consumerista
+- `consumidor-desconsideracao-da-personalidade-juridica-no-cdc` — Desconsideração da Personalidade Jurídica no CDC
+- `consumidor-plano-de-saude-negativa-de-cobertura` — Plano de Saúde — Negativa de Cobertura
+- `consumidor-arrependimento-em-compra-online-e-fora-do-estabelecimento` — Arrependimento em Compra Online e Fora do Estabelecimento
+- `consumidor-revisao-de-clausulas-contratuais-abusivas` — Revisão de Cláusulas Contratuais Abusivas
+- `consumidor-banco-tarifas-indevidas-e-juros-abusivos` — Banco — Tarifas Indevidas e Juros Abusivos
+- `consumidor-publicidade-enganosa-ou-abusiva` — Publicidade Enganosa ou Abusiva
+- `consumidor-recall-de-produto-e-responsabilidade-pelo-fato-do-produto` — Recall de Produto e Responsabilidade pelo Fato do Produto
+- `consumidor-defesa-em-processo-administrativo-no-procon` — Defesa em Processo Administrativo no PROCON
+- `consumidor-mandado-de-seguranca-para-tratamento-de-saude-plano-ou-sus` — Mandado de Segurança para Tratamento de Saúde (Plano ou SUS)
+- `consumidor-tutela-de-urgencia-liminar-em-acao-consumerista` — Tutela de Urgência / Liminar em Ação Consumerista
+- `consumidor-cobranca-indevida-e-repeticao-em-dobro-art-42-cdc` — Cobrança Indevida e Repetição em Dobro (Art. 42 CDC)
+- `consumidor-cobranca-vexatoria-acao-indenizatoria-art-42-cdc` — Cobrança Vexatória — Ação Indenizatória (Art. 42 CDC)
+- `consumidor-responsabilidade-do-marketplace-e-intermediario-digital` — Responsabilidade do Marketplace e Intermediário Digital
+- `consumidor-venda-casada-identificacao-e-acao-art-39-i-cdc` — Venda Casada — Identificação e Ação (Art. 39, I CDC)
+- `consumidor-cancelamento-de-contrato-de-assinatura-academia-tv-por-assinatura-clube` — Cancelamento de Contrato de Assinatura (Academia, TV por Assinatura, Clube)
+- `consumidor-rescisao-de-contrato-educacional-e-devolucao-de-valores-ies-cursos` — Rescisão de Contrato Educacional e Devolução de Valores (IES/Cursos)
+- `consumidor-entrega-atrasada-ou-nao-realizada-em-compra-online-acao-indenizatoria` — Entrega Atrasada ou Não Realizada em Compra Online — Ação Indenizatória
+- `consumidor-produto-falsificado-ou-adulterado-acao-consumerista` — Produto Falsificado ou Adulterado — Ação Consumerista
+- `consumidor-servico-de-telecomunicacoes-descumprimento-contratual-e-cobranca-indevida` — Serviço de Telecomunicações — Descumprimento Contratual e Cobrança Indevida
+- `consumidor-cancelamento-e-reembolso-de-pacote-de-viagem-turismo` — Cancelamento e Reembolso de Pacote de Viagem / Turismo
+- `consumidor-rescisao-de-consorcio-e-devolucao-das-parcelas-pagas` — Rescisão de Consórcio e Devolução das Parcelas Pagas
+- `consumidor-dano-estetico-causado-por-produto-ou-servico-de-beleza-estetica` — Dano Estético Causado por Produto ou Serviço de Beleza / Estética
+- `consumidor-calculo-de-danos-materiais-morais-e-esteticos-em-acao-consumerista` — Cálculo de Danos Materiais, Morais e Estéticos em Ação Consumerista
+- `consumidor-representacao-administrativa-a-senacon-consumidor-gov-br` — Representação Administrativa à SENACON / consumidor.gov.br
+- `consumidor-garantia-legal-e-contratual-de-produto-exercicio-dos-direitos-arts-26-e-50-cdc` — Garantia Legal e Contratual de Produto — Exercício dos Direitos (Arts. 26 e 50 CDC)
+- `consumidor-emprestimo-consignado-fraudulento-cancelamento-e-indenizacao` — Empréstimo Consignado Fraudulento — Cancelamento e Indenização
+- `consumidor-vicio-oculto-em-veiculo-usado-redibicao-e-abatimento-de-preco` — Vício Oculto em Veículo Usado — Redibição e Abatimento de Preço
+- `consumidor-responsabilidade-de-clinica-estetica-por-dano-em-procedimento` — Responsabilidade de Clínica Estética por Dano em Procedimento
+- `consumidor-seguro-negativa-de-cobertura-de-sinistro-acao-consumerista` — Seguro — Negativa de Cobertura de Sinistro — Ação Consumerista
+- `consumidor-rescisao-de-contrato-imobiliario-na-planta-pelo-adquirente-lei-13-786-2018-cdc` — Rescisão de Contrato Imobiliário na Planta pelo Adquirente (Lei 13.786/2018 + CDC)
+- `consumidor-energia-eletrica-corte-indevido-de-fornecimento-e-cobranca-por-leitura-incorreta` — Energia Elétrica — Corte Indevido de Fornecimento e Cobrança por Leitura Incorreta
+- `consumidor-auditoria-de-contrato-de-adesao-para-identificar-clausulas-abusivas-art-51-cdc` — Auditoria de Contrato de Adesão para Identificar Cláusulas Abusivas (Art. 51 CDC)
+- `consumidor-defesa-do-fornecedor-em-acao-consumerista-causas-excludentes-de-responsabilidade` — Defesa do Fornecedor em Ação Consumerista — Causas Excludentes de Responsabilidade
+- `consumidor-requerimento-de-inversao-do-onus-da-prova-art-6o-viii-cdc` — Requerimento de Inversão do Ônus da Prova (Art. 6º, VIII CDC)
+- `consumidor-analise-de-decadencia-e-prescricao-em-demanda-consumerista-arts-26-e-27-cdc` — Análise de Decadência e Prescrição em Demanda Consumerista (Arts. 26 e 27 CDC)
+- `consumidor-reajuste-abusivo-de-mensalidade-de-plano-de-saude-acao-revisional` — Reajuste Abusivo de Mensalidade de Plano de Saúde — Ação Revisional
+- `consumidor-portabilidade-de-carencia-entre-planos-de-saude-impugnacao-de-recusa` — Portabilidade de Carência entre Planos de Saúde — Impugnação de Recusa
+- `consumidor-cancelamento-unilateral-de-plano-de-saude-pelo-operador-acao-de-manutencao` — Cancelamento Unilateral de Plano de Saúde pelo Operador — Ação de Manutenção
+- `consumidor-violacao-do-dever-de-informacao-rotulagem-e-embalagem-deficiente-art-31-cdc` — Violação do Dever de Informação — Rotulagem e Embalagem Deficiente (Art. 31 CDC)
+- `consumidor-responsabilidade-solidaria-na-cadeia-de-fornecimento-arts-18-e-25-cdc` — Responsabilidade Solidária na Cadeia de Fornecimento (Arts. 18 e 25 CDC)
+- `consumidor-protesto-indevido-de-titulo-ou-boleto-por-fornecedor-acao-de-cancelamento-e-indenizacao` — Protesto Indevido de Título ou Boleto por Fornecedor — Ação de Cancelamento e Indenização
+- `consumidor-clausula-de-arbitragem-em-contrato-de-consumo-analise-de-validade-art-51-vii-cdc` — Cláusula de Arbitragem em Contrato de Consumo — Análise de Validade (Art. 51, VII CDC)
+- `consumidor-fraude-em-compra-online-phishing-site-clonado-acao-contra-banco-ou-plataforma` — Fraude em Compra Online (Phishing, Site Clonado) — Ação contra Banco ou Plataforma
+- `consumidor-cobranca-pos-cancelamento-de-servico-digital-streaming-app-assinatura` — Cobrança Pós-Cancelamento de Serviço Digital (Streaming, App, Assinatura)
+- `consumidor-incidencia-do-cdc-entre-empresas-finalismo-mitigado-parecer` — Incidência do CDC entre Empresas — Finalismo Mitigado — Parecer
+- `consumidor-cumprimento-da-oferta-anuncio-acao-de-exigencia-arts-30-e-35-cdc` — Cumprimento da Oferta / Anúncio — Ação de Exigência (Arts. 30 e 35 CDC)
+- `consumidor-acao-regressiva-do-comerciante-contra-o-fabricante-produtor-art-13-paragrafo-unico-cdc` — Ação Regressiva do Comerciante contra o Fabricante / Produtor (Art. 13, Parágrafo Único CDC)
+- `consumidor-repactuacao-de-dividas-do-superendividado-processo-judicial-lei-14-181-2021` — Repactuação de Dívidas do Superendividado — Processo Judicial (Lei 14.181/2021)
+- `consumidor-plano-odontologico-negativa-de-cobertura-e-acao-de-obrigacao-de-fazer` — Plano Odontológico — Negativa de Cobertura e Ação de Obrigação de Fazer
+- `consumidor-habilitacao-de-credito-do-consumidor-em-recuperacao-judicial-ou-falencia-do-fornecedor` — Habilitação de Crédito do Consumidor em Recuperação Judicial ou Falência do Fornecedor
+- `consumidor-liminar-para-restabelecimento-de-servico-essencial-cortado-ilegalmente` — Liminar para Restabelecimento de Serviço Essencial Cortado Ilegalmente
+- `consumidor-responsabilidade-pelo-vicio-do-servico-reexecucao-ou-restituicao-art-20-cdc` — Responsabilidade pelo Vício do Serviço — Reexecução ou Restituição (Art. 20 CDC)
+- `consumidor-denuncia-a-anatel-por-descumprimento-de-obrigacoes-de-qualidade-de-servico` — Denúncia à ANATEL por Descumprimento de Obrigações de Qualidade de Serviço
+- `consumidor-peticao-de-habilitacao-em-liquidacao-de-sentenca-coletiva-consumerista` — Petição de Habilitação em Liquidação de Sentença Coletiva Consumerista
+- `consumidor-mediacao-e-conciliacao-pre-processual-consumerista-procon-cejusc-consumidor-gov-br` — Mediação e Conciliação Pré-Processual Consumerista (PROCON, CEJUSC, consumidor.gov.br)
+- `consumidor-produto-entregue-em-desconformidade-com-o-anunciado-acao-de-conformidade-ou-restituicao` — Produto Entregue em Desconformidade com o Anunciado — Ação de Conformidade ou Restituição
+- `consumidor-fraude-em-app-de-delivery-acao-indenizatoria-contra-plataforma-e-restaurante` — Fraude em App de Delivery — Ação Indenizatória contra Plataforma e Restaurante
+- `consumidor-carencia-abusiva-em-plano-de-saude-acao-de-cobertura-imediata` — Carência Abusiva em Plano de Saúde — Ação de Cobertura Imediata
+- `consumidor-acao-de-substituicao-de-produto-ou-restituicao-do-preco-opcoes-do-art-18-1o-cdc` — Ação de Substituição de Produto ou Restituição do Preço — Opções do Art. 18 §1º CDC
+- `consumidor-embargos-de-declaracao-em-processo-consumerista` — Embargos de Declaração em Processo Consumerista
+- `consumidor-agravo-de-instrumento-em-acao-consumerista` — Agravo de Instrumento em Ação Consumerista
+- `consumidor-resposta-a-reclamacao-no-procon-defesa-do-fornecedor` — Resposta à Reclamação no PROCON — Defesa do Fornecedor
+
+## Contratos (74)
+
+- `contratos-elaboracao-de-contrato` — Elaboracao de Contrato
+- `contratos-analise-e-auditoria-de-contrato` — Análise e Auditoria de Contrato
+- `contratos-distrato-e-rescisao-contratual` — Distrato e Rescisão Contratual
+- `contratos-aditivo-contratual` — Aditivo Contratual
+- `contratos-notificacao-de-descumprimento-contratual` — Notificacao de Descumprimento Contratual
+- `contratos-parecer-sobre-contrato` — Parecer sobre Contrato
+- `contratos-nda-acordo-de-confidencialidade` — NDA — Acordo de Confidencialidade
+- `contratos-contrato-de-prestacao-de-servicos` — Contrato de Prestacao de Servicos
+- `contratos-contrato-de-representacao-comercial` — Contrato de Representacao Comercial
+- `contratos-contrato-de-franquia-e-circular-de-oferta-de-franquia-cof` — Contrato de Franquia e Circular de Oferta de Franquia (COF)
+- `contratos-contrato-de-agencia-e-distribuicao` — Contrato de Agencia e Distribuicao
+- `contratos-contrato-de-licenca-de-software-e-saas` — Contrato de Licenca de Software e SaaS
+- `contratos-sla-acordo-de-nivel-de-servico` — SLA — Acordo de Nivel de Servico
+- `contratos-cessao-de-direitos` — Cessao de Direitos
+- `contratos-mou-memorando-de-entendimentos` — MOU — Memorando de Entendimentos
+- `contratos-contrato-de-parceria-e-joint-venture` — Contrato de Parceria e Joint Venture
+- `contratos-contrato-de-locacao-comercial` — Contrato de Locação Comercial
+- `contratos-contrato-de-prestacao-de-servicos-pj` — Contrato de Prestação de Serviços PJ
+- `contratos-contrato-de-comodato` — Contrato de Comodato
+- `contratos-termo-de-responsabilidade` — Termo de Responsabilidade
+- `contratos-clausula-penal-elaboracao-e-revisao` — Cláusula Penal — Elaboração e Revisão
+- `contratos-contrato-de-compra-e-venda-empresarial` — Contrato de Compra e Venda Empresarial
+- `contratos-acao-de-resolucao-contratual-por-inadimplemento` — Ação de Resolução Contratual por Inadimplemento
+- `contratos-acao-de-revisao-contratual-por-onerosidade-excessiva` — Ação de Revisão Contratual por Onerosidade Excessiva
+- `contratos-acao-de-anulacao-de-contrato-por-vicio-de-consentimento` — Ação de Anulação de Contrato por Vício de Consentimento
+- `contratos-acao-de-nulidade-absoluta-de-contrato` — Ação de Nulidade Absoluta de Contrato
+- `contratos-exceptio-non-adimpleti-contractus-excecao-de-contrato-nao-cumprido` — Exceptio Non Adimpleti Contractus — Exceção de Contrato Não Cumprido
+- `contratos-resilicao-unilateral-de-contrato-notificacao-e-efeitos` — Resilição Unilateral de Contrato — Notificação e Efeitos
+- `contratos-denuncia-de-contrato-por-prazo-indeterminado` — Denúncia de Contrato por Prazo Indeterminado
+- `contratos-novacao-contratual-elaboracao-e-analise` — Novação Contratual — Elaboração e Análise
+- `contratos-confissao-de-divida-com-eficacia-de-titulo-executivo` — Confissão de Dívida com Eficácia de Título Executivo
+- `contratos-interpelacao-judicial-ou-extrajudicial-para-constituicao-em-mora` — Interpelação Judicial ou Extrajudicial para Constituição em Mora
+- `contratos-clausula-de-nao-concorrencia-elaboracao-e-revisao` — Cláusula de Não Concorrência — Elaboração e Revisão
+- `contratos-clausula-de-nao-solicitacao-non-solicitation-elaboracao-e-revisao` — Cláusula de Não Solicitação (Non-Solicitation) — Elaboração e Revisão
+- `contratos-clausula-de-force-majeure-e-caso-fortuito-analise-e-redacao` — Cláusula de Force Majeure e Caso Fortuito — Análise e Redação
+- `contratos-clausula-de-hardship-analise-e-redacao` — Cláusula de Hardship — Análise e Redação
+- `contratos-clausula-de-limitacao-e-exclusao-de-responsabilidade-civil` — Cláusula de Limitação e Exclusão de Responsabilidade Civil
+- `contratos-clausula-de-exclusividade-contratual-analise-e-redacao` — Cláusula de Exclusividade Contratual — Análise e Redação
+- `contratos-clausula-de-revisao-de-preco-e-reajuste-contratual` — Cláusula de Revisão de Preço e Reajuste Contratual
+- `contratos-representations-and-warranties-elaboracao-e-revisao` — Representations and Warranties — Elaboração e Revisão
+- `contratos-clausula-de-material-adverse-change-mac-analise-e-redacao` — Cláusula de Material Adverse Change (MAC) — Análise e Redação
+- `contratos-earn-out-clausula-e-analise` — Earn-Out — Cláusula e Análise
+- `contratos-contrato-de-empreitada-civil` — Contrato de Empreitada Civil
+- `contratos-contrato-de-mutuo-com-juros` — Contrato de Mútuo com Juros
+- `contratos-contrato-de-fianca` — Contrato de Fiança
+- `contratos-contrato-de-arrendamento-mercantil-leasing` — Contrato de Arrendamento Mercantil (Leasing)
+- `contratos-contrato-de-alienacao-fiduciaria-de-bem-movel` — Contrato de Alienação Fiduciária de Bem Móvel
+- `contratos-contrato-de-trespasse-compra-e-venda-de-estabelecimento-empresarial` — Contrato de Trespasse — Compra e Venda de Estabelecimento Empresarial
+- `contratos-contrato-de-faturizacao-factoring` — Contrato de Faturização (Factoring)
+- `contratos-contrato-de-cessao-de-credito` — Contrato de Cessão de Crédito
+- `contratos-contrato-de-conta-vinculada-escrow` — Contrato de Conta Vinculada (Escrow)
+- `contratos-contrato-de-transporte-de-cargas` — Contrato de Transporte de Cargas
+- `contratos-contrato-de-patrocinio-e-sponsorship` — Contrato de Patrocínio e Sponsorship
+- `contratos-contrato-de-gestao-empresarial-management-agreement` — Contrato de Gestão Empresarial (Management Agreement)
+- `contratos-contrato-de-consorcio-empresarial` — Contrato de Consórcio Empresarial
+- `contratos-contrato-de-sociedade-em-conta-de-participacao-scp` — Contrato de Sociedade em Conta de Participação (SCP)
+- `contratos-contrato-de-cessao-de-direitos-de-imagem` — Contrato de Cessão de Direitos de Imagem
+- `contratos-contrato-de-know-how-e-transferencia-de-tecnologia` — Contrato de Know-How e Transferência de Tecnologia
+- `contratos-contrato-de-licenca-ou-cessao-de-marca` — Contrato de Licença ou Cessão de Marca
+- `contratos-clausula-compromissoria-e-convencao-de-arbitragem-analise-e-redacao` — Cláusula Compromissória e Convenção de Arbitragem — Análise e Redação
+- `contratos-instauracao-e-gestao-de-procedimento-arbitral` — Instauração e Gestão de Procedimento Arbitral
+- `contratos-mediacao-contratual-previa-convocacao-e-conducao` — Mediação Contratual Prévia — Convocação e Condução
+- `contratos-auditoria-de-carteira-de-contratos-due-diligence-contratual` — Auditoria de Carteira de Contratos (Due Diligence Contratual)
+- `contratos-matriz-de-risco-contratual` — Matriz de Risco Contratual
+- `contratos-contrato-de-prestacao-de-servicos-educacionais` — Contrato de Prestação de Serviços Educacionais
+- `contratos-termo-de-acordo-e-quitacao-contratual` — Termo de Acordo e Quitação Contratual
+- `contratos-sub-rogacao-e-assuncao-de-divida-contratual` — Sub-rogação e Assunção de Dívida Contratual
+- `contratos-compensacao-de-dividas-contratuais` — Compensação de Dívidas Contratuais
+- `contratos-analise-de-validade-e-eficacia-de-clausula-de-eleicao-de-foro` — Análise de Validade e Eficácia de Cláusula de Eleição de Foro
+- `contratos-protesto-de-titulo-contratual-e-instrumentos-de-credito` — Protesto de Título Contratual e Instrumentos de Crédito
+- `contratos-contrato-de-deposito-elaboracao-e-analise` — Contrato de Depósito — Elaboração e Análise
+- `contratos-acao-de-cobranca-de-honorarios-contratuais-advocaticios-ou-profissionais-liberais` — Ação de Cobrança de Honorários Contratuais (Advocatícios ou Profissionais Liberais)
+- `contratos-contrato-de-obras-publicas-analise-de-edital-e-minuta-lei-14-133-21` — Contrato de Obras Públicas — Análise de Edital e Minuta (Lei 14.133/21)
+- `contratos-contrato-internacional-de-compra-e-venda-cisg-e-incoterms` — Contrato Internacional de Compra e Venda (CISG e Incoterms)
+
+## Desportivo (65)
+
+- `desportivo-contrato-de-atleta-profissional` — Contrato de Atleta Profissional
+- `desportivo-recurso-ao-stjd` — Recurso ao STJD
+- `desportivo-defesa-disciplinar-perante-federacao-desportiva` — Defesa Disciplinar perante Federação Desportiva
+- `desportivo-contrato-de-patrocinio-e-cessao-de-imagem-de-atleta` — Contrato de Patrocínio e Cessão de Imagem de Atleta
+- `desportivo-recurso-em-processo-antidoping` — Recurso em Processo Antidoping
+- `desportivo-rescisao-de-contrato-desportivo` — Rescisão de Contrato Desportivo
+- `desportivo-acao-de-cobranca-de-luvas-e-premiacoes` — Ação de Cobrança de Luvas e Premiações
+- `desportivo-acao-de-indenizacao-por-lesao-esportiva` — Ação de Indenização por Lesão Esportiva
+- `desportivo-medidas-contra-suspensao-de-atleta-garantia-desportiva-e-tutela-judicial` — Medidas contra Suspensão de Atleta: Garantia Desportiva e Tutela Judicial
+- `desportivo-contrato-de-agenciamento-desportivo` — Contrato de Agenciamento Desportivo
+- `desportivo-acao-de-nulidade-de-transferencia-internacional-de-atleta` — Ação de Nulidade de Transferência Internacional de Atleta
+- `desportivo-recurso-ao-tas-cas-tribunal-arbitral-do-esporte` — Recurso ao TAS/CAS (Tribunal Arbitral do Esporte)
+- `desportivo-contrato-de-emprestimo-cessao-temporaria-de-atleta` — Contrato de Empréstimo (Cessão Temporária) de Atleta
+- `desportivo-contrato-de-formacao-desportiva-atleta-menor` — Contrato de Formação Desportiva (Atleta Menor)
+- `desportivo-contrato-de-tecnico-treinador-desportivo` — Contrato de Técnico/Treinador Desportivo
+- `desportivo-contrato-de-naming-rights-de-estadio-ou-arena-esportiva` — Contrato de Naming Rights de Estádio ou Arena Esportiva
+- `desportivo-licenca-de-uso-de-marca-escudo-e-propriedade-intelectual-de-clube` — Licença de Uso de Marca, Escudo e Propriedade Intelectual de Clube
+- `desportivo-constituicao-de-saf-sociedade-anonima-do-futebol-lei-14-193-2021` — Constituição de SAF — Sociedade Anônima do Futebol (Lei 14.193/2021)
+- `desportivo-adesao-ao-profut-e-regularizacao-fiscal-e-trabalhista-de-clube` — Adesão ao PROFUT e Regularização Fiscal e Trabalhista de Clube
+- `desportivo-recuperacao-judicial-de-clube-desportivo-ou-saf` — Recuperação Judicial de Clube Desportivo ou SAF
+- `desportivo-acordo-de-acionistas-de-saf-shareholders-agreement` — Acordo de Acionistas de SAF (Shareholders' Agreement)
+- `desportivo-demanda-no-fifa-dispute-resolution-chamber-drc` — Demanda no FIFA Dispute Resolution Chamber (DRC)
+- `desportivo-demanda-na-camara-do-estatuto-do-jogador-da-fifa-players-status-chamber` — Demanda na Câmara do Estatuto do Jogador da FIFA (Players' Status Chamber)
+- `desportivo-requerimento-de-mecanismo-de-solidariedade-fifa-solidarity-mechanism` — Requerimento de Mecanismo de Solidariedade FIFA (Solidarity Mechanism)
+- `desportivo-impugnacao-de-international-transfer-certificate-itc-ou-bloqueio-de-registro` — Impugnação de International Transfer Certificate (ITC) ou Bloqueio de Registro
+- `desportivo-acao-de-cobranca-de-direito-de-formacao-training-compensation-fifa` — Ação de Cobrança de Direito de Formação (Training Compensation — FIFA)
+- `desportivo-clausula-indenizatoria-desportiva-elaboracao-e-revisao-art-28-lei-pele` — Cláusula Indenizatória Desportiva — Elaboração e Revisão (art. 28 Lei Pelé)
+- `desportivo-analise-de-investimento-no-futebol-vedacao-ao-tpo-e-estruturas-permitidas` — Análise de Investimento no Futebol: Vedação ao TPO e Estruturas Permitidas
+- `desportivo-requerimento-de-medida-cautelar-urgente-no-tas-cas` — Requerimento de Medida Cautelar Urgente no TAS/CAS
+- `desportivo-recurso-ao-tjd-tribunal-de-justica-desportiva-estadual` — Recurso ao TJD — Tribunal de Justiça Desportiva Estadual
+- `desportivo-defesa-em-processo-por-manipulacao-de-resultado-match-fixing` — Defesa em Processo por Manipulação de Resultado (Match Fixing)
+- `desportivo-representacao-por-infracao-de-arbitro-de-futebol-perante-cbf-federacao` — Representação por Infração de Árbitro de Futebol perante CBF/Federação
+- `desportivo-acao-de-indenizacao-por-uso-indevido-de-direito-de-arena-art-42-lei-pele` — Ação de Indenização por Uso Indevido de Direito de Arena (art. 42 Lei Pelé)
+- `desportivo-disputa-sobre-direitos-de-transmissao-esportiva-broadcasting-rights` — Disputa sobre Direitos de Transmissão Esportiva (Broadcasting Rights)
+- `desportivo-defesa-de-clube-em-acao-de-torcedor-regime-temporal-e-lei-geral-do-esporte` — Defesa de Clube em Ação de Torcedor: Regime Temporal e Lei Geral do Esporte
+- `desportivo-acao-de-indenizacao-por-violencia-em-estadio-responsabilidade-objetiva-do-clube` — Ação de Indenização por Violência em Estádio — Responsabilidade Objetiva do Clube
+- `desportivo-recurso-contra-interdicao-ou-fechamento-de-estadio-por-autoridade-desportiva` — Recurso contra Interdição ou Fechamento de Estádio por Autoridade Desportiva
+- `desportivo-planejamento-tributario-para-atleta-profissional-pj-de-imagem-e-remuneracao` — Planejamento Tributário para Atleta Profissional (PJ de Imagem e Remuneração)
+- `desportivo-tributacao-de-transferencia-internacional-de-atleta-irrf-e-iof` — Tributação de Transferência Internacional de Atleta (IRRF e IOF)
+- `desportivo-captacao-de-recursos-via-lei-de-incentivo-ao-esporte-lc-222-2025` — Captação de Recursos via Lei de Incentivo ao Esporte (LC 222/2025)
+- `desportivo-autorizacao-de-trabalho-e-visto-vitem-v-para-atleta-estrangeiro` — Autorização de Trabalho e Visto VITEM V para Atleta Estrangeiro
+- `desportivo-regularizacao-migratoria-de-atleta-estrangeiro-crnm-e-renovacao` — Regularização Migratória de Atleta Estrangeiro (CRNM e Renovação)
+- `desportivo-defesa-em-processo-antidoping-perante-a-abcd-autoridade-brasileira-de-controle-de-dopagem` — Defesa em Processo Antidoping perante a ABCD (Autoridade Brasileira de Controle de Dopagem)
+- `desportivo-pedido-de-aut-autorizacao-de-uso-terapeutico-wada-abcd` — Pedido de AUT — Autorização de Uso Terapêutico (WADA/ABCD)
+- `desportivo-impugnacao-de-analise-de-amostra-b-em-controle-antidoping` — Impugnação de Análise de Amostra B em Controle Antidoping
+- `desportivo-rescisao-indireta-por-atraso-salarial-de-atleta-art-31-lei-pele` — Rescisão Indireta por Atraso Salarial de Atleta (art. 31 Lei Pelé)
+- `desportivo-acao-de-indenizacao-por-rescisao-unilateral-imotivada-de-contrato-pelo-clube` — Ação de Indenização por Rescisão Unilateral Imotivada de Contrato pelo Clube
+- `desportivo-acao-de-responsabilidade-civil-de-clube-por-acidente-em-competicao-ou-treinamento` — Ação de Responsabilidade Civil de Clube por Acidente em Competição ou Treinamento
+- `desportivo-atividade-esportiva-de-crianca-menor-de-14-anos-protecao-e-limites-de-autorizacao-judicial` — Atividade Esportiva de Criança Menor de 14 Anos: Proteção e Limites de Autorização Judicial
+- `desportivo-defesa-e-recurso-disciplinar-perante-a-conmebol` — Defesa e Recurso Disciplinar perante a CONMEBOL
+- `desportivo-defesa-de-clube-em-processo-disciplinar-por-conduta-de-torcida-responsabilidade-objetiva-cbjd` — Defesa de Clube em Processo Disciplinar por Conduta de Torcida (Responsabilidade Objetiva CBJD)
+- `desportivo-auditoria-juridica-due-diligence-de-clube-desportivo-para-investimento-ou-saf` — Auditoria Jurídica (Due Diligence) de Clube Desportivo para Investimento ou SAF
+- `desportivo-mediacao-de-conflitos-desportivos-e-acordo-patrimonial` — Mediação de Conflitos Desportivos e Acordo Patrimonial
+- `desportivo-contrato-de-licenca-de-imagem-de-atleta-para-games-nft-e-metaverso` — Contrato de Licença de Imagem de Atleta para Games, NFT e Metaverso
+- `desportivo-registro-e-protecao-de-nome-e-marca-desportiva-no-inpi` — Registro e Proteção de Nome e Marca Desportiva no INPI
+- `desportivo-contrato-de-representacao-de-atleta-por-agente-fifa-intermediario` — Contrato de Representação de Atleta por Agente FIFA (Intermediário)
+- `desportivo-defesa-em-processo-disciplinar-da-fifa-por-infracao-ao-ffar-regulamento-de-agentes` — Defesa em Processo Disciplinar da FIFA por Infração ao FFAR (Regulamento de Agentes)
+- `desportivo-representacao-por-escalacao-irregular-de-atleta` — Representação por Escalação Irregular de Atleta
+- `desportivo-acao-de-cobranca-de-percentual-de-transferencia-futura-sell-on-clause` — Ação de Cobrança de Percentual de Transferência Futura (Sell-On Clause)
+- `desportivo-habilitacao-de-credito-desportivo-em-recuperacao-judicial-ou-falencia-de-clube` — Habilitação de Crédito Desportivo em Recuperação Judicial ou Falência de Clube
+- `desportivo-contrato-de-organizacao-de-evento-esportivo-championship-agreement` — Contrato de Organização de Evento Esportivo (Championship Agreement)
+- `desportivo-representacao-e-defesa-perante-o-comite-de-etica-da-fifa` — Representação e Defesa perante o Comitê de Ética da FIFA
+- `desportivo-analise-de-regulamento-de-competicao-e-impugnacao-de-norma-desportiva` — Análise de Regulamento de Competição e Impugnação de Norma Desportiva
+- `desportivo-seguro-desportivo-obrigatorio-analise-de-apolice-e-cobranca-de-sinistro` — Seguro Desportivo Obrigatório — Análise de Apólice e Cobrança de Sinistro
+- `desportivo-defesa-de-atleta-paralimpico-em-processo-de-classificacao-funcional` — Defesa de Atleta Paralímpico em Processo de Classificação Funcional
+
+## Digital/LGPD (73)
+
+- `digital-notificacao-de-incidente-lgpd` — Notificação de Incidente LGPD
+- `digital-politica-de-privacidade-e-termos-de-uso` — Política de Privacidade e Termos de Uso
+- `digital-remocao-de-conteudo-e-direito-ao-esquecimento` — Remoção de Conteúdo e Direito ao Esquecimento
+- `digital-defesa-administrativa-anpd` — Defesa Administrativa ANPD
+- `digital-resposta-a-titular-de-dados` — Resposta a Titular de Dados
+- `digital-contrato-dpa-com-operador-de-dados` — Contrato DPA com Operador de Dados
+- `digital-indenizacao-por-vazamento-de-dados` — Indenização por Vazamento de Dados
+- `digital-denuncia-de-crime-cibernetico` — Denúncia de Crime Cibernético
+- `digital-restauracao-de-conta-em-rede-social` — Restauração de Conta em Rede Social
+- `digital-acao-de-indenizacao-por-calunia-difamacao-em-redes-sociais` — Ação de Indenização por Calúnia/Difamação em Redes Sociais
+- `digital-medida-cautelar-de-suspensao-de-perfil-falso-impersonation` — Medida Cautelar de Suspensão de Perfil Falso (Impersonation)
+- `digital-contrato-de-desenvolvimento-de-software-saas` — Contrato de Desenvolvimento de Software (SaaS)
+- `digital-contrato-de-influenciador-digital-publicidade` — Contrato de Influenciador Digital (Publicidade)
+- `digital-acao-contra-plataforma-por-remocao-indevida-de-conteudo` — Ação contra Plataforma por Remoção Indevida de Conteúdo
+- `digital-impugnacao-de-auto-de-infracao-anpd` — Impugnação de Auto de Infração ANPD
+- `digital-acao-de-indenizacao-por-deep-fake-uso-nao-autorizado-de-imagem` — Ação de Indenização por Deep Fake (Uso Não Autorizado de Imagem)
+- `digital-notificacao-extrajudicial-por-violacao-de-direitos-autorais-online` — Notificação Extrajudicial por Violação de Direitos Autorais Online
+- `digital-dsar-resposta-a-requisicao-de-titular-de-dados` — DSAR — Resposta a Requisição de Titular de Dados
+- `digital-relatorio-de-impacto-a-protecao-de-dados-ripd-art-38-lgpd` — Relatório de Impacto à Proteção de Dados (RIPD) — Art. 38 LGPD
+- `digital-programa-de-governanca-em-privacidade-accountability-lgpd-art-50` — Programa de Governança em Privacidade (Accountability) — LGPD Art. 50
+- `digital-contrato-de-transferencia-internacional-de-dados-pessoais` — Contrato de Transferência Internacional de Dados Pessoais
+- `digital-avaliacao-de-base-legal-para-tratamento-de-dados-pessoais` — Avaliação de Base Legal para Tratamento de Dados Pessoais
+- `digital-pedido-de-revisao-de-decisao-automatizada-lgpd-art-20` — Pedido de Revisão de Decisão Automatizada — LGPD Art. 20
+- `digital-nomeacao-e-regulamento-interno-do-encarregado-de-dados-dpo-lgpd-art-41` — Nomeação e Regulamento Interno do Encarregado de Dados (DPO) — LGPD Art. 41
+- `digital-defesa-em-processo-sancionatorio-anpd-fase-de-instrucao-e-alegacoes-finais` — Defesa em Processo Sancionatório ANPD — Fase de Instrução e Alegações Finais
+- `digital-auditoria-de-conformidade-lgpd-mapeamento-de-dados-e-gap-analysis` — Auditoria de Conformidade LGPD — Mapeamento de Dados e Gap Analysis
+- `digital-defesa-em-crime-de-invasao-de-dispositivo-informatico-art-154-a-cp` — Defesa em Crime de Invasão de Dispositivo Informático — Art. 154-A CP
+- `digital-acao-de-indenizacao-por-estelionato-digital-pix-fraudado-e-phishing` — Ação de Indenização por Estelionato Digital — PIX Fraudado e Phishing
+- `digital-defesa-em-crime-de-fraude-eletronica-art-171-2o-a-cp-lei-14-155-2021` — Defesa em Crime de Fraude Eletrônica — Art. 171 §2º-A CP (Lei 14.155/2021)
+- `digital-acao-civel-por-divulgacao-nao-consentida-de-conteudo-intimo` — Ação Cível por Divulgação Não Consentida de Conteúdo Íntimo
+- `digital-notificacao-extrajudicial-por-sextorsao-e-extorsao-digital` — Notificação Extrajudicial por Sextorsão e Extorsão Digital
+- `digital-defesa-em-crime-de-pornografia-infantil-por-internet-eca-arts-241-a-e-241-b` — Defesa em Crime de Pornografia Infantil por Internet — ECA Arts. 241-A e 241-B
+- `digital-representacao-criminal-por-cyberstalking-art-147-a-cp` — Representação Criminal por Cyberstalking — Art. 147-A CP
+- `digital-pedido-judicial-de-identificacao-de-usuario-anonimo-marco-civil-art-22` — Pedido Judicial de Identificação de Usuário Anônimo — Marco Civil Art. 22
+- `digital-notificacao-de-takedown-para-retirada-de-conteudo-marco-civil-arts-19-e-21` — Notificação de Takedown para Retirada de Conteúdo — Marco Civil Arts. 19 e 21
+- `digital-tutela-cautelar-antecedente-de-remocao-de-conteudo-digital` — Tutela Cautelar Antecedente de Remoção de Conteúdo Digital
+- `digital-analise-de-responsabilidade-civil-de-plataforma-digital-por-conteudo-de-terceiro` — Análise de Responsabilidade Civil de Plataforma Digital por Conteúdo de Terceiro
+- `digital-defesa-de-plataforma-digital-em-acao-por-conteudo-de-usuario-marco-civil-art-19` — Defesa de Plataforma Digital em Ação por Conteúdo de Usuário — Marco Civil Art. 19
+- `digital-acao-de-indenizacao-contra-marketplace-por-produto-falsificado` — Ação de Indenização contra Marketplace por Produto Falsificado
+- `digital-acao-de-indenizacao-contra-marketplace-por-suspensao-indevida-de-conta-de-vendedor` — Ação de Indenização contra Marketplace por Suspensão Indevida de Conta de Vendedor
+- `digital-analise-de-compliance-de-e-commerce-cdc-decreto-7-962-2013-e-lgpd` — Análise de Compliance de E-commerce — CDC, Decreto 7.962/2013 e LGPD
+- `digital-registro-de-software-no-inpi-lei-9-609-1998` — Registro de Software no INPI — Lei 9.609/1998
+- `digital-analise-de-licenca-open-source-compliance-e-risco-de-copyleft-gpl-mit-apache` — Análise de Licença Open Source — Compliance e Risco de Copyleft (GPL/MIT/Apache)
+- `digital-defesa-em-acao-de-violacao-de-direito-autoral-de-software` — Defesa em Ação de Violação de Direito Autoral de Software
+- `digital-recuperacao-de-nome-de-dominio-por-cybersquatting-procedimento-saci-adm-br` — Recuperação de Nome de Domínio por Cybersquatting — Procedimento SACI-Adm (.br)
+- `digital-contrato-de-licenca-de-api-termos-de-uso-para-desenvolvedores` — Contrato de Licença de API — Termos de Uso para Desenvolvedores
+- `digital-protecao-de-banco-de-dados-como-obra-intelectual-lei-9-610-1998-art-87` — Proteção de Banco de Dados como Obra Intelectual — Lei 9.610/1998 Art. 87
+- `digital-contrato-de-safe-simple-agreement-for-future-equity-adaptado-ao-direito-brasileiro` — Contrato de SAFE (Simple Agreement for Future Equity) Adaptado ao Direito Brasileiro
+- `digital-elaboracao-de-vesting-de-fundadores-cliff-aceleracao-e-saida-compulsoria` — Elaboração de Vesting de Fundadores — Cliff, Aceleração e Saída Compulsória
+- `digital-due-diligence-juridica-em-startup-data-room-digital` — Due Diligence Jurídica em Startup — Data Room Digital
+- `digital-contrato-de-white-label-de-software` — Contrato de White Label de Software
+- `digital-analise-de-enquadramento-no-marco-legal-das-startups-lei-182-2021` — Análise de Enquadramento no Marco Legal das Startups — Lei 182/2021
+- `digital-analise-juridica-de-token-como-valor-mobiliario-lei-14-478-2022-e-cvm` — Análise Jurídica de Token como Valor Mobiliário — Lei 14.478/2022 e CVM
+- `digital-acao-de-indenizacao-por-fraude-em-exchange-de-criptomoedas` — Ação de Indenização por Fraude em Exchange de Criptomoedas
+- `digital-analise-juridica-de-smart-contract-validade-execucao-e-riscos` — Análise Jurídica de Smart Contract — Validade, Execução e Riscos
+- `digital-defesa-em-processo-administrativo-cvm-sobre-oferta-irregular-de-criptoativos` — Defesa em Processo Administrativo CVM sobre Oferta Irregular de Criptoativos
+- `digital-recurso-contra-multa-da-anatel-processo-administrativo-de-sancao` — Recurso contra Multa da ANATEL — Processo Administrativo de Sanção
+- `digital-acao-de-indenizacao-contra-operadora-de-telecom-por-falha-de-servico-lgt-e-cdc` — Ação de Indenização contra Operadora de Telecom por Falha de Serviço — LGT e CDC
+- `digital-defesa-em-processo-administrativo-sancionador-da-anatel-pas` — Defesa em Processo Administrativo Sancionador da ANATEL (PAS)
+- `digital-defesa-em-processo-conar-por-publicidade-digital-irregular` — Defesa em Processo CONAR por Publicidade Digital Irregular
+- `digital-analise-de-compliance-de-publicidade-digital-conar-cdc-e-lgpd` — Análise de Compliance de Publicidade Digital — CONAR, CDC e LGPD
+- `digital-contrato-de-afiliado-e-performance-marketing-digital` — Contrato de Afiliado e Performance Marketing Digital
+- `digital-analise-de-vinculo-empregaticio-de-trabalhador-em-plataforma-digital-uberizacao` — Análise de Vínculo Empregatício de Trabalhador em Plataforma Digital — Uberização
+- `digital-defesa-de-plataforma-em-acao-de-reconhecimento-de-vinculo-de-motorista-ou-entregador-de-app` — Defesa de Plataforma em Ação de Reconhecimento de Vínculo de Motorista ou Entregador de App
+- `digital-impugnacao-de-prova-digital-cadeia-de-custodia-e-autenticidade-cpp-arts-158-a-a-158-f` — Impugnação de Prova Digital — Cadeia de Custódia e Autenticidade (CPP Arts. 158-A a 158-F)
+- `digital-acao-de-busca-e-apreensao-de-equipamentos-e-dados-digitais` — Ação de Busca e Apreensão de Equipamentos e Dados Digitais
+- `digital-parecer-sobre-responsabilidade-civil-por-dano-causado-por-sistema-de-inteligencia-artificial` — Parecer sobre Responsabilidade Civil por Dano Causado por Sistema de Inteligência Artificial
+- `digital-contrato-de-coleta-e-uso-de-dados-para-treinamento-de-inteligencia-artificial` — Contrato de Coleta e Uso de Dados para Treinamento de Inteligência Artificial
+- `digital-analise-de-conformidade-de-cookies-e-rastreadores-lgpd-e-boas-praticas-anpd` — Análise de Conformidade de Cookies e Rastreadores — LGPD e Boas Práticas ANPD
+- `digital-contrato-de-autorizacao-de-uso-de-imagem-e-voz-em-ia-generativa` — Contrato de Autorização de Uso de Imagem e Voz em IA Generativa
+- `digital-notificacao-extrajudicial-por-uso-nao-autorizado-de-marca-em-mecanismo-de-busca-keyword-advertising` — Notificação Extrajudicial por Uso Não Autorizado de Marca em Mecanismo de Busca (Keyword Advertising)
+- `digital-defesa-administrativa-sobre-tratamento-de-dados-de-criancas-e-adolescentes-lgpd-art-14` — Defesa Administrativa sobre Tratamento de Dados de Crianças e Adolescentes — LGPD Art. 14
+- `digital-contrato-de-escrow-de-codigo-fonte-de-software` — Contrato de Escrow de Código-Fonte de Software
+
+## Eleitoral (56)
+
+- `eleitoral-registro-de-candidatura` — Registro de Candidatura
+- `eleitoral-aime-acao-de-impugnacao-de-mandato-eletivo` — AIME — Ação de Impugnação de Mandato Eletivo
+- `eleitoral-aije-acao-de-investigacao-judicial-eleitoral` — AIJE — Ação de Investigação Judicial Eleitoral
+- `eleitoral-recurso-eleitoral` — Recurso Eleitoral
+- `eleitoral-representacao-por-propaganda-eleitoral-irregular` — Representação por Propaganda Eleitoral Irregular
+- `eleitoral-prestacao-de-contas-de-campanha-eleitoral` — Prestação de Contas de Campanha Eleitoral
+- `eleitoral-defesa-em-acao-por-abuso-de-poder-eleitoral` — Defesa em Ação por Abuso de Poder Eleitoral
+- `eleitoral-airc-impugnacao-de-registro-de-candidatura` — AIRC — Impugnação de Registro de Candidatura
+- `eleitoral-recurso-contra-indeferimento-de-registro-de-candidatura` — Recurso contra Indeferimento de Registro de Candidatura
+- `eleitoral-analise-de-inelegibilidades-ficha-limpa-lc-135-2010` — Análise de Inelegibilidades — Ficha Limpa (LC 135/2010)
+- `eleitoral-direito-de-resposta-em-propaganda-eleitoral` — Direito de Resposta em Propaganda Eleitoral
+- `eleitoral-representacao-por-propaganda-antecipada` — Representação por Propaganda Antecipada
+- `eleitoral-representacao-por-uso-de-bens-publicos-em-campanha` — Representação por Uso de Bens Públicos em Campanha
+- `eleitoral-representacao-por-captacao-ilicita-de-sufragio-compra-de-votos` — Representação por Captação Ilícita de Sufrágio (Compra de Votos)
+- `eleitoral-representacao-por-conduta-vedada-a-agente-publico` — Representação por Conduta Vedada a Agente Público
+- `eleitoral-rced-recurso-contra-expedicao-de-diploma` — RCED — Recurso Contra Expedição de Diploma
+- `eleitoral-impugnacao-de-nulidade-de-eleicao-via-adequada` — Impugnação de Nulidade de Eleição: Via Adequada
+- `eleitoral-impugnacao-de-prestacao-de-contas-de-campanha-de-adversario` — Impugnação de Prestação de Contas de Campanha de Adversário
+- `eleitoral-recurso-contra-rejeicao-de-contas-de-campanha-eleitoral` — Recurso contra Rejeição de Contas de Campanha Eleitoral
+- `eleitoral-representacao-por-abuso-de-poder-economico` — Representação por Abuso de Poder Econômico
+- `eleitoral-representacao-por-abuso-de-poder-politico` — Representação por Abuso de Poder Político
+- `eleitoral-representacao-por-uso-indevido-dos-meios-de-comunicacao-social` — Representação por Uso Indevido dos Meios de Comunicação Social
+- `eleitoral-acao-de-cassacao-de-diploma-por-abuso-de-poder-ou-fraude` — Ação de Cassação de Diploma por Abuso de Poder ou Fraude
+- `eleitoral-mandado-de-seguranca-eleitoral` — Mandado de Segurança Eleitoral
+- `eleitoral-habeas-corpus-eleitoral` — Habeas Corpus Eleitoral
+- `eleitoral-recurso-especial-eleitoral-respe-ao-tse` — Recurso Especial Eleitoral (REspe) ao TSE
+- `eleitoral-recurso-ordinario-eleitoral-ao-tse` — Recurso Ordinário Eleitoral ao TSE
+- `eleitoral-agravo-regimental-eleitoral` — Agravo Regimental Eleitoral
+- `eleitoral-embargos-de-declaracao-eleitorais` — Embargos de Declaração Eleitorais
+- `eleitoral-medida-cautelar-eleitoral` — Medida Cautelar Eleitoral
+- `eleitoral-representacao-por-propaganda-eleitoral-irregular-na-internet-e-redes-sociais` — Representação por Propaganda Eleitoral Irregular na Internet e Redes Sociais
+- `eleitoral-representacao-por-desinformacao-eleitoral-fake-news` — Representação por Desinformação Eleitoral (Fake News)
+- `eleitoral-defesa-em-crime-eleitoral-acao-penal-eleitoral` — Defesa em Crime Eleitoral (Ação Penal Eleitoral)
+- `eleitoral-recurso-em-sentido-estrito-eleitoral-acao-penal` — Recurso em Sentido Estrito Eleitoral (Ação Penal)
+- `eleitoral-representacao-por-infidelidade-partidaria` — Representação por Infidelidade Partidária
+- `eleitoral-acao-de-anulacao-de-convencao-partidaria` — Ação de Anulação de Convenção Partidária
+- `eleitoral-impugnacao-de-ato-de-diretorio-ou-comissao-provisoria-de-partido` — Impugnação de Ato de Diretório ou Comissão Provisória de Partido
+- `eleitoral-consulta-formal-ao-tre-ou-tse` — Consulta Formal ao TRE ou TSE
+- `eleitoral-impugnacao-de-cota-de-genero-e-fraude-em-candidaturas` — Impugnação de Cota de Gênero e Fraude em Candidaturas
+- `eleitoral-impugnacao-de-distribuicao-do-fundo-eleitoral-fefc` — Impugnação de Distribuição do Fundo Eleitoral (FEFC)
+- `eleitoral-representacao-por-desvio-de-recursos-do-fundo-eleitoral` — Representação por Desvio de Recursos do Fundo Eleitoral
+- `eleitoral-defesa-em-acao-por-captacao-ilicita-do-voto-compra-de-votos` — Defesa em Ação por Captação Ilícita do Voto (Compra de Votos)
+- `eleitoral-representacao-por-boca-de-urna` — Representação por Boca de Urna
+- `eleitoral-impugnacao-de-votacao-em-secao-eleitoral` — Impugnação de Votação em Seção Eleitoral
+- `eleitoral-recurso-contra-decisao-de-junta-eleitoral-apuracao-e-diplomacao` — Recurso contra Decisão de Junta Eleitoral (Apuração e Diplomação)
+- `eleitoral-verificacao-de-boletins-de-urna-e-pedido-de-auditoria` — Verificação de Boletins de Urna e Pedido de Auditoria
+- `eleitoral-habilitacao-como-partido-nas-eleicoes-registro-e-cumprimento-de-clausula-de-barreira` — Habilitação como Partido nas Eleições — Registro e Cumprimento de Cláusula de Barreira
+- `eleitoral-representacao-por-pesquisa-eleitoral-irregular` — Representação por Pesquisa Eleitoral Irregular
+- `eleitoral-representacao-por-abuso-de-autoridade-eleitoral` — Representação por Abuso de Autoridade Eleitoral
+- `eleitoral-analise-de-fato-superveniente-e-providencias-sobre-mandato-eletivo` — Análise de Fato Superveniente e Providências sobre Mandato Eletivo
+- `eleitoral-defesa-em-prestacao-de-contas-anuais-de-partido-politico` — Defesa em Prestação de Contas Anuais de Partido Político
+- `eleitoral-recurso-contra-perda-de-direito-ao-horario-eleitoral-gratuito-hpeg` — Recurso contra Perda de Direito ao Horário Eleitoral Gratuito (HPEG)
+- `eleitoral-correicao-parcial-eleitoral` — Correição Parcial Eleitoral
+- `eleitoral-impugnacao-de-coligacao-partidaria-ou-federacao` — Impugnação de Coligação Partidária ou Federação
+- `eleitoral-parecer-eleitoral-analise-de-viabilidade-de-candidatura` — Parecer Eleitoral — Análise de Viabilidade de Candidatura
+- `eleitoral-notificacao-extrajudicial-eleitoral-cessacao-de-conduta` — Notificação Extrajudicial Eleitoral (Cessação de Conduta)
+
+## Família (79)
+
+- `familia-acao-de-divorcio` — Ação de Divórcio
+- `familia-acao-de-alimentos` — Ação de Alimentos
+- `familia-acao-de-guarda` — Ação de Guarda
+- `familia-inventario-e-partilha` — Inventário e Partilha
+- `familia-acordo-extrajudicial-familiar` — Acordo Extrajudicial Familiar
+- `familia-modificacao-de-guarda-e-alimentos` — Modificação de Guarda e Alimentos
+- `familia-regulamentacao-de-visitas` — Regulamentação de Visitas
+- `familia-parecer-de-direito-de-familia` — Parecer de Direito de Família
+- `familia-reconhecimento-de-uniao-estavel` — Reconhecimento de União Estável
+- `familia-dissolucao-de-uniao-estavel` — Dissolução de União Estável
+- `familia-adocao` — Adoção
+- `familia-interdicao-e-curatela` — Interdição e Curatela
+- `familia-tutela-de-menor` — Tutela de Menor
+- `familia-alienacao-parental` — Alienação Parental
+- `familia-busca-e-apreensao-de-menor` — Busca e Apreensão de Menor
+- `familia-alimentos-gravidicos` — Alimentos Gravídicos
+- `familia-execucao-de-alimentos-com-prisao-civil` — Execução de Alimentos com Prisão Civil
+- `familia-exoneracao-de-alimentos` — Exoneração de Alimentos
+- `familia-revisao-de-alimentos` — Revisão de Alimentos
+- `familia-investigacao-de-paternidade` — Investigação de Paternidade
+- `familia-acao-negatoria-de-paternidade` — Ação Negatória de Paternidade
+- `familia-multiparentalidade` — Multiparentalidade
+- `familia-partilha-de-bens` — Partilha de Bens
+- `familia-pacto-antenupcial` — Pacto Antenupcial
+- `familia-destituicao-do-poder-familiar` — Destituição do Poder Familiar
+- `familia-medida-protetiva-de-urgencia-lei-maria-da-penha` — Medida Protetiva de Urgência (Lei Maria da Penha)
+- `familia-emancipacao-de-menor` — Emancipação de Menor
+- `familia-alvara-judicial-familia` — Alvará Judicial (Família)
+- `familia-testamento` — Testamento
+- `familia-filiacao-socioafetiva` — Filiação Socioafetiva
+- `familia-sobrepartilha-de-bens` — Sobrepartilha de Bens
+- `familia-nulidade-ou-anulacao-de-casamento` — Nulidade ou Anulação de Casamento
+- `familia-separacao-de-corpos-medida-cautelar` — Separação de Corpos — Medida Cautelar
+- `familia-divorcio-extrajudicial-via-cartorio-lei-11-441-2007` — Divórcio Extrajudicial via Cartório (Lei 11.441/2007)
+- `familia-habilitacao-para-casamento-analise-de-impedimentos` — Habilitação para Casamento — Análise de Impedimentos
+- `familia-pacto-antenupcial-revisao-ou-nulidade-de-clausula` — Pacto Antenupcial — Revisão ou Nulidade de Cláusula
+- `familia-retomada-de-nome-de-solteiro-apos-divorcio-extrajudicial` — Retomada de Nome de Solteiro Após Divórcio — Extrajudicial
+- `familia-contrato-de-convivencia-uniao-estavel-art-1-725-cc` — Contrato de Convivência (União Estável — art. 1.725 CC)
+- `familia-acao-declaratoria-negativa-de-uniao-estavel` — Ação Declaratória Negativa de União Estável
+- `familia-guarda-compartilhada-plano-de-parentalidade` — Guarda Compartilhada — Plano de Parentalidade
+- `familia-autorizacao-judicial-de-viagem-internacional-para-menor` — Autorização Judicial de Viagem Internacional para Menor
+- `familia-retorno-internacional-de-menor-convencao-de-haia-1980` — Retorno Internacional de Menor — Convenção de Haia (1980)
+- `familia-suspensao-do-poder-familiar` — Suspensão do Poder Familiar
+- `familia-restabelecimento-do-poder-familiar` — Restabelecimento do Poder Familiar
+- `familia-tomada-de-decisao-apoiada-art-1-783-a-cc` — Tomada de Decisão Apoiada (art. 1.783-A CC)
+- `familia-prestacao-de-contas-de-curador-ou-tutor` — Prestação de Contas de Curador ou Tutor
+- `familia-levantamento-de-curatela-ou-tutela` — Levantamento de Curatela ou Tutela
+- `familia-curatela-de-ausente-arts-22-39-cc` — Curatela de Ausente (arts. 22-39 CC)
+- `familia-interdicao-de-prodigo` — Interdição de Pródigo
+- `familia-declaracao-de-ausencia` — Declaração de Ausência
+- `familia-retificacao-de-registro-civil-nome-sexo-ou-data-de-nascimento` — Retificação de Registro Civil (nome, sexo ou data de nascimento)
+- `familia-reconhecimento-voluntario-de-paternidade-escritura-publica-provimento-cgj-cnj-16-2012` — Reconhecimento Voluntário de Paternidade — Escritura Pública (Provimento CGJ/CNJ 16/2012)
+- `familia-registro-de-nascimento-tardio` — Registro de Nascimento Tardio
+- `familia-acao-de-paternidade-maternidade-por-reproducao-assistida-post-mortem` — Ação de Paternidade/Maternidade por Reprodução Assistida Post Mortem
+- `familia-execucao-de-alimentos-por-desconto-em-folha-art-529-cpc` — Execução de Alimentos por Desconto em Folha (art. 529 CPC)
+- `familia-acordo-extrajudicial-de-alimentos-via-cartorio-lei-11-441-2007` — Acordo Extrajudicial de Alimentos via Cartório (Lei 11.441/2007)
+- `familia-alimentos-entre-parentes-cc-arts-1-694-1-710` — Alimentos entre Parentes (CC arts. 1.694-1.710)
+- `familia-inventario-extrajudicial-via-cartorio-lei-11-441-2007` — Inventário Extrajudicial via Cartório (Lei 11.441/2007)
+- `familia-acao-de-peticao-de-heranca` — Ação de Petição de Herança
+- `familia-acao-de-sonegados` — Ação de Sonegados
+- `familia-colacao-de-bens-no-inventario` — Colação de Bens no Inventário
+- `familia-acao-de-nulidade-de-testamento` — Ação de Nulidade de Testamento
+- `familia-acao-de-reducao-de-liberalidades-inoficiosas` — Ação de Redução de Liberalidades Inoficiosas
+- `familia-indignidade-sucessoria-e-deserdacao` — Indignidade Sucessória e Deserdação
+- `familia-heranca-digital-inventario-e-acesso-a-ativos-digitais` — Herança Digital — Inventário e Acesso a Ativos Digitais
+- `familia-planejamento-sucessorio-familiar` — Planejamento Sucessório Familiar
+- `familia-testamento-vital-e-diretivas-antecipadas-de-vontade` — Testamento Vital e Diretivas Antecipadas de Vontade
+- `familia-codicilo-elaboracao-e-analise` — Codicilo — Elaboração e Análise
+- `familia-habilitacao-para-adocao-cna-cadastro-nacional-de-adocao` — Habilitação para Adoção (CNA — Cadastro Nacional de Adoção)
+- `familia-adocao-internacional-convencao-de-haia-1993-decreto-3-174-1999` — Adoção Internacional (Convenção de Haia/1993 — Decreto 3.174/1999)
+- `familia-impugnacao-de-medida-protetiva-da-lmp-recurso-ou-revisao` — Impugnação de Medida Protetiva da LMP — Recurso ou Revisão
+- `familia-violencia-patrimonial-medida-protetiva-especifica-lmp` — Violência Patrimonial — Medida Protetiva Específica (LMP)
+- `familia-acao-de-divorcio-com-partilha-de-empresa-ou-participacao-societaria` — Ação de Divórcio com Partilha de Empresa ou Participação Societária
+- `familia-conversao-de-separacao-judicial-em-divorcio` — Conversão de Separação Judicial em Divórcio
+- `familia-acolhimento-familiar-impugnacao-ou-reintegracao-familiar-eca-art-34` — Acolhimento Familiar — Impugnação ou Reintegração Familiar (ECA art. 34)
+- `familia-acao-de-habilitacao-de-credito-no-espolio` — Ação de Habilitação de Crédito no Espólio
+- `familia-impugnacao-de-reconhecimento-de-paternidade-socioafetiva-distincao-de-filiacao-biologica` — Impugnação de Reconhecimento de Paternidade Socioafetiva (Distinção de Filiação Biológica)
+- `familia-medida-de-protecao-do-eca-art-101-aplicacao-ou-impugnacao` — Medida de Proteção do ECA (art. 101) — Aplicação ou Impugnação
+- `familia-acao-de-impugnacao-a-lista-de-adocao-cadastro-nacional-de-adocao` — Ação de Impugnação à Lista de Adoção (Cadastro Nacional de Adoção)
+
+## Imobiliário (77)
+
+- `imobiliario-contrato-de-compra-e-venda-de-imovel` — Contrato de Compra e Venda de Imóvel
+- `imobiliario-analise-de-matricula-imobiliaria` — Análise de Matrícula Imobiliária
+- `imobiliario-acao-de-usucapiao` — Ação de Usucapião
+- `imobiliario-acao-de-despejo` — Ação de Despejo
+- `imobiliario-notificacao-imobiliaria-extrajudicial` — Notificação Imobiliária Extrajudicial
+- `imobiliario-parecer-juridico-imobiliario` — Parecer Jurídico Imobiliário
+- `imobiliario-adjudicacao-compulsoria` — Adjudicação Compulsória
+- `imobiliario-retificacao-de-area-de-imovel` — Retificação de Área de Imóvel
+- `imobiliario-imissao-na-posse` — Imissão na Posse
+- `imobiliario-reintegracao-de-posse-imobiliario` — Reintegração de Posse (Imobiliário)
+- `imobiliario-embargos-de-terceiro-imobiliario` — Embargos de Terceiro (Imobiliário)
+- `imobiliario-acao-renovatoria-de-locacao-comercial` — Ação Renovatória de Locação Comercial
+- `imobiliario-acao-revisional-de-aluguel` — Ação Revisional de Aluguel
+- `imobiliario-cobranca-de-taxas-condominiais` — Cobrança de Taxas Condominiais
+- `imobiliario-distrato-imobiliario-e-rescisao-de-promessa-de-compra-e-venda` — Distrato Imobiliário e Rescisão de Promessa de Compra e Venda
+- `imobiliario-revisao-de-financiamento-imobiliario-sfh` — Revisão de Financiamento Imobiliário (SFH)
+- `imobiliario-incorporacao-imobiliaria-registro-e-compliance` — Incorporação Imobiliária — Registro e Compliance
+- `imobiliario-regularizacao-fundiaria-reurb` — Regularização Fundiária (REURB)
+- `imobiliario-loteamento-irregular-defesa-do-adquirente` — Loteamento Irregular — Defesa do Adquirente
+- `imobiliario-prestacao-de-contas-de-condominio` — Prestação de Contas de Condomínio
+- `imobiliario-contrato-de-locacao-residencial-e-comercial` — Contrato de Locação Residencial e Comercial
+- `imobiliario-usucapiao-extrajudicial` — Usucapião Extrajudicial
+- `imobiliario-acao-indenizatoria-por-atraso-de-obra` — Ação Indenizatória por Atraso de Obra
+- `imobiliario-acao-por-vicios-construtivos` — Ação por Vícios Construtivos
+- `imobiliario-due-diligence-imobiliaria-pre-aquisicao` — Due Diligence Imobiliária Pré-Aquisição
+- `imobiliario-defesa-do-devedor-fiduciante-na-consolidacao-da-propriedade-lei-9-514-97` — Defesa do Devedor Fiduciante na Consolidação da Propriedade (Lei 9.514/97)
+- `imobiliario-execucao-extrajudicial-de-alienacao-fiduciaria-de-imovel-credor` — Execução Extrajudicial de Alienação Fiduciária de Imóvel (Credor)
+- `imobiliario-analise-de-certidoes-para-venda-segura-de-imovel` — Análise de Certidões para Venda Segura de Imóvel
+- `imobiliario-convencao-de-condominio-edilicio-elaboracao-e-revisao` — Convenção de Condomínio Edilício — Elaboração e Revisão
+- `imobiliario-regimento-interno-de-condominio-elaboracao-e-revisao` — Regimento Interno de Condomínio — Elaboração e Revisão
+- `imobiliario-acao-de-nulidade-de-assembleia-condominial` — Ação de Nulidade de Assembleia Condominial
+- `imobiliario-destituicao-de-sindico` — Destituição de Síndico
+- `imobiliario-nunciacao-de-obra-nova` — Nunciação de Obra Nova
+- `imobiliario-interdito-proibitorio-imobiliario` — Interdito Proibitório Imobiliário
+- `imobiliario-servidao-predial-constituicao-modificacao-e-extincao` — Servidão Predial — Constituição, Modificação e Extinção
+- `imobiliario-direito-de-vizinhanca-acao-cominatoria-e-indenizatoria` — Direito de Vizinhança — Ação Cominatória e Indenizatória
+- `imobiliario-contrato-de-empreitada-de-obra-civil` — Contrato de Empreitada de Obra Civil
+- `imobiliario-contestacao-em-acao-de-despejo` — Contestação em Ação de Despejo
+- `imobiliario-contrato-de-permuta-de-imoveis-com-ou-sem-torna` — Contrato de Permuta de Imóveis (com ou sem Torna)
+- `imobiliario-cessao-de-direitos-sobre-promessa-de-compra-e-venda` — Cessão de Direitos sobre Promessa de Compra e Venda
+- `imobiliario-contrato-de-built-to-suit` — Contrato de Built-to-suit
+- `imobiliario-contrato-de-sale-and-leaseback-imobiliario` — Contrato de Sale and Leaseback Imobiliário
+- `imobiliario-multipropriedade-timeshare-analise-contrato-e-rescisao` — Multipropriedade (Timeshare) — Análise, Contrato e Rescisão
+- `imobiliario-constituicao-e-extincao-de-usufruto-de-imovel` — Constituição e Extinção de Usufruto de Imóvel
+- `imobiliario-cancelamento-de-hipoteca-e-baixa-de-alienacao-fiduciaria-no-cri` — Cancelamento de Hipoteca e Baixa de Alienação Fiduciária no CRI
+- `imobiliario-patrimonio-de-afetacao-constituicao-e-monitoramento-lei-10-931-2004` — Patrimônio de Afetação — Constituição e Monitoramento (Lei 10.931/2004)
+- `imobiliario-acao-de-resolucao-judicial-de-promessa-de-compra-e-venda-por-inadimplemento` — Ação de Resolução Judicial de Promessa de Compra e Venda por Inadimplemento
+- `imobiliario-suscitacao-de-duvida-registral-lei-6-015-73-art-198` — Suscitação de Dúvida Registral (Lei 6.015/73 art. 198)
+- `imobiliario-mandado-de-seguranca-contra-ato-de-oficial-de-registro-ou-tabeliao` — Mandado de Segurança contra Ato de Oficial de Registro ou Tabelião
+- `imobiliario-habite-se-e-averbacao-de-construcao-no-cartorio-de-registro-de-imoveis` — Habite-se e Averbação de Construção no Cartório de Registro de Imóveis
+- `imobiliario-averbacao-de-demolicao-e-cancelamento-de-registro-de-construcao` — Averbação de Demolição e Cancelamento de Registro de Construção
+- `imobiliario-acao-de-cobranca-de-comissao-de-corretagem-imobiliaria` — Ação de Cobrança de Comissão de Corretagem Imobiliária
+- `imobiliario-analise-de-zoneamento-plano-diretor-e-viabilidade-urbanistica` — Análise de Zoneamento, Plano Diretor e Viabilidade Urbanística
+- `imobiliario-defesa-em-desapropriacao-urbana-por-utilidade-publica-ou-interesse-social` — Defesa em Desapropriação Urbana por Utilidade Pública ou Interesse Social
+- `imobiliario-defesa-em-auto-de-infracao-urbanistico-e-municipal` — Defesa em Auto de Infração Urbanístico e Municipal
+- `imobiliario-regularizacao-de-construcao-por-anistia-municipal-e-emissao-de-avcb` — Regularização de Construção por Anistia Municipal e Emissão de AVCB
+- `imobiliario-contrato-de-sublocacao-de-imovel` — Contrato de Sublocação de Imóvel
+- `imobiliario-acao-de-indenizacao-por-benfeitorias-em-imovel-locado` — Ação de Indenização por Benfeitorias em Imóvel Locado
+- `imobiliario-portabilidade-e-sub-rogacao-de-financiamento-imobiliario` — Portabilidade e Sub-rogação de Financiamento Imobiliário
+- `imobiliario-contrato-de-loteamento-fechado-e-condominio-de-lotes-lei-13-465-2017` — Contrato de Loteamento Fechado e Condomínio de Lotes (Lei 13.465/2017)
+- `imobiliario-acao-de-extincao-de-condominio-edilicio-ou-comum-cc-arts-1-320-e-1-357` — Ação de Extinção de Condomínio Edilício ou Comum (CC arts. 1.320 e 1.357)
+- `imobiliario-analise-e-impugnacao-de-laudo-de-avaliacao-imobiliaria` — Análise e Impugnação de Laudo de Avaliação Imobiliária
+- `imobiliario-recurso-ao-conselho-superior-da-magistratura-em-materia-registral` — Recurso ao Conselho Superior da Magistratura em Matéria Registral
+- `imobiliario-constituicao-de-direito-real-de-superficie` — Constituição de Direito Real de Superfície
+- `imobiliario-impugnacao-de-itbi-base-de-calculo-imunidade-e-excesso-de-valor` — Impugnação de ITBI — Base de Cálculo, Imunidade e Excesso de Valor
+- `imobiliario-escritura-de-doacao-de-imovel-com-reserva-de-usufruto-e-clausulas-restritivas` — Escritura de Doação de Imóvel com Reserva de Usufruto e Cláusulas Restritivas
+- `imobiliario-acao-de-anulacao-de-escritura-por-vicio-de-consentimento-ou-fraude` — Ação de Anulação de Escritura por Vício de Consentimento ou Fraude
+- `imobiliario-acao-de-cobranca-de-diferencial-de-area-venda-ad-mensuram` — Ação de Cobrança de Diferencial de Área (Venda ad Mensuram)
+- `imobiliario-inventario-com-imovel-gravado-por-alienacao-fiduciaria-ou-hipoteca` — Inventário com Imóvel Gravado por Alienação Fiduciária ou Hipoteca
+- `imobiliario-incorporacao-imobiliaria-com-spe-constituicao-e-estruturacao-juridica` — Incorporação Imobiliária com SPE — Constituição e Estruturação Jurídica
+- `imobiliario-contrato-de-permuta-de-terreno-por-unidades-futuras` — Contrato de Permuta de Terreno por Unidades Futuras
+- `imobiliario-parecer-sobre-direito-de-preferencia-em-locacao-lei-8-245-91-art-27` — Parecer sobre Direito de Preferência em Locação (Lei 8.245/91 art. 27)
+- `imobiliario-leilao-judicial-e-extrajudicial-de-imovel-analise-e-estrategia-de-arrematacao` — Leilão Judicial e Extrajudicial de Imóvel — Análise e Estratégia de Arrematação
+- `imobiliario-contrato-de-arrendamento-imobiliario-urbano` — Contrato de Arrendamento Imobiliário Urbano
+- `imobiliario-defesa-em-acao-de-indenizacao-por-vicios-construtivos-construtora-incorporadora` — Defesa em Ação de Indenização por Vícios Construtivos (Construtora/Incorporadora)
+- `imobiliario-requerimento-de-georreferenciamento-e-certificacao-de-imovel-rural-convertido-ao-perimetro-urbano` — Requerimento de Georreferenciamento e Certificação de Imóvel Rural Convertido ao Perímetro Urbano
+- `imobiliario-analise-de-risco-em-contratos-de-construcao-com-regime-de-empreitada-global-turnkey` — Análise de Risco em Contratos de Construção com Regime de Empreitada Global (Turnkey)
+
+## Internacional (56)
+
+- `internacional-homologacao-de-sentenca-estrangeira` — Homologação de Sentença Estrangeira
+- `internacional-carta-rogatoria` — Carta Rogatória
+- `internacional-defesa-em-processo-de-extradicao` — Defesa em Processo de Extradição
+- `internacional-contrato-internacional` — Contrato Internacional
+- `internacional-apostilamento-e-legalizacao-de-documentos` — Apostilamento e Legalização de Documentos
+- `internacional-cooperacao-juridica-internacional` — Cooperação Jurídica Internacional
+- `internacional-pedido-de-residencia-temporaria-no-brasil-lei-de-migracao` — Pedido de Residência Temporária no Brasil (Lei de Migração)
+- `internacional-pedido-de-autorizacao-de-residencia-por-prazo-indeterminado-no-brasil` — Pedido de Autorização de Residência por Prazo Indeterminado no Brasil
+- `internacional-naturalizacao-brasileira-peticao-e-acompanhamento` — Naturalização Brasileira — Petição e Acompanhamento
+- `internacional-solicitacao-de-refugio-no-brasil-conare` — Solicitação de Refúgio no Brasil (CONARE)
+- `internacional-recurso-ao-ministro-da-justica-contra-indeferimento-de-refugio` — Recurso ao Ministro da Justiça contra Indeferimento de Refúgio
+- `internacional-defesa-em-processo-de-expulsao-de-estrangeiro` — Defesa em Processo de Expulsão de Estrangeiro
+- `internacional-defesa-em-processo-de-deportacao-ou-repatriacao` — Defesa em Processo de Deportação ou Repatriação
+- `internacional-pedido-de-reuniao-familiar-visto-ou-residencia` — Pedido de Reunião Familiar — Visto ou Residência
+- `internacional-pedido-de-retorno-de-crianca-internacionalmente-subtraida-convencao-de-haia-1980` — Pedido de Retorno de Criança Internacionalmente Subtraída (Convenção de Haia 1980)
+- `internacional-defesa-contra-pedido-de-retorno-de-crianca-excecoes-da-convencao-de-haia-1980` — Defesa contra Pedido de Retorno de Criança — Exceções da Convenção de Haia 1980
+- `internacional-adocao-internacional-habilitacao-e-acompanhamento-convencao-de-haia-1993` — Adoção Internacional — Habilitação e Acompanhamento (Convenção de Haia 1993)
+- `internacional-clausula-compromissoria-internacional-elaboracao-e-revisao` — Cláusula Compromissória Internacional — Elaboração e Revisão
+- `internacional-reconhecimento-e-execucao-de-laudo-arbitral-estrangeiro-convencao-de-nova-iorque` — Reconhecimento e Execução de Laudo Arbitral Estrangeiro (Convenção de Nova Iorque)
+- `internacional-impugnacao-de-laudo-arbitral-internacional` — Impugnação de Laudo Arbitral Internacional
+- `internacional-medida-cautelar-de-apoio-a-arbitragem-internacional-no-brasil` — Medida Cautelar de Apoio à Arbitragem Internacional no Brasil
+- `internacional-defesa-em-processo-administrativo-de-revisao-aduaneira` — Defesa em Processo Administrativo de Revisão Aduaneira
+- `internacional-recurso-contra-auto-de-infracao-com-pena-de-perdimento-de-mercadoria` — Recurso contra Auto de Infração com Pena de Perdimento de Mercadoria
+- `internacional-mandado-de-seguranca-contra-apreensao-ou-retencao-aduaneira` — Mandado de Segurança contra Apreensão ou Retenção Aduaneira
+- `internacional-defesa-em-processo-antidumping-decom-camex` — Defesa em Processo Antidumping (DECOM/CAMEX)
+- `internacional-regime-de-drawback-habilitacao-compliance-e-impugnacao` — Regime de Drawback — Habilitação, Compliance e Impugnação
+- `internacional-contrato-internacional-de-importacao-e-exportacao-com-incoterms` — Contrato Internacional de Importação e Exportação com INCOTERMS
+- `internacional-declaracao-de-investimento-estrangeiro-direto-no-banco-central-sce-ied` — Declaração de Investimento Estrangeiro Direto no Banco Central — SCE-IED
+- `internacional-compliance-de-remessa-internacional-e-cambio` — Compliance de Remessa Internacional e Câmbio
+- `internacional-declaracao-de-capitais-brasileiros-no-exterior-dcbe-assessoria-e-retificacao` — Declaração de Capitais Brasileiros no Exterior (DCBE) — Assessoria e Retificação
+- `internacional-analise-e-aplicacao-de-tratado-de-nao-bitributacao` — Análise e Aplicação de Tratado de Não Bitributação
+- `internacional-planejamento-tributario-internacional-precos-de-transferencia-lei-14-596-2023` — Planejamento Tributário Internacional — Preços de Transferência (Lei 14.596/2023)
+- `internacional-defesa-em-fiscalizacao-de-precos-de-transferencia-receita-federal` — Defesa em Fiscalização de Preços de Transferência (Receita Federal)
+- `internacional-compliance-de-precos-de-transferencia-dossier-e-documentacao-obrigatoria` — Compliance de Preços de Transferência — Dossier e Documentação Obrigatória
+- `internacional-transcricao-de-registro-civil-estrangeiro-no-brasil` — Transcrição de Registro Civil Estrangeiro no Brasil
+- `internacional-revalidacao-e-reconhecimento-de-diploma-estrangeiro-no-brasil` — Revalidação e Reconhecimento de Diploma Estrangeiro no Brasil
+- `internacional-reconhecimento-de-sentenca-estrangeira-de-divorcio-ou-casamento` — Reconhecimento de Sentença Estrangeira de Divórcio ou Casamento
+- `internacional-registro-consular-de-brasileiro-nascido-no-exterior` — Registro Consular de Brasileiro Nascido no Exterior
+- `internacional-contrato-de-expatriado-empregado-brasileiro-enviado-ao-exterior` — Contrato de Expatriado — Empregado Brasileiro Enviado ao Exterior
+- `internacional-acao-trabalhista-com-elemento-de-estraneidade-trabalhador-estrangeiro-no-brasil` — Ação Trabalhista com Elemento de Estraneidade — Trabalhador Estrangeiro no Brasil
+- `internacional-acordo-de-totalizacao-de-previdencia-social-internacional` — Acordo de Totalização de Previdência Social Internacional
+- `internacional-registro-de-marca-internacional-via-protocolo-de-madri-inpi` — Registro de Marca Internacional via Protocolo de Madri (INPI)
+- `internacional-pedido-de-patente-internacional-pct-fase-nacional-no-brasil-inpi` — Pedido de Patente Internacional — PCT, Fase Nacional no Brasil (INPI)
+- `internacional-contrato-internacional-de-transferencia-de-tecnologia-elaboracao-e-revisao` — Contrato Internacional de Transferência de Tecnologia — Elaboração e Revisão
+- `internacional-reconhecimento-de-processo-de-insolvencia-estrangeiro-no-brasil` — Reconhecimento de Processo de Insolvência Estrangeiro no Brasil
+- `internacional-peticao-ao-sistema-interamericano-de-direitos-humanos-cidh` — Petição ao Sistema Interamericano de Direitos Humanos (CIDH)
+- `internacional-medidas-cautelares-perante-a-cidh-peticao-de-urgencia` — Medidas Cautelares perante a CIDH — Petição de Urgência
+- `internacional-defesa-do-investigado-em-mlat-assistencia-juridica-mutua-em-materia-penal` — Defesa do Investigado em MLAT (Assistência Jurídica Mútua em Matéria Penal)
+- `internacional-impugnacao-de-medida-de-cooperacao-juridica-passiva` — Impugnação de Medida de Cooperação Jurídica Passiva
+- `internacional-eleicao-de-foro-internacional-analise-e-impugnacao-de-clausula` — Eleição de Foro Internacional — Análise e Impugnação de Cláusula
+- `internacional-litispendencia-internacional-defesa-e-pedido-de-suspensao` — Litispendência Internacional — Defesa e Pedido de Suspensão
+- `internacional-parecer-sobre-lei-aplicavel-em-contrato-internacional-lindb` — Parecer sobre Lei Aplicável em Contrato Internacional (LINDB)
+- `internacional-contrato-de-franquia-internacional-elaboracao-e-revisao` — Contrato de Franquia Internacional — Elaboração e Revisão
+- `internacional-joint-venture-com-socio-estrangeiro-contrato-e-estruturacao` — Joint Venture com Sócio Estrangeiro — Contrato e Estruturação
+- `internacional-transferencia-internacional-de-dados-pessoais-lgpd-art-33` — Transferência Internacional de Dados Pessoais (LGPD — art. 33)
+- `internacional-habilitacao-de-credito-em-falencia-ou-recuperacao-com-credor-estrangeiro` — Habilitação de Crédito em Falência ou Recuperação com Credor Estrangeiro
+
+## Militar (59)
+
+- `militar-defesa-criminal-militar` — Defesa Criminal Militar
+- `militar-recurso-em-processo-administrativo-disciplinar-militar-pad` — Recurso em Processo Administrativo Disciplinar Militar (PAD)
+- `militar-acao-de-reintegracao-ao-servico-militar-exclusao-ilegal` — Ação de Reintegração ao Serviço Militar (Exclusão Ilegal)
+- `militar-habeas-corpus-na-justica-militar` — Habeas Corpus na Justiça Militar
+- `militar-mandado-de-seguranca-contra-ato-de-autoridade-militar` — Mandado de Segurança contra Ato de Autoridade Militar
+- `militar-acao-de-indenizacao-por-acidente-em-servico-militar` — Ação de Indenização por Acidente em Serviço Militar
+- `militar-revisao-criminal-militar-revisao-de-sentenca-condenatoria` — Revisão Criminal Militar (Revisão de Sentença Condenatória)
+- `militar-recurso-em-sentido-estrito-cppm` — Recurso em Sentido Estrito (CPPM)
+- `militar-pedido-de-liberdade-provisoria-justica-militar` — Pedido de Liberdade Provisória (Justiça Militar)
+- `militar-defesa-em-processo-administrativo-disciplinar-guarda-municipal` — Defesa em Processo Administrativo Disciplinar - Guarda Municipal
+- `militar-analise-de-enquadramento-tipico-no-cpm-crime-militar-proprio-ou-improprio` — Análise de Enquadramento Típico no CPM (Crime Militar Próprio ou Impróprio)
+- `militar-excecao-de-incompetencia-justica-militar-x-justica-comum` — Exceção de Incompetência — Justiça Militar x Justiça Comum
+- `militar-resposta-a-acusacao-no-cppm` — Resposta à Acusação no CPPM
+- `militar-alegacoes-finais-no-cppm` — Alegações Finais no CPPM
+- `militar-apelacao-ao-superior-tribunal-militar-stm` — Apelação ao Superior Tribunal Militar (STM)
+- `militar-embargos-de-declaracao-no-stm` — Embargos de Declaração no STM
+- `militar-recurso-extraordinario-em-materia-penal-militar` — Recurso Extraordinário em Matéria Penal Militar
+- `militar-defesa-em-crime-de-desercao-art-187-cpm` — Defesa em Crime de Deserção (art. 187 CPM)
+- `militar-defesa-em-crime-de-abandono-de-posto-art-195-cpm` — Defesa em Crime de Abandono de Posto (art. 195 CPM)
+- `militar-defesa-em-crimes-de-insubordinacao-arts-163-a-166-do-cpm` — Defesa em Crimes de Insubordinação (arts. 163 a 166 do CPM)
+- `militar-defesa-em-violencia-contra-superior-ou-militar-de-servico-arts-157-a-159-do-cpm` — Defesa em Violência contra Superior ou Militar de Serviço (arts. 157 a 159 do CPM)
+- `militar-defesa-em-crime-de-desrespeito-a-superior-art-160-do-cpm` — Defesa em Crime de Desrespeito a Superior (art. 160 do CPM)
+- `militar-defesa-em-crimes-de-motim-e-revolta-art-149-do-cpm` — Defesa em Crimes de Motim e Revolta (art. 149 do CPM)
+- `militar-defesa-em-crime-de-peculato-militar-arts-303-e-304-do-cpm` — Defesa em Crime de Peculato Militar (arts. 303 e 304 do CPM)
+- `militar-defesa-em-crimes-contra-o-patrimonio-militar` — Defesa em Crimes contra o Patrimônio Militar
+- `militar-trancamento-de-inquerito-policial-militar-ipm` — Trancamento de Inquérito Policial Militar (IPM)
+- `militar-requerimento-de-diligencias-no-ipm` — Requerimento de Diligências no IPM
+- `militar-arguicao-de-nulidades-processuais-no-cppm` — Arguição de Nulidades Processuais no CPPM
+- `militar-excecao-de-suspeicao-e-impedimento-no-cppm` — Exceção de Suspeição e Impedimento no CPPM
+- `militar-pedido-de-indulto-e-comutacao-em-materia-penal-militar` — Pedido de Indulto e Comutação em Matéria Penal Militar
+- `militar-defesa-no-conselho-de-justificacao-oficiais` — Defesa no Conselho de Justificação (Oficiais)
+- `militar-defesa-no-conselho-de-disciplina-pracas` — Defesa no Conselho de Disciplina (Praças)
+- `militar-impugnacao-de-punicao-disciplinar-militar` — Impugnação de Punição Disciplinar Militar
+- `militar-sindicancia-militar-defesa-do-investigado` — Sindicância Militar — Defesa do Investigado
+- `militar-acao-de-concessao-de-reforma-militar` — Ação de Concessão de Reforma Militar
+- `militar-acao-de-revisao-de-proventos-de-reforma-militar` — Ação de Revisão de Proventos de Reforma Militar
+- `militar-acao-de-concessao-de-pensao-militar-lei-3-765-1960` — Ação de Concessão de Pensão Militar (Lei 3.765/1960)
+- `militar-acao-de-revisao-de-pensao-militar` — Ação de Revisão de Pensão Militar
+- `militar-acao-de-reconhecimento-e-calculo-de-adicionais-e-gratificacoes-militares` — Ação de Reconhecimento e Cálculo de Adicionais e Gratificações Militares
+- `militar-acao-de-pretericao-em-promocao-de-militar` — Ação de Preterição em Promoção de Militar
+- `militar-impugnacao-de-resultado-de-junta-medica-militar` — Impugnação de Resultado de Junta Médica Militar
+- `militar-acao-de-reconhecimento-de-estabilidade-do-militar` — Ação de Reconhecimento de Estabilidade do Militar
+- `militar-acao-de-anistia-politica-de-militar-cassado` — Ação de Anistia Política de Militar Cassado
+- `militar-acao-contra-exclusao-de-dependente-da-assistencia-a-saude-militar` — Ação contra Exclusão de Dependente da Assistência à Saúde Militar
+- `militar-acao-de-indenizacao-por-doenca-adquirida-em-servico-ativo` — Ação de Indenização por Doença Adquirida em Serviço Ativo
+- `militar-acao-de-indenizacao-por-dano-causado-em-exercicio-ou-manobra-militar` — Ação de Indenização por Dano Causado em Exercício ou Manobra Militar
+- `militar-defesa-em-processo-penal-militar-estadual-tjm-sp-tjm-mg-tjm-rs` — Defesa em Processo Penal Militar Estadual (TJM-SP / TJM-MG / TJM-RS)
+- `militar-acao-de-reintegracao-de-policial-militar-estadual` — Ação de Reintegração de Policial Militar Estadual
+- `militar-acao-de-revisao-de-reforma-de-pm-bm-estadual` — Ação de Revisão de Reforma de PM/BM Estadual
+- `militar-defesa-em-conselho-de-disciplina-de-pm-estadual` — Defesa em Conselho de Disciplina de PM Estadual
+- `militar-habeas-corpus-contra-prisao-disciplinar-de-pm-estadual` — Habeas Corpus contra Prisão Disciplinar de PM Estadual
+- `militar-recurso-contra-penalidade-disciplinar-de-pm-estadual` — Recurso contra Penalidade Disciplinar de PM Estadual
+- `militar-calculo-de-soldo-e-adicionais-militares` — Cálculo de Soldo e Adicionais Militares
+- `militar-parecer-juridico-em-direito-militar` — Parecer Jurídico em Direito Militar
+- `militar-defesa-em-crime-de-uso-indevido-de-uniforme-militar-art-172-cpm` — Defesa em Crime de Uso Indevido de Uniforme Militar (art. 172 CPM)
+- `militar-defesa-em-crime-de-ato-de-libidinagem-art-235-do-cpm` — Defesa em Crime de Ato de Libidinagem (art. 235 do CPM)
+- `militar-acao-de-recalculo-de-tempo-de-servico-militar-para-promocao-e-reforma` — Ação de Recálculo de Tempo de Serviço Militar para Promoção e Reforma
+- `militar-pedido-de-reconhecimento-de-incapacidade-definitiva-para-o-servico-ativo` — Pedido de Reconhecimento de Incapacidade Definitiva para o Serviço Ativo
+- `militar-acao-de-cobranca-de-indenizacao-de-transporte-e-ajuda-de-custo-militar` — Ação de Cobrança de Indenização de Transporte e Ajuda de Custo Militar
+
+## Penal (95)
+
+- `penal-resposta-a-acusacao` — Resposta à Acusação
+- `penal-alegacoes-finais-memoriais` — Alegações Finais / Memoriais
+- `penal-habeas-corpus` — Habeas Corpus
+- `penal-pedido-de-liberdade-provisoria` — Pedido de Liberdade Provisória
+- `penal-recurso-de-apelacao-criminal` — Recurso de Apelação Criminal
+- `penal-defesa-em-inquerito-policial` — Defesa em Inquérito Policial
+- `penal-parecer-criminal` — Parecer Criminal
+- `penal-queixa-crime` — Queixa-Crime
+- `penal-relaxamento-de-prisao` — Relaxamento de Prisão
+- `penal-revogacao-de-prisao-preventiva` — Revogação de Prisão Preventiva
+- `penal-audiencia-de-custodia-manifestacao-defensiva` — Audiência de Custódia — Manifestação Defensiva
+- `penal-impugnacao-de-medidas-cautelares` — Impugnação de Medidas Cautelares
+- `penal-requerimento-de-diligencias-no-inquerito` — Requerimento de Diligências no Inquérito
+- `penal-pedido-de-acesso-ao-inquerito-policial` — Pedido de Acesso ao Inquérito Policial
+- `penal-defesa-em-pic-procedimento-investigatorio-criminal-do-mp` — Defesa em PIC (Procedimento Investigatório Criminal do MP)
+- `penal-recurso-em-sentido-estrito` — Recurso em Sentido Estrito
+- `penal-contrarrazoes-em-recurso-criminal` — Contrarrazões em Recurso Criminal
+- `penal-embargos-de-declaracao-em-materia-penal` — Embargos de Declaração em Matéria Penal
+- `penal-embargos-infringentes-e-de-nulidade` — Embargos Infringentes e de Nulidade
+- `penal-recurso-especial-criminal` — Recurso Especial Criminal
+- `penal-recurso-extraordinario-criminal` — Recurso Extraordinário Criminal
+- `penal-arguicao-de-nulidades-processuais-penais` — Arguição de Nulidades Processuais Penais
+- `penal-excecao-de-suspeicao-e-impedimento` — Exceção de Suspeição e Impedimento
+- `penal-mandado-de-seguranca-em-materia-penal` — Mandado de Segurança em Matéria Penal
+- `penal-defesa-no-tribunal-do-juri-plenario` — Defesa no Tribunal do Júri (Plenário)
+- `penal-memoriais-no-tribunal-do-juri` — Memoriais no Tribunal do Júri
+- `penal-impronuncia-e-desclassificacao-no-juri` — Impronúncia e Desclassificação no Júri
+- `penal-apelacao-contra-decisao-do-tribunal-do-juri` — Apelação contra Decisão do Tribunal do Júri
+- `penal-progressao-de-regime` — Progressão de Regime
+- `penal-livramento-condicional` — Livramento Condicional
+- `penal-pedido-de-indulto-e-comutacao-de-pena` — Pedido de Indulto e Comutação de Pena
+- `penal-remicao-de-pena-por-trabalho-e-estudo` — Remição de Pena por Trabalho e Estudo
+- `penal-agravo-em-execucao-penal` — Agravo em Execução Penal
+- `penal-defesa-em-processo-de-falta-grave` — Defesa em Processo de Falta Grave
+- `penal-revisao-criminal` — Revisão Criminal
+- `penal-anpp-acordo-de-nao-persecucao-penal` — ANPP — Acordo de Não Persecução Penal
+- `penal-calculo-de-prescricao-penal-analise-e-peticao` — Cálculo de Prescrição Penal — Análise e Petição
+- `penal-pedido-de-extincao-da-punibilidade` — Pedido de Extinção da Punibilidade
+- `penal-transacao-penal-jecrim-art-76-lei-9-099-1995` — Transação Penal — JECRIM (art. 76 Lei 9.099/1995)
+- `penal-suspensao-condicional-do-processo-jecrim-art-89-lei-9-099-1995` — Suspensão Condicional do Processo — JECRIM (art. 89 Lei 9.099/1995)
+- `penal-composicao-civil-dos-danos-no-jecrim-art-74-lei-9-099-1995` — Composição Civil dos Danos no JECRIM (art. 74 Lei 9.099/1995)
+- `penal-recurso-inominado-criminal-jecrim` — Recurso Inominado Criminal — JECRIM
+- `penal-impugnacao-de-auto-de-prisao-em-flagrante` — Impugnação de Auto de Prisão em Flagrante
+- `penal-pedido-de-medidas-cautelares-diversas-da-prisao-art-319-cpp` — Pedido de Medidas Cautelares Diversas da Prisão (art. 319 CPP)
+- `penal-pedido-de-arbitramento-e-pagamento-de-fianca` — Pedido de Arbitramento e Pagamento de Fiança
+- `penal-colaboracao-premiada-negociacao-e-redacao-de-acordo-lei-12-850-2013` — Colaboração Premiada — Negociação e Redação de Acordo (Lei 12.850/2013)
+- `penal-absolvicao-sumaria-pedido-e-fundamentacao-art-397-cpp` — Absolvição Sumária — Pedido e Fundamentação (art. 397 CPP)
+- `penal-tese-de-excludente-de-ilicitude-legitima-defesa-e-estado-de-necessidade` — Tese de Excludente de Ilicitude (Legítima Defesa e Estado de Necessidade)
+- `penal-tese-de-excludente-de-culpabilidade-inimputabilidade-e-inexigibilidade` — Tese de Excludente de Culpabilidade (Inimputabilidade e Inexigibilidade)
+- `penal-analise-de-prova-ilicita-e-pedido-de-desentranhamento-art-157-cpp` — Análise de Prova Ilícita e Pedido de Desentranhamento (art. 157 CPP)
+- `penal-impugnacao-de-laudo-pericial-criminal` — Impugnação de Laudo Pericial Criminal
+- `penal-defesa-em-crime-de-trafico-de-drogas-lei-11-343-2006` — Defesa em Crime de Tráfico de Drogas (Lei 11.343/2006)
+- `penal-defesa-em-crime-de-lavagem-de-capitais-lei-9-613-1998` — Defesa em Crime de Lavagem de Capitais (Lei 9.613/1998)
+- `penal-defesa-em-crimes-contra-a-administracao-publica-peculato-corrupcao-e-concussao` — Defesa em Crimes contra a Administração Pública (Peculato, Corrupção e Concussão)
+- `penal-defesa-em-crimes-contra-a-ordem-tributaria-lei-8-137-1990` — Defesa em Crimes contra a Ordem Tributária (Lei 8.137/1990)
+- `penal-extincao-da-punibilidade-por-pagamento-em-crime-tributario-art-9o-lei-10-684-2003` — Extinção da Punibilidade por Pagamento em Crime Tributário (art. 9º Lei 10.684/2003)
+- `penal-defesa-em-crime-falimentar-lei-11-101-2005` — Defesa em Crime Falimentar (Lei 11.101/2005)
+- `penal-defesa-criminal-em-violencia-domestica-e-familiar-lei-11-340-2006-lei-maria-da-penha` — Defesa Criminal em Violência Doméstica e Familiar (Lei 11.340/2006 — Lei Maria da Penha)
+- `penal-defesa-em-crimes-de-transito-ctb-lei-9-503-1997` — Defesa em Crimes de Trânsito (CTB — Lei 9.503/1997)
+- `penal-defesa-em-crimes-contra-a-honra-calunia-difamacao-e-injuria` — Defesa em Crimes contra a Honra (Calúnia, Difamação e Injúria)
+- `penal-defesa-em-crime-de-estelionato-e-fraudes-art-171-cp` — Defesa em Crime de Estelionato e Fraudes (art. 171 CP)
+- `penal-defesa-em-crime-de-associacao-e-organizacao-criminosa-lei-12-850-2013-e-art-288-cp` — Defesa em Crime de Associação e Organização Criminosa (Lei 12.850/2013 e art. 288 CP)
+- `penal-defesa-em-crimes-contra-crianca-e-adolescente-eca-lei-8-069-1990` — Defesa em Crimes contra Criança e Adolescente (ECA — Lei 8.069/1990)
+- `penal-defesa-em-crime-de-perseguicao-stalking-art-147-a-cp` — Defesa em Crime de Perseguição / Stalking (art. 147-A CP)
+- `penal-pedido-de-aplicacao-do-principio-da-insignificancia-atipicidade-material` — Pedido de Aplicação do Princípio da Insignificância (Atipicidade Material)
+- `penal-analise-de-tipicidade-e-enquadramento-penal` — Análise de Tipicidade e Enquadramento Penal
+- `penal-reconhecimento-de-crime-continuado-e-dosimetria-do-concurso-de-crimes-arts-69-70-e-71-cp` — Reconhecimento de Crime Continuado e Dosimetria do Concurso de Crimes (arts. 69, 70 e 71 CP)
+- `penal-pedido-de-substituicao-de-pena-privativa-de-liberdade-por-penas-restritivas-de-direitos-art-44-cp` — Pedido de Substituição de Pena Privativa de Liberdade por Penas Restritivas de Direitos (art. 44 CP)
+- `penal-pedido-de-sursis-da-pena-suspensao-condicional-da-pena-art-77-cp` — Pedido de Sursis da Pena (Suspensão Condicional da Pena — art. 77 CP)
+- `penal-recurso-em-sentido-estrito-contra-pronuncia-no-juri-art-581-iv-cpp` — Recurso em Sentido Estrito contra Pronúncia no Júri (art. 581, IV CPP)
+- `penal-pedido-de-desaforamento-no-tribunal-do-juri-art-427-cpp` — Pedido de Desaforamento no Tribunal do Júri (art. 427 CPP)
+- `penal-elaboracao-de-quesitos-no-tribunal-do-juri` — Elaboração de Quesitos no Tribunal do Júri
+- `penal-pedido-de-detracao-penal-art-42-cp` — Pedido de Detração Penal (art. 42 CP)
+- `penal-pedido-de-unificacao-de-penas-art-111-lep` — Pedido de Unificação de Penas (art. 111 LEP)
+- `penal-pedido-de-saidas-temporarias-art-122-lep` — Pedido de Saídas Temporárias (art. 122 LEP)
+- `penal-pedido-de-prisao-domiciliar-art-117-lep` — Pedido de Prisão Domiciliar (art. 117 LEP)
+- `penal-pedido-de-monitoramento-eletronico-como-medida-cautelar-ou-executoria` — Pedido de Monitoramento Eletrônico como Medida Cautelar ou Executória
+- `penal-pedido-de-trabalho-externo` — Pedido de Trabalho Externo
+- `penal-pedido-de-arquivamento-de-inquerito-policial` — Pedido de Arquivamento de Inquérito Policial
+- `penal-noticia-crime-elaboracao-e-protocolo` — Notícia-Crime — Elaboração e Protocolo
+- `penal-habilitacao-como-assistente-da-acusacao-art-268-cpp` — Habilitação como Assistente da Acusação (art. 268 CPP)
+- `penal-acao-civil-ex-delicto-reparacao-de-danos-com-base-em-sentenca-penal-condenatoria-art-63-cpp` — Ação Civil ex Delicto — Reparação de Danos com Base em Sentença Penal Condenatória (art. 63 CPP)
+- `penal-impugnacao-de-sequestro-de-bens-e-bloqueio-patrimonial-arts-125-e-131-cpp` — Impugnação de Sequestro de Bens e Bloqueio Patrimonial (arts. 125 e 131 CPP)
+- `penal-pedido-de-restituicao-de-coisas-apreendidas-art-120-cpp` — Pedido de Restituição de Coisas Apreendidas (art. 120 CPP)
+- `penal-incidente-de-insanidade-mental-art-149-cpp` — Incidente de Insanidade Mental (art. 149 CPP)
+- `penal-pedido-de-sigilo-processual-segredo-de-justica-em-materia-penal-art-201-6o-cpp` — Pedido de Sigilo Processual / Segredo de Justiça em Matéria Penal (art. 201 §6º CPP)
+- `penal-representacao-criminal-por-crime-de-acao-penal-publica-condicionada` — Representação Criminal por Crime de Ação Penal Pública Condicionada
+- `penal-pedido-de-retratacao-de-representacao-criminal-art-102-cp` — Pedido de Retratação de Representação Criminal (art. 102 CP)
+- `penal-defesa-em-crimes-previstos-na-lei-de-abuso-de-autoridade-lei-13-869-2019` — Defesa em Crimes Previstos na Lei de Abuso de Autoridade (Lei 13.869/2019)
+- `penal-defesa-em-crime-de-corrupcao-ativa-de-testemunha-ou-auxiliar-da-justica-art-343-cp` — Defesa em Crime de Corrupção Ativa de Testemunha ou Auxiliar da Justiça (art. 343 CP)
+- `penal-agravo-regimental-em-materia-criminal-nos-tribunais-superiores` — Agravo Regimental em Matéria Criminal nos Tribunais Superiores
+- `penal-reclamacao-constitucional-em-materia-penal-art-102-i-l-cf-e-art-988-cpc-aplicavel` — Reclamação Constitucional em Matéria Penal (art. 102, I, 'l' CF e art. 988 CPC aplicável)
+- `penal-defesa-em-acao-penal-de-competencia-originaria-foro-privilegiado` — Defesa em Ação Penal de Competência Originária (Foro Privilegiado)
+- `penal-pedido-de-homologacao-de-acordo-de-nao-persecucao-penal-extrajudicial-anpp-fase-de-recusa` — Pedido de Homologação de Acordo de Não Persecução Penal Extrajudicial (ANPP — fase de recusa)
+- `penal-analise-de-dosimetria-da-pena-e-recurso-sobre-fixacao` — Análise de Dosimetria da Pena e Recurso sobre Fixação
+
+## Previdenciário (69)
+
+- `previdenciario-acao-de-concessao-de-beneficio-previdenciario` — Acao de Concessao de Beneficio Previdenciario
+- `previdenciario-acao-de-revisao-de-beneficio-previdenciario` — Acao de Revisao de Beneficio Previdenciario
+- `previdenciario-peticao-de-aposentadoria` — Peticao de Aposentadoria
+- `previdenciario-beneficios-por-incapacidade-auxilio-temporario-e-aposentadoria-permanente` — Benefícios por Incapacidade: Auxílio Temporário e Aposentadoria Permanente
+- `previdenciario-bpc-loas-beneficio-de-prestacao-continuada` — BPC/LOAS — Beneficio de Prestacao Continuada
+- `previdenciario-recurso-ao-crps-recurso-administrativo-previdenciario` — Recurso ao CRPS — Recurso Administrativo Previdenciario
+- `previdenciario-mandado-de-seguranca-contra-ato-do-inss` — Mandado de Seguranca contra ato do INSS
+- `previdenciario-parecer-previdenciario-analise-de-direitos-e-tempo` — Parecer Previdenciario — Analise de Direitos e Tempo
+- `previdenciario-acao-de-concessao-de-pensao-por-morte` — Acao de Concessao de Pensao por Morte
+- `previdenciario-acao-de-concessao-de-auxilio-acidente` — Acao de Concessao de Auxilio-Acidente
+- `previdenciario-acao-de-concessao-de-aposentadoria-por-idade-urbana` — Acao de Concessao de Aposentadoria por Idade Urbana
+- `previdenciario-acao-de-concessao-de-aposentadoria-por-idade-rural` — Acao de Concessao de Aposentadoria por Idade Rural
+- `previdenciario-acao-de-concessao-de-aposentadoria-especial` — Acao de Concessao de Aposentadoria Especial
+- `previdenciario-acao-de-concessao-de-salario-maternidade` — Acao de Concessao de Salario-Maternidade
+- `previdenciario-revisao-da-vida-toda-diagnostico-e-modulacao-do-tema-1102-stf` — Revisão da Vida Toda — Diagnóstico e Modulação do Tema 1102/STF
+- `previdenciario-acao-de-revisao-por-reconhecimento-de-tempo-especial` — Acao de Revisao por Reconhecimento de Tempo Especial
+- `previdenciario-acao-de-revisao-por-erro-de-calculo-da-rmi` — Acao de Revisao por Erro de Calculo da RMI
+- `previdenciario-revisao-de-enquadramento-previdenciario` — Revisão de Enquadramento Previdenciário
+- `previdenciario-restabelecimento-de-beneficio-previdenciario` — Restabelecimento de Benefício Previdenciário
+- `previdenciario-tutela-de-urgencia-em-materia-previdenciaria` — Tutela de Urgência em Matéria Previdenciária
+- `previdenciario-ctc-certidao-de-tempo-de-contribuicao` — CTC — Certidão de Tempo de Contribuição
+- `previdenciario-averbacao-de-tempo-de-servico-contribuicao` — Averbação de Tempo de Serviço/Contribuição
+- `previdenciario-acao-acidentaria` — Ação Acidentária
+- `previdenciario-impugnacao-a-pericia-medica` — Impugnação à Perícia Médica
+- `previdenciario-embargos-de-declaracao-em-materia-previdenciaria` — Embargos de Declaração em Matéria Previdenciária
+- `previdenciario-agravo-de-instrumento-em-materia-previdenciaria` — Agravo de Instrumento em Matéria Previdenciária
+- `previdenciario-agravo-interno-em-materia-previdenciaria` — Agravo Interno em Matéria Previdenciária
+- `previdenciario-apelacao-em-materia-previdenciaria` — Apelação em Matéria Previdenciária
+- `previdenciario-aposentadoria-por-tempo-de-contribuicao-analise-das-regras-de-transicao-ec-103-2019` — Aposentadoria por Tempo de Contribuição — Análise das Regras de Transição (EC 103/2019)
+- `previdenciario-aposentadoria-do-professor-no-rgps-reducao-de-tempo-de-contribuicao` — Aposentadoria do Professor no RGPS — Redução de Tempo de Contribuição
+- `previdenciario-planejamento-previdenciario-individual-estrategia-de-maximizacao-do-beneficio` — Planejamento Previdenciário Individual — Estratégia de Maximização do Benefício
+- `previdenciario-analise-e-correcao-do-cnis-cadastro-nacional-de-informacoes-sociais` — Análise e Correção do CNIS — Cadastro Nacional de Informações Sociais
+- `previdenciario-reconhecimento-de-segurado-especial-rural-concessao-de-beneficio` — Reconhecimento de Segurado Especial Rural — Concessão de Benefício
+- `previdenciario-auxilio-reclusao-concessao-para-dependentes-de-segurado-preso` — Auxílio-Reclusão — Concessão para Dependentes de Segurado Preso
+- `previdenciario-reconhecimento-de-tempo-de-servico-em-empresa-extinta-ou-sem-registro-formal` — Reconhecimento de Tempo de Serviço em Empresa Extinta ou sem Registro Formal
+- `previdenciario-calculo-e-impugnacao-do-fator-previdenciario-beneficios-anteriores-a-ec-103-2019` — Cálculo e Impugnação do Fator Previdenciário (Benefícios Anteriores à EC 103/2019)
+- `previdenciario-direito-adquirido-ao-beneficio-pelas-regras-anteriores-a-ec-103-2019` — Direito Adquirido ao Benefício pelas Regras Anteriores à EC 103/2019
+- `previdenciario-execucao-de-sentenca-previdenciaria-rpv-e-precatorio-federal` — Execução de Sentença Previdenciária — RPV e Precatório Federal
+- `previdenciario-impugnacao-a-alta-programada-dcb-antecipada-do-inss` — Impugnação à Alta Programada (DCB Antecipada) do INSS
+- `previdenciario-habeas-data-para-acesso-a-dados-previdenciarios-cnis-plenus-suibe` — Habeas Data para Acesso a Dados Previdenciários (CNIS/PLENUS/SUIBE)
+- `previdenciario-reconhecimento-de-qualidade-de-dependente-para-fins-de-pensao-por-morte` — Reconhecimento de Qualidade de Dependente para Fins de Pensão por Morte
+- `previdenciario-analise-de-acumulacao-licita-e-ilicita-de-beneficios-previdenciarios` — Análise de Acumulação Lícita e Ilícita de Benefícios Previdenciários
+- `previdenciario-reabilitacao-profissional-garantia-judicial-do-direito-pelo-segurado` — Reabilitação Profissional — Garantia Judicial do Direito pelo Segurado
+- `previdenciario-analise-de-ppra-ltcat-ppp-pgr-para-comprovacao-de-atividade-especial` — Análise de PPRA/LTCAT/PPP/PGR para Comprovação de Atividade Especial
+- `previdenciario-recurso-especial-previdenciario-ao-stj` — Recurso Especial Previdenciário ao STJ
+- `previdenciario-revisao-do-salario-de-beneficio-pelo-periodo-basico-de-calculo-pbc-incorreto` — Revisão do Salário-de-Benefício pelo Período Básico de Cálculo (PBC) Incorreto
+- `previdenciario-planejamento-e-regularizacao-de-contribuicoes-do-contribuinte-individual-e-mei` — Planejamento e Regularização de Contribuições do Contribuinte Individual e MEI
+- `previdenciario-reconhecimento-de-tempo-de-servico-rural-anterior-a-lei-8-213-1991-sem-contribuicao` — Reconhecimento de Tempo de Serviço Rural Anterior à Lei 8.213/1991 (sem contribuição)
+- `previdenciario-auditoria-da-carta-de-concessao-do-inss-verificacao-de-calculo` — Auditoria da Carta de Concessão do INSS — Verificação de Cálculo
+- `previdenciario-defesa-do-empregador-em-acao-regressiva-do-inss-por-acidente-de-trabalho` — Defesa do Empregador em Ação Regressiva do INSS por Acidente de Trabalho
+- `previdenciario-contestacao-de-bloqueio-ou-suspensao-de-beneficio-por-divergencia-cadastral` — Contestação de Bloqueio ou Suspensão de Benefício por Divergência Cadastral
+- `previdenciario-habilitacao-de-dependente-superveniente-em-pensao-por-morte` — Habilitação de Dependente Superveniente em Pensão por Morte
+- `previdenciario-reconhecimento-de-uniao-estavel-para-fins-previdenciarios` — Reconhecimento de União Estável para Fins Previdenciários
+- `previdenciario-acao-de-indenizacao-por-dano-moral-contra-o-inss` — Ação de Indenização por Dano Moral contra o INSS
+- `previdenciario-revisao-de-pensao-por-morte-rateio-com-novo-dependente-habilitado` — Revisão de Pensão por Morte — Rateio com Novo Dependente Habilitado
+- `previdenciario-revisao-da-qualidade-de-segurado-e-periodo-de-graca` — Revisão da Qualidade de Segurado e Período de Graça
+- `previdenciario-aposentadoria-pelo-regime-proprio-de-previdencia-social-rpps-analise-e-pedido` — Aposentadoria pelo Regime Próprio de Previdência Social (RPPS) — Análise e Pedido
+- `previdenciario-salario-maternidade-rural-concessao-para-segurada-especial` — Salário-Maternidade Rural — Concessão para Segurada Especial
+- `previdenciario-defesa-em-cessacao-de-beneficio-por-alegacao-de-acumulacao-vedada-pelo-inss` — Defesa em Cessação de Benefício por Alegação de Acumulação Vedada pelo INSS
+- `previdenciario-conversao-de-tempo-especial-em-tempo-comum-calculo-e-estrategia` — Conversão de Tempo Especial em Tempo Comum — Cálculo e Estratégia
+- `previdenciario-acao-de-revisao-de-beneficio-de-previdencia-complementar-efpc-fundo-de-pensao` — Ação de Revisão de Benefício de Previdência Complementar (EFPC/Fundo de Pensão)
+- `previdenciario-estrategia-administrativa-de-prorrogacao-de-auxilio-por-incapacidade-temporaria` — Estratégia Administrativa de Prorrogação de Auxílio por Incapacidade Temporária
+- `previdenciario-acao-de-revisao-por-periodos-de-contribuicao-nao-reconhecidos-pelo-inss` — Ação de Revisão por Períodos de Contribuição Não Reconhecidos pelo INSS
+- `previdenciario-contestacao-do-nexo-tecnico-epidemiologico-ntep-pelo-empregador` — Contestação do Nexo Técnico Epidemiológico (NTEP) pelo Empregador
+- `previdenciario-revisao-de-beneficio-do-rgps-por-inobservancia-do-piso-mensal-diagnostico-e-limites` — Revisão de Benefício do RGPS por Inobservância do Piso Mensal — Diagnóstico e Limites
+- `previdenciario-analise-de-invalidez-preexistente-versus-agravamento-de-doenca-para-fins-de-beneficio` — Análise de Invalidez Preexistente versus Agravamento de Doença para Fins de Benefício
+- `previdenciario-acao-de-revisao-pelo-limite-do-teto-do-rgps-beneficio-limitado-indevidamente` — Ação de Revisão pelo Limite do Teto do RGPS — Benefício Limitado Indevidamente
+- `previdenciario-aposentadoria-especial-do-servidor-publico-por-atividade-de-risco-ou-com-deficiencia-rpps` — Aposentadoria Especial do Servidor Público por Atividade de Risco ou com Deficiência (RPPS)
+- `previdenciario-desistencia-e-opcao-de-aposentadoria-hipoteses-legais-e-vedacao-a-desaposentacao` — Desistência e Opção de Aposentadoria — Hipóteses Legais e Vedação à Desaposentação
+
+## Regulatório (59)
+
+- `regulatorio-recurso-sancionatorio-em-processo-administrativo-de-agencia-reguladora` — Recurso Sancionatório em Processo Administrativo de Agência Reguladora
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-ans` — Defesa em Processo Administrativo Sancionador da ANS
+- `regulatorio-parecer-de-compliance-regulatorio` — Parecer de Compliance Regulatório
+- `regulatorio-recurso-contra-multa-de-agencia-reguladora` — Recurso contra Multa de Agência Reguladora
+- `regulatorio-pedido-de-habilitacao-ou-licenca-perante-agencia-reguladora` — Pedido de Habilitação ou Licença perante Agência Reguladora
+- `regulatorio-programa-de-integridade-e-anticorrupcao` — Programa de Integridade e Anticorrupção
+- `regulatorio-representacao-em-audiencia-publica-regulatoria` — Representação em Audiência Pública Regulatória
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-anatel` — Defesa em Processo Administrativo Sancionador da ANATEL
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-aneel` — Defesa em Processo Administrativo Sancionador da ANEEL
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-anvisa` — Defesa em Processo Administrativo Sancionador da ANVISA
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-anp` — Defesa em Processo Administrativo Sancionador da ANP
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-antt` — Defesa em Processo Administrativo Sancionador da ANTT
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-antaq` — Defesa em Processo Administrativo Sancionador da ANTAQ
+- `regulatorio-defesa-em-processo-administrativo-sancionador-da-cvm` — Defesa em Processo Administrativo Sancionador da CVM
+- `regulatorio-defesa-em-processo-administrativo-sancionador-do-bacen-e-da-susep` — Defesa em Processo Administrativo Sancionador do BACEN e da SUSEP
+- `regulatorio-recurso-ao-crsfn-conselho-de-recursos-do-sistema-financeiro-nacional` — Recurso ao CRSFN — Conselho de Recursos do Sistema Financeiro Nacional
+- `regulatorio-notificacao-de-ato-de-concentracao-ao-cade` — Notificação de Ato de Concentração ao CADE
+- `regulatorio-defesa-em-processo-administrativo-antitruste-no-cade` — Defesa em Processo Administrativo Antitruste no CADE
+- `regulatorio-tcc-termo-de-compromisso-de-cessacao-perante-o-cade` — TCC — Termo de Compromisso de Cessação perante o CADE
+- `regulatorio-acordo-de-leniencia-antitruste-cade` — Acordo de Leniência Antitruste (CADE)
+- `regulatorio-pedido-de-medida-preventiva-no-cade` — Pedido de Medida Preventiva no CADE
+- `regulatorio-consulta-formal-ao-cade-sobre-ato-de-concentracao-ou-conduta` — Consulta Formal ao CADE sobre Ato de Concentração ou Conduta
+- `regulatorio-pedido-de-registro-de-produto-junto-a-anvisa` — Pedido de Registro de Produto junto à ANVISA
+- `regulatorio-recurso-contra-cancelamento-de-registro-ou-autorizacao-anvisa` — Recurso contra Cancelamento de Registro ou Autorização ANVISA
+- `regulatorio-impugnacao-de-termo-de-apreensao-ou-interdicao-sanitaria` — Impugnação de Termo de Apreensão ou Interdição Sanitária
+- `regulatorio-recurso-contra-cancelamento-de-autorizacao-de-funcionamento-afe-ae-anvisa` — Recurso contra Cancelamento de Autorização de Funcionamento (AFE/AE): ANVISA
+- `regulatorio-registro-prioritario-de-medicamento-e-programas-de-acesso-expandido-ou-uso-compassivo-anvisa` — Registro Prioritário de Medicamento e Programas de Acesso Expandido ou Uso Compassivo (ANVISA)
+- `regulatorio-pedido-de-outorga-de-servico-de-telecomunicacoes-anatel` — Pedido de Outorga de Serviço de Telecomunicações (ANATEL)
+- `regulatorio-recurso-contra-cancelamento-ou-suspensao-de-outorga-da-anatel` — Recurso contra Cancelamento ou Suspensão de Outorga da ANATEL
+- `regulatorio-pedido-de-renovacao-de-concessao-ou-autorizacao-de-radiodifusao` — Pedido de Renovação de Concessão ou Autorização de Radiodifusão
+- `regulatorio-autorizacao-para-uso-de-radiofrequencia-espectro-anatel` — Autorização para Uso de Radiofrequência — Espectro (ANATEL)
+- `regulatorio-contestacao-de-calculo-tarifario-junto-a-aneel` — Contestação de Cálculo Tarifário junto à ANEEL
+- `regulatorio-pedido-de-revisao-extraordinaria-de-tarifa-junto-a-aneel` — Pedido de Revisão Extraordinária de Tarifa junto à ANEEL
+- `regulatorio-pedido-de-reequilibrio-economico-financeiro-de-contrato-de-concessao` — Pedido de Reequilíbrio Econômico-Financeiro de Contrato de Concessão
+- `regulatorio-defesa-em-processo-de-caducidade-ou-intervencao-em-concessao` — Defesa em Processo de Caducidade ou Intervenção em Concessão
+- `regulatorio-pedido-de-prorrogacao-de-concessao-ou-permissao-de-servico-publico` — Pedido de Prorrogação de Concessão ou Permissão de Serviço Público
+- `regulatorio-impugnacao-de-edital-de-licitacao-de-concessao-ou-ppp` — Impugnação de Edital de Licitação de Concessão ou PPP
+- `regulatorio-mandado-de-seguranca-contra-ato-de-agencia-reguladora` — Mandado de Segurança contra Ato de Agência Reguladora
+- `regulatorio-acao-anulatoria-de-ato-regulatorio` — Ação Anulatória de Ato Regulatório
+- `regulatorio-consulta-formal-a-agencia-reguladora-pedido-de-orientacao-regulatoria` — Consulta Formal a Agência Reguladora — Pedido de Orientação Regulatória
+- `regulatorio-due-diligence-regulatoria-em-m-a-de-setor-regulado` — Due Diligence Regulatória em M&A de Setor Regulado
+- `regulatorio-notificacao-de-mudanca-de-controle-societario-a-agencia-reguladora` — Notificação de Mudança de Controle Societário a Agência Reguladora
+- `regulatorio-negociacao-e-formalizacao-de-tac-perante-agencia-reguladora` — Negociação e Formalização de TAC perante Agência Reguladora
+- `regulatorio-habilitacao-contratacao-e-cessao-de-direitos-de-exploracao-e-producao-anp` — Habilitação, Contratação e Cessão de Direitos de Exploração e Produção (ANP)
+- `regulatorio-defesa-em-processo-de-intervencao-em-operadora-de-plano-de-saude-ans` — Defesa em Processo de Intervenção em Operadora de Plano de Saúde (ANS)
+- `regulatorio-reajuste-de-plano-de-saude-coletivo-agrupamento-negociacao-e-comunicacao-a-ans` — Reajuste de Plano de Saúde Coletivo: Agrupamento, Negociação e Comunicação à ANS
+- `regulatorio-impugnacao-e-recurso-no-ressarcimento-ao-sus-perante-a-ans` — Impugnação e Recurso no Ressarcimento ao SUS perante a ANS
+- `regulatorio-analise-de-impacto-regulatorio-air-e-participacao-em-processo-normativo-de-agencia` — Análise de Impacto Regulatório (AIR) e Participação em Processo Normativo de Agência
+- `regulatorio-pedido-de-reconsideracao-de-decisao-de-agencia-reguladora` — Pedido de Reconsideração de Decisão de Agência Reguladora
+- `regulatorio-tutela-de-urgencia-para-suspender-efeitos-de-sancao-regulatoria` — Tutela de Urgência para Suspender Efeitos de Sanção Regulatória
+- `regulatorio-habilitacao-para-transporte-rodoviario-de-cargas-ou-passageiros-antt` — Habilitação para Transporte Rodoviário de Cargas ou Passageiros (ANTT)
+- `regulatorio-pedido-de-autorizacao-para-operacao-portuaria-antaq` — Pedido de Autorização para Operação Portuária (ANTAQ)
+- `regulatorio-defesa-em-processo-de-supervisao-da-previc` — Defesa em Processo de Supervisão da PREVIC
+- `regulatorio-pedido-de-autorizacao-para-funcionamento-de-instituicao-de-pagamento-bacen` — Pedido de Autorização para Funcionamento de Instituição de Pagamento (BACEN)
+- `regulatorio-pedido-de-registro-de-oferta-publica-de-valores-mobiliarios-cvm` — Pedido de Registro de Oferta Pública de Valores Mobiliários (CVM)
+- `regulatorio-pedido-de-dispensa-ou-isencao-de-registro-de-oferta-na-cvm` — Pedido de Dispensa ou Isenção de Registro de Oferta na CVM
+- `regulatorio-parecer-setorial-regulatorio-telecomunicacoes-energia-saude-ou-petroleo` — Parecer Setorial Regulatório — Telecomunicações, Energia, Saúde ou Petróleo
+- `regulatorio-compliance-regulatorio-setorial-diagnostico-e-plano-de-acao` — Compliance Regulatório Setorial — Diagnóstico e Plano de Ação
+- `regulatorio-revisao-juridica-de-contrato-de-concessao-ou-ppp` — Revisão Jurídica de Contrato de Concessão ou PPP
+
+## Saúde (69)
+
+- `saude-obrigacao-de-fazer-plano-de-saude` — Obrigação de Fazer — Plano de Saúde
+- `saude-indenizacao-por-erro-medico` — Indenização por Erro Médico
+- `saude-defesa-de-medico-em-processo-cfm-crm` — Defesa de Médico em Processo CFM/CRM
+- `saude-acao-de-reembolso-de-despesas-medicas` — Ação de Reembolso de Despesas Médicas
+- `saude-liminar-para-tratamento-de-alto-custo` — Liminar para Tratamento de Alto Custo
+- `saude-acao-de-responsabilidade-civil-hospitalar` — Ação de Responsabilidade Civil Hospitalar
+- `saude-notificacao-extrajudicial-ao-plano-de-saude` — Notificação Extrajudicial ao Plano de Saúde
+- `saude-recurso-contra-cancelamento-de-plano-de-saude` — Recurso contra Cancelamento de Plano de Saúde
+- `saude-acao-contra-plano-de-saude-por-negativa-de-cobertura-doenca-rara` — Ação contra Plano de Saúde por Negativa de Cobertura (Doença Rara)
+- `saude-acao-de-indenizacao-por-erro-medico-cirurgia` — Ação de Indenização por Erro Médico (Cirurgia)
+- `saude-acao-contra-anvisa-medicamento-produto` — Ação contra ANVISA (Medicamento/Produto)
+- `saude-mandado-de-seguranca-para-fornecimento-de-medicamento-pelo-sus` — Mandado de Segurança para Fornecimento de Medicamento pelo SUS
+- `saude-acao-de-indenizacao-por-infeccao-hospitalar-iras` — Ação de Indenização por Infecção Hospitalar (IRAS)
+- `saude-representacao-ao-crm-por-infracao-etica-medica` — Representação ao CRM por Infração Ética Médica
+- `saude-acao-de-revisao-de-reajuste-abusivo-de-plano-de-saude` — Ação de Revisão de Reajuste Abusivo de Plano de Saúde
+- `saude-acao-contra-plano-de-saude-por-negativa-de-cobertura-com-base-em-doenca-preexistente` — Ação contra Plano de Saúde por Negativa de Cobertura com Base em Doença Preexistente
+- `saude-acao-por-descumprimento-de-prazo-maximo-de-atendimento-rn-ans-n-566-2022` — Ação por Descumprimento de Prazo Máximo de Atendimento (RN ANS n. 566/2022)
+- `saude-acao-por-negativa-de-home-care-internacao-domiciliar` — Ação por Negativa de Home Care / Internação Domiciliar
+- `saude-acao-por-negativa-de-cobertura-de-protese-e-ortese-ligada-ao-ato-cirurgico` — Ação por Negativa de Cobertura de Prótese e Órtese Ligada ao Ato Cirúrgico
+- `saude-acao-por-negativa-de-cobertura-de-procedimento-fora-do-rol-ans-tese-da-cobertura-ampliada-doenca-grave` — Ação por Negativa de Cobertura de Procedimento Fora do Rol ANS (Tese da Cobertura Ampliada / Doença Grave)
+- `saude-acao-por-rescisao-unilateral-irregular-de-plano-de-saude-pela-operadora` — Ação por Rescisão Unilateral Irregular de Plano de Saúde pela Operadora
+- `saude-portabilidade-de-carencia-impugnacao-de-recusa-indevida` — Portabilidade de Carência — Impugnação de Recusa Indevida
+- `saude-acao-por-exclusao-indevida-de-dependente-de-plano-de-saude` — Ação por Exclusão Indevida de Dependente de Plano de Saúde
+- `saude-defesa-do-beneficiario-na-rescisao-de-plano-coletivo-empresarial-pelo-empregador` — Defesa do Beneficiário na Rescisão de Plano Coletivo Empresarial pelo Empregador
+- `saude-acao-de-responsabilidade-civil-por-erro-em-diagnostico-tardio-ou-omissao-diagnostica` — Ação de Responsabilidade Civil por Erro em Diagnóstico Tardio ou Omissão Diagnóstica
+- `saude-acao-de-responsabilidade-civil-odontologica-erro-em-procedimento-dentario` — Ação de Responsabilidade Civil Odontológica (Erro em Procedimento Dentário)
+- `saude-acao-de-responsabilidade-civil-por-erro-de-medico-anestesista` — Ação de Responsabilidade Civil por Erro de Médico Anestesista
+- `saude-acao-de-responsabilidade-civil-em-cirurgia-plastica-obrigacao-de-resultado-estetica` — Ação de Responsabilidade Civil em Cirurgia Plástica (Obrigação de Resultado — Estética)
+- `saude-acao-de-responsabilidade-civil-de-psiquiatra-por-dano-ao-paciente-suicidio-automutilacao` — Ação de Responsabilidade Civil de Psiquiatra por Dano ao Paciente (Suicídio / Automutilação)
+- `saude-defesa-de-odontologo-em-processo-etico-no-cro` — Defesa de Odontólogo em Processo Ético no CRO
+- `saude-defesa-de-psicologo-em-processo-etico-no-cfp-crp` — Defesa de Psicólogo em Processo Ético no CFP/CRP
+- `saude-defesa-de-enfermeiro-tecnico-em-processo-etico-no-coren` — Defesa de Enfermeiro/Técnico em Processo Ético no COREN
+- `saude-defesa-de-farmaceutico-em-processo-etico-no-crf` — Defesa de Farmacêutico em Processo Ético no CRF
+- `saude-defesa-em-auto-de-infracao-da-vigilancia-sanitaria-municipal-ou-estadual-visa` — Defesa em Auto de Infração da Vigilância Sanitária Municipal ou Estadual (VISA)
+- `saude-recurso-contra-interdicao-ou-suspensao-de-estabelecimento-de-saude-pela-vigilancia-sanitaria` — Recurso contra Interdição ou Suspensão de Estabelecimento de Saúde pela Vigilância Sanitária
+- `saude-defesa-em-processo-administrativo-da-anvisa-cancelamento-de-registro-de-produto` — Defesa em Processo Administrativo da ANVISA (Cancelamento de Registro de Produto)
+- `saude-pedido-de-registro-ou-renovacao-de-produto-de-saude-junto-a-anvisa-impugnacao-de-indeferimento` — Pedido de Registro ou Renovação de Produto de Saúde junto à ANVISA — Impugnação de Indeferimento
+- `saude-acao-de-responsabilidade-civil-por-medicamento-falsificado-ou-adulterado` — Ação de Responsabilidade Civil por Medicamento Falsificado ou Adulterado
+- `saude-acao-contra-o-poder-publico-para-fornecimento-de-medicamento-de-alto-custo-nao-incorporado-ao-sus` — Ação contra o Poder Público para Fornecimento de Medicamento de Alto Custo Não Incorporado ao SUS
+- `saude-acao-de-responsabilidade-civil-do-estado-por-erro-medico-em-hospital-publico` — Ação de Responsabilidade Civil do Estado por Erro Médico em Hospital Público
+- `saude-acao-civil-publica-por-dano-a-saude-coletiva-contaminacao-servico-deficiente` — Ação Civil Pública por Dano à Saúde Coletiva (Contaminação / Serviço Deficiente)
+- `saude-pedido-de-internacao-psiquiatrica-compulsoria-ou-involuntaria-lei-10-216-2001` — Pedido de Internação Psiquiátrica Compulsória ou Involuntária (Lei 10.216/2001)
+- `saude-impugnacao-de-alta-hospitalar-prematura-tutela-de-urgencia` — Impugnação de Alta Hospitalar Prematura — Tutela de Urgência
+- `saude-elaboracao-e-assessoria-juridica-em-diretiva-antecipada-de-vontade-testamento-vital` — Elaboração e Assessoria Jurídica em Diretiva Antecipada de Vontade (Testamento Vital)
+- `saude-acao-por-violacao-do-consentimento-informado-procedimento-realizado-sem-autorizacao` — Ação por Violação do Consentimento Informado (Procedimento Realizado Sem Autorização)
+- `saude-acao-de-acesso-a-prontuario-medico-impugnacao-de-recusa` — Ação de Acesso a Prontuário Médico — Impugnação de Recusa
+- `saude-acao-de-responsabilidade-civil-por-abandono-de-paciente-pelo-medico` — Ação de Responsabilidade Civil por Abandono de Paciente pelo Médico
+- `saude-acao-de-responsabilidade-civil-por-erro-em-exame-laboratorial-ou-de-imagem` — Ação de Responsabilidade Civil por Erro em Exame Laboratorial ou de Imagem
+- `saude-acao-de-reembolso-por-atendimento-de-urgencia-em-rede-nao-credenciada` — Ação de Reembolso por Atendimento de Urgência em Rede Não Credenciada
+- `saude-acao-por-glosa-indevida-de-procedimento-pelo-plano-de-saude-prestador-vs-operadora` — Ação por Glosa Indevida de Procedimento pelo Plano de Saúde (Prestador vs. Operadora)
+- `saude-impugnacao-de-descredenciamento-de-prestador-de-rede-assistencial-pelo-plano` — Impugnação de Descredenciamento de Prestador de Rede Assistencial pelo Plano
+- `saude-acao-contra-plano-de-saude-por-negativa-de-cobertura-de-tratamento-oncologico` — Ação contra Plano de Saúde por Negativa de Cobertura de Tratamento Oncológico
+- `saude-acao-contra-plano-de-saude-por-negativa-de-cobertura-de-saude-mental-psicoterapia-internacao-psiquiatrica` — Ação contra Plano de Saúde por Negativa de Cobertura de Saúde Mental (Psicoterapia / Internação Psiquiátrica)
+- `saude-defesa-do-beneficiario-no-cancelamento-do-plano-por-inadimplemento-prazo-rn-ans` — Defesa do Beneficiário no Cancelamento do Plano por Inadimplemento (Prazo RN ANS)
+- `saude-reclamacao-a-ans-e-notificacao-de-intermediacao-preliminar-nip` — Reclamação à ANS e Notificação de Intermediação Preliminar (NIP)
+- `saude-acao-de-responsabilidade-civil-em-reproducao-medicamente-assistida-falha-de-clinica-de-fertilizacao` — Ação de Responsabilidade Civil em Reprodução Medicamente Assistida (Falha de Clínica de Fertilização)
+- `saude-assessoria-juridica-em-pesquisa-clinica-com-seres-humanos-conep-cep` — Assessoria Jurídica em Pesquisa Clínica com Seres Humanos (CONEP/CEP)
+- `saude-defesa-em-acao-de-responsabilidade-civil-por-dano-estetico-decorrente-de-procedimento-medico` — Defesa em Ação de Responsabilidade Civil por Dano Estético Decorrente de Procedimento Médico
+- `saude-acao-de-indenizacao-contra-plano-de-saude-por-lista-de-espera-excessiva-dano-moral` — Ação de Indenização contra Plano de Saúde por Lista de Espera Excessiva (Dano Moral)
+- `saude-acao-de-revisao-de-contrato-de-plano-coletivo-por-adesao-impugnacao-de-clausulas-abusivas` — Ação de Revisão de Contrato de Plano Coletivo por Adesão — Impugnação de Cláusulas Abusivas
+- `saude-acao-de-indenizacao-por-recusa-ou-demora-em-transplante-de-orgao-plano-ou-estado` — Ação de Indenização por Recusa ou Demora em Transplante de Órgão (Plano ou Estado)
+- `saude-habeas-corpus-para-impugnacao-de-internacao-psiquiatrica-indevida` — Habeas Corpus para Impugnação de Internação Psiquiátrica Indevida
+- `saude-acao-de-reparacao-de-danos-por-infeccao-hospitalar-em-procedimento-ambulatorial-ou-pos-cirurgico` — Ação de Reparação de Danos por Infecção Hospitalar em Procedimento Ambulatorial ou Pós-Cirúrgico
+- `saude-notificacao-extrajudicial-a-plano-de-saude-por-negativa-de-cobertura-com-pedido-de-tutela-antecipada` — Notificação Extrajudicial a Plano de Saúde por Negativa de Cobertura com Pedido de Tutela Antecipada
+- `saude-elaboracao-de-contrato-de-prestacao-de-servicos-medicos-clinica-medico-pj` — Elaboração de Contrato de Prestação de Serviços Médicos (Clínica / Médico PJ)
+- `saude-elaboracao-de-contrato-de-credenciamento-entre-prestador-de-saude-e-operadora-de-plano` — Elaboração de Contrato de Credenciamento entre Prestador de Saúde e Operadora de Plano
+- `saude-parecer-juridico-sobre-responsabilidade-civil-em-telemedicina` — Parecer Jurídico sobre Responsabilidade Civil em Telemedicina
+- `saude-acao-de-indenizacao-por-dano-moral-decorrente-de-negativa-de-plano-de-saude-em-situacao-de-urgencia` — Ação de Indenização por Dano Moral Decorrente de Negativa de Plano de Saúde em Situação de Urgência
+- `saude-compliance-e-lgpd-em-estabelecimentos-de-saude-prontuario-eletronico-e-dados-sensiveis` — Compliance e LGPD em Estabelecimentos de Saúde (Prontuário Eletrônico e Dados Sensíveis)
+
+## Societário (61)
+
+- `societario-elaboracao-contrato-social` — Elaboracao Contrato Social
+- `societario-acordo-de-socios-acionistas` — Acordo De Socios Acionistas
+- `societario-ata-de-assembleia-reuniao-de-socios` — Ata De Assembleia Reuniao De Socios
+- `societario-dissolucao-de-sociedade` — Dissolucao De Sociedade
+- `societario-parecer-societario` — Parecer Societario
+- `societario-due-diligence-juridica` — Due Diligence Juridica
+- `societario-holding-familiar-estruturacao-e-contrato-social` — Holding Familiar — Estruturação e Contrato Social
+- `societario-m-a-fusao-e-aquisicao` — M&A — Fusão e Aquisição
+- `societario-transformacao-de-tipo-societario` — Transformação de Tipo Societário
+- `societario-incorporacao-fusao-e-cisao-societaria-protocolo-e-justificativa` — Incorporação, Fusão e Cisão Societária — Protocolo e Justificativa
+- `societario-aumento-de-capital-social` — Aumento de Capital Social
+- `societario-reducao-de-capital-social` — Redução de Capital Social
+- `societario-exclusao-de-socio-por-justa-causa` — Exclusão de Sócio por Justa Causa
+- `societario-apuracao-de-haveres-do-socio-retirante-ou-excluido` — Apuração de Haveres do Sócio Retirante ou Excluído
+- `societario-acao-de-dissolucao-parcial-de-sociedade-apuracao-de-haveres` — Ação de Dissolução Parcial de Sociedade (Apuração de Haveres)
+- `societario-acao-de-dissolucao-total-de-sociedade` — Ação de Dissolução Total de Sociedade
+- `societario-responsabilidade-civil-dos-administradores` — Responsabilidade Civil dos Administradores
+- `societario-destituicao-de-administrador` — Destituição de Administrador
+- `societario-cessao-de-quotas-societarias` — Cessão de Quotas Societárias
+- `societario-penhor-de-quotas-ou-acoes` — Penhor de Quotas ou Ações
+- `societario-usufruto-de-quotas-ou-acoes` — Usufruto de Quotas ou Ações
+- `societario-vesting-e-esop-plano-de-opcao-de-compra-de-participacao` — Vesting e ESOP — Plano de Opção de Compra de Participação
+- `societario-acordo-de-investimento-anjo-lei-complementar-155-2016` — Acordo de Investimento Anjo (Lei Complementar 155/2016)
+- `societario-mutuo-conversivel-e-investimento-via-safe` — Mútuo Conversível e Investimento via SAFE
+- `societario-term-sheet-de-investimento-carta-de-intencoes-societaria` — Term Sheet de Investimento (Carta de Intenções Societária)
+- `societario-tag-along-e-drag-along-elaboracao-e-analise-de-clausulas` — Tag Along e Drag Along — Elaboração e Análise de Cláusulas
+- `societario-dissolucao-e-liquidacao-voluntaria-de-sociedade` — Dissolução e Liquidação Voluntária de Sociedade
+- `societario-constituicao-de-sociedade-em-conta-de-participacao-scp` — Constituição de Sociedade em Conta de Participação (SCP)
+- `societario-estatuto-social-de-sociedade-anonima-elaboracao` — Estatuto Social de Sociedade Anônima — Elaboração
+- `societario-eleicao-e-formacao-do-conselho-de-administracao` — Eleição e Formação do Conselho de Administração
+- `societario-conselho-fiscal-constituicao-instalacao-e-pareceres` — Conselho Fiscal — Constituição, Instalação e Pareceres
+- `societario-distribuicao-de-lucros-e-dividendos-politica-e-deliberacao` — Distribuição de Lucros e Dividendos — Política e Deliberação
+- `societario-convocacao-e-conducao-de-assembleia-geral-de-acionistas` — Convocação e Condução de Assembleia Geral de Acionistas
+- `societario-conflito-entre-socios-analise-e-estrategia-de-resolucao` — Conflito entre Sócios — Análise e Estratégia de Resolução
+- `societario-clausula-compromissoria-e-arbitragem-societaria` — Cláusula Compromissória e Arbitragem Societária
+- `societario-alienacao-de-controle-acionario-analise-e-instrumento` — Alienação de Controle Acionário — Análise e Instrumento
+- `societario-opa-oferta-publica-de-aquisicao-de-acoes` — OPA — Oferta Pública de Aquisição de Ações
+- `societario-registro-e-arquivamento-na-junta-comercial` — Registro e Arquivamento na Junta Comercial
+- `societario-regularizacao-de-sociedade-irregular-ou-inapta` — Regularização de Sociedade Irregular ou Inapta
+- `societario-conversao-de-eireli-em-sociedade-limitada-unipessoal-slu` — Conversão de EIRELI em Sociedade Limitada Unipessoal (SLU)
+- `societario-subsidiaria-integral-constituicao-e-incorporacao` — Subsidiária Integral — Constituição e Incorporação
+- `societario-reorganizacao-societaria-para-planejamento-sucessorio` — Reorganização Societária para Planejamento Sucessório
+- `societario-pacto-de-nao-concorrencia-e-nao-aliciamento-societario` — Pacto de Não Concorrência e Não Aliciamento Societário
+- `societario-compliance-anticorrupcao-corporativo-lei-12-846-2013` — Compliance Anticorrupção Corporativo (Lei 12.846/2013)
+- `societario-desconsideracao-da-personalidade-juridica-defesa` — Desconsideração da Personalidade Jurídica — Defesa
+- `societario-recuperacao-judicial-peticao-inicial-e-documentacao` — Recuperação Judicial — Petição Inicial e Documentação
+- `societario-plano-de-recuperacao-judicial-elaboracao-e-negociacao` — Plano de Recuperação Judicial — Elaboração e Negociação
+- `societario-impugnacao-ao-plano-de-recuperacao-judicial` — Impugnação ao Plano de Recuperação Judicial
+- `societario-habilitacao-e-divergencia-de-credito-em-recuperacao-judicial-ou-falencia` — Habilitação e Divergência de Crédito em Recuperação Judicial ou Falência
+- `societario-recuperacao-extrajudicial-plano-e-homologacao` — Recuperação Extrajudicial — Plano e Homologação
+- `societario-pedido-de-autofalencia` — Pedido de Autofalência
+- `societario-assembleia-geral-de-credores-representacao-e-estrategia` — Assembleia Geral de Credores — Representação e Estratégia
+- `societario-governanca-corporativa-codigo-e-politicas-internas` — Governança Corporativa — Código e Políticas Internas
+- `societario-registro-de-companhia-aberta-na-cvm` — Registro de Companhia Aberta na CVM
+- `societario-parecer-sobre-responsabilidade-de-grupo-economico` — Parecer sobre Responsabilidade de Grupo Econômico
+- `societario-boletim-de-subscricao-de-acoes-ou-quotas` — Boletim de Subscrição de Ações ou Quotas
+- `societario-procuracao-para-atos-societarios` — Procuração para Atos Societários
+- `societario-analise-de-clausulas-de-saida-exit-em-acordo-de-socios` — Análise de Cláusulas de Saída (Exit) em Acordo de Sócios
+- `societario-analise-de-vinculacao-e-responsabilidade-em-grupos-societarios-multinacionais` — Análise de Vinculação e Responsabilidade em Grupos Societários Multinacionais
+- `societario-protocolo-de-cisao-parcial-com-versao-de-acervo` — Protocolo de Cisão Parcial com Versão de Acervo
+- `societario-diligencia-previa-due-diligence-societaria-para-m-a` — Diligência Prévia (Due Diligence) Societária para M&A
+
+## Trabalhista (97)
+
+- `trabalhista-peticao-inicial-trabalhista` — Petição Inicial Trabalhista
+- `trabalhista-contestacao-trabalhista` — Contestação Trabalhista
+- `trabalhista-analise-de-contrato-de-trabalho` — Análise de Contrato de Trabalho
+- `trabalhista-calculo-de-verbas-rescisorias` — Cálculo de Verbas Rescisórias
+- `trabalhista-acordo-extrajudicial-trabalhista` — Acordo Extrajudicial Trabalhista
+- `trabalhista-recurso-ordinario-trabalhista` — Recurso Ordinário Trabalhista
+- `trabalhista-analise-de-reclamatoria-recebida` — Análise de Reclamatória Recebida
+- `trabalhista-parecer-juridico-trabalhista` — Parecer Jurídico Trabalhista
+- `trabalhista-notificacao-extrajudicial-trabalhista` — Notificação Extrajudicial Trabalhista
+- `trabalhista-replica-trabalhista` — Réplica Trabalhista
+- `trabalhista-auditoria-de-peticao-trabalhista` — Auditoria de Petição Trabalhista
+- `trabalhista-embargos-de-declaracao-trabalhista` — Embargos de Declaração Trabalhista
+- `trabalhista-agravo-de-peticao-trabalhista` — Agravo de Petição Trabalhista
+- `trabalhista-agravo-de-instrumento-trabalhista` — Agravo de Instrumento Trabalhista
+- `trabalhista-recurso-de-revista-ao-tst` — Recurso de Revista ao TST
+- `trabalhista-embargos-ao-tst-sdi` — Embargos ao TST (SDI)
+- `trabalhista-recurso-adesivo-trabalhista` — Recurso Adesivo Trabalhista
+- `trabalhista-embargos-a-execucao-trabalhista` — Embargos à Execução Trabalhista
+- `trabalhista-impugnacao-a-liquidacao-de-sentenca` — Impugnação à Liquidação de Sentença
+- `trabalhista-excecao-de-pre-executividade-trabalhista` — Exceção de Pré-Executividade Trabalhista
+- `trabalhista-acordo-na-fase-de-execucao-trabalhista` — Acordo na Fase de Execução Trabalhista
+- `trabalhista-tutela-de-urgencia-trabalhista` — Tutela de Urgência Trabalhista
+- `trabalhista-mandado-de-seguranca-trabalhista` — Mandado de Segurança Trabalhista
+- `trabalhista-acao-rescisoria-trabalhista` — Ação Rescisória Trabalhista
+- `trabalhista-dissidio-coletivo` — Dissídio Coletivo
+- `trabalhista-acao-anulatoria-de-clausula-coletiva` — Ação Anulatória de Cláusula Coletiva
+- `trabalhista-defesa-em-processo-de-justa-causa` — Defesa em Processo de Justa Causa
+- `trabalhista-rescisao-indireta` — Rescisão Indireta
+- `trabalhista-reconhecimento-de-vinculo-empregaticio-pj-pejotizacao` — Reconhecimento de Vínculo Empregatício (PJ/Pejotização)
+- `trabalhista-acidente-de-trabalho-e-doenca-ocupacional` — Acidente de Trabalho e Doença Ocupacional
+- `trabalhista-assedio-moral-e-sexual-no-trabalho` — Assédio Moral e Sexual no Trabalho
+- `trabalhista-insalubridade-e-periculosidade` — Insalubridade e Periculosidade
+- `trabalhista-trabalho-intermitente` — Trabalho Intermitente
+- `trabalhista-teletrabalho-e-home-office` — Teletrabalho e Home Office
+- `trabalhista-terceirizacao-trabalhista` — Terceirização Trabalhista
+- `trabalhista-dano-existencial-trabalhista` — Dano Existencial Trabalhista
+- `trabalhista-elaboracao-de-contrato-de-trabalho` — Elaboração de Contrato de Trabalho
+- `trabalhista-compliance-trabalhista` — Compliance Trabalhista
+- `trabalhista-analise-de-laudo-medico-acidente-de-trabalho` — Análise de Laudo Médico — Acidente de Trabalho
+- `trabalhista-analise-de-laudo-medico-incapacidade-laboral` — Análise de Laudo Médico — Incapacidade Laboral
+- `trabalhista-analise-de-laudo-de-insalubridade` — Análise de Laudo de Insalubridade
+- `trabalhista-analise-de-laudo-de-periculosidade` — Análise de Laudo de Periculosidade
+- `trabalhista-calculo-detalhado-de-horas-extras-e-adicionais` — Cálculo Detalhado de Horas Extras e Adicionais
+- `trabalhista-equiparacao-salarial-analise-e-peticao` — Equiparação Salarial — Análise e Petição
+- `trabalhista-reconhecimento-de-vinculo-defesa-contra-pejotizacao` — Reconhecimento de Vínculo / Defesa contra Pejotização
+- `trabalhista-reintegracao-ao-emprego-por-estabilidade-provisoria` — Reintegração ao Emprego por Estabilidade Provisória
+- `trabalhista-indenizacao-substitutiva-de-reintegracao` — Indenização Substitutiva de Reintegração
+- `trabalhista-acao-de-dispensa-discriminatoria-lei-9-029-1995` — Ação de Dispensa Discriminatória (Lei 9.029/1995)
+- `trabalhista-inquerito-judicial-para-apuracao-de-falta-grave-empregado-estavel` — Inquérito Judicial para Apuração de Falta Grave (Empregado Estável)
+- `trabalhista-contrato-de-aprendizagem-elaboracao-e-extincao-lei-10-097-2000` — Contrato de Aprendizagem — Elaboração e Extinção (Lei 10.097/2000)
+- `trabalhista-contrato-de-estagio-elaboracao-irregularidade-e-vinculo-empregaticio-lei-11-788-2008` — Contrato de Estágio — Elaboração, Irregularidade e Vínculo Empregatício (Lei 11.788/2008)
+- `trabalhista-contrato-de-trabalho-por-prazo-determinado-rescisao-antecipada-e-indenizacao-art-479-480-clt` — Contrato de Trabalho por Prazo Determinado — Rescisão Antecipada e Indenização (art. 479/480 CLT)
+- `trabalhista-habilitacao-de-credito-trabalhista-em-falencia-ou-recuperacao-judicial` — Habilitação de Crédito Trabalhista em Falência ou Recuperação Judicial
+- `trabalhista-sucessao-trabalhista-analise-de-responsabilidade-art-448-448-a-clt` — Sucessão Trabalhista — Análise de Responsabilidade (art. 448/448-A CLT)
+- `trabalhista-desconsideracao-da-personalidade-juridica-na-justica-do-trabalho-art-855-a-clt` — Desconsideração da Personalidade Jurídica na Justiça do Trabalho (art. 855-A CLT)
+- `trabalhista-grupo-economico-trabalhista-configuracao-e-responsabilidade-solidaria-art-2o-2o-e-3o-clt` — Grupo Econômico Trabalhista — Configuração e Responsabilidade Solidária (art. 2º, §§ 2º e 3º CLT)
+- `trabalhista-calculo-de-reflexos-e-integracao-de-parcelas-salariais-dsr-13o-ferias-1-3-fgts` — Cálculo de Reflexos e Integração de Parcelas Salariais (DSR, 13º, Férias+1/3, FGTS)
+- `trabalhista-cobranca-de-comissoes-gratificacoes-e-bonificacoes-habituais` — Cobrança de Comissões, Gratificações e Bonificações Habituais
+- `trabalhista-horas-de-sobreaviso-e-prontidao-art-244-clt-e-sumula-428-tst` — Horas de Sobreaviso e Prontidão (art. 244 CLT e Súmula 428 TST)
+- `trabalhista-salario-in-natura-desconto-indevido-e-limitacao-legal-art-458-clt` — Salário In Natura — Desconto Indevido e Limitação Legal (art. 458 CLT)
+- `trabalhista-acao-de-pagamento-em-dobro-de-ferias-nao-concedidas-no-prazo-art-137-clt` — Ação de Pagamento em Dobro de Férias Não Concedidas no Prazo (art. 137 CLT)
+- `trabalhista-participacao-nos-lucros-e-resultados-plr-analise-e-cobranca-lei-10-101-2000` — Participação nos Lucros e Resultados (PLR) — Análise e Cobrança (Lei 10.101/2000)
+- `trabalhista-transferencia-de-empregado-legalidade-e-indenizacao-art-469-470-clt` — Transferência de Empregado — Legalidade e Indenização (art. 469/470 CLT)
+- `trabalhista-cargo-de-confianca-e-enquadramento-no-art-62-ii-da-clt-analise-e-contestacao` — Cargo de Confiança e Enquadramento no art. 62, II da CLT — Análise e Contestação
+- `trabalhista-quadro-de-carreira-analise-de-validade-para-afastar-equiparacao-salarial-sumula-6-tst` — Quadro de Carreira — Análise de Validade para Afastar Equiparação Salarial (Súmula 6 TST)
+- `trabalhista-acordo-coletivo-de-trabalho-elaboracao-e-negociacao-arts-611-a-620-clt` — Acordo Coletivo de Trabalho — Elaboração e Negociação (arts. 611 a 620 CLT)
+- `trabalhista-convencao-coletiva-interpretacao-e-aplicacao-ao-caso-concreto` — Convenção Coletiva — Interpretação e Aplicação ao Caso Concreto
+- `trabalhista-banco-de-horas-elaboracao-controle-e-invalidade-art-59-2o-e-5o-clt` — Banco de Horas — Elaboração, Controle e Invalidade (art. 59, §§ 2º e 5º CLT)
+- `trabalhista-acao-de-indenizacao-por-doenca-ocupacional-com-nexo-tecnico-epidemiologico-ntep-cnae-cid` — Ação de Indenização por Doença Ocupacional com Nexo Técnico Epidemiológico (NTEP/CNAE-CID)
+- `trabalhista-analise-de-nexo-de-causalidade-em-acidente-de-trabalho-ou-doenca-ocupacional` — Análise de Nexo de Causalidade em Acidente de Trabalho ou Doença Ocupacional
+- `trabalhista-registro-e-controle-de-ponto-eletronico-impugnacao-e-portaria-671-2021-mte` — Registro e Controle de Ponto Eletrônico — Impugnação e Portaria 671/2021 MTE
+- `trabalhista-defesa-em-auto-de-infracao-do-ministerio-do-trabalho-e-emprego-mte-srte` — Defesa em Auto de Infração do Ministério do Trabalho e Emprego (MTE/SRTE)
+- `trabalhista-defesa-em-acao-civil-publica-trabalhista-pelo-ministerio-publico-do-trabalho-mpt` — Defesa em Ação Civil Pública Trabalhista pelo Ministério Público do Trabalho (MPT)
+- `trabalhista-negociacao-e-firmatura-de-termo-de-ajuste-de-conduta-tac-com-o-mpt` — Negociação e Firmatura de Termo de Ajuste de Conduta (TAC) com o MPT
+- `trabalhista-termo-de-quitacao-anual-de-obrigacoes-trabalhistas-art-507-b-clt` — Termo de Quitação Anual de Obrigações Trabalhistas — art. 507-B CLT
+- `trabalhista-dispensa-por-mutuo-acordo-art-484-a-clt-analise-e-elaboracao` — Dispensa por Mútuo Acordo (art. 484-A CLT) — Análise e Elaboração
+- `trabalhista-recolhimento-previdenciario-na-execucao-trabalhista-calculo-e-contestacao-art-879-3o-clt` — Recolhimento Previdenciário na Execução Trabalhista — Cálculo e Contestação (art. 879, § 3º CLT)
+- `trabalhista-impugnacao-de-laudo-pericial-contabil-trabalhista` — Impugnação de Laudo Pericial Contábil Trabalhista
+- `trabalhista-quantificacao-e-modulacao-do-dano-moral-trabalhista` — Quantificação e Modulação do Dano Moral Trabalhista
+- `trabalhista-elaboracao-de-clausula-de-nao-concorrencia-e-confidencialidade-pos-contratual` — Elaboração de Cláusula de Não Concorrência e Confidencialidade Pós-Contratual
+- `trabalhista-reclamatoria-de-empregado-domestico-lc-150-2015` — Reclamatória de Empregado Doméstico (LC 150/2015)
+- `trabalhista-defesa-de-empregador-domestico-em-reclamatoria-lc-150-2015` — Defesa de Empregador Doméstico em Reclamatória (LC 150/2015)
+- `trabalhista-acao-de-trabalhador-rural-lei-5-889-1973-e-nr-31` — Ação de Trabalhador Rural (Lei 5.889/1973 e NR 31)
+- `trabalhista-acao-de-trabalhador-avulso-reconhecimento-e-cobranca-de-verbas-ogmo` — Ação de Trabalhador Avulso — Reconhecimento e Cobrança de Verbas (OGMO)
+- `trabalhista-interdicao-de-estabelecimento-e-embargo-de-obra-pelo-srte-defesa-e-recurso` — Interdição de Estabelecimento e Embargo de Obra pelo SRTE — Defesa e Recurso
+- `trabalhista-substituicao-processual-pelo-sindicato-analise-e-atuacao-art-8o-iii-cf-e-sumula-310-tst-revogada` — Substituição Processual pelo Sindicato — Análise e Atuação (art. 8º, III CF e Súmula 310 TST revogada)
+- `trabalhista-manutencao-de-plano-de-saude-pos-demissao-art-30-31-lei-9-656-1998` — Manutenção de Plano de Saúde pós-Demissão (art. 30/31 Lei 9.656/1998)
+- `trabalhista-orientacao-e-preparo-de-preposto-para-audiencia-trabalhista` — Orientação e Preparo de Preposto para Audiência Trabalhista
+- `trabalhista-recurso-de-oficio-remessa-necessaria-em-materia-trabalhista-art-496-cpc-sumula-303-tst` — Recurso de Ofício (Remessa Necessária) em Matéria Trabalhista (art. 496 CPC + Súmula 303 TST)
+- `trabalhista-cobranca-de-diferencas-de-fgts-prescricao-e-recolhimentos-omitidos` — Cobrança de Diferenças de FGTS — Prescrição e Recolhimentos Omitidos
+- `trabalhista-acao-de-indenizacao-por-assedio-rescisorio-coacao-para-pedir-demissao` — Ação de Indenização por Assédio Rescisório (Coação para Pedir Demissão)
+- `trabalhista-suspensao-do-contrato-de-trabalho-para-qualificacao-art-476-a-clt-lay-off` — Suspensão do Contrato de Trabalho para Qualificação (art. 476-A CLT) — Lay-Off
+- `trabalhista-rescisao-de-trabalho-por-aposentadoria-espontanea-efeitos-e-duplo-efeito-oj-361-sdi-1-tst` — Rescisão de Trabalho por Aposentadoria Espontânea — Efeitos e Duplo Efeito (OJ 361 SDI-1 TST)
+- `trabalhista-elaboracao-de-regulamento-empresarial-e-codigo-de-conduta-art-444-468-clt` — Elaboração de Regulamento Empresarial e Código de Conduta (art. 444/468 CLT)
+- `trabalhista-acao-de-indenizacao-por-revista-intima-ilegal-e-revista-abusiva-de-pertences` — Ação de Indenização por Revista Íntima Ilegal e Revista Abusiva de Pertences
+- `trabalhista-dissidio-individual-perante-a-comissao-de-conciliacao-previa-ccp-arts-625-a-a-625-h-clt` — Dissídio Individual Perante a Comissão de Conciliação Prévia (CCP — arts. 625-A a 625-H CLT)
+- `trabalhista-acao-trabalhista-com-pedido-de-tutela-de-evidencia-art-311-cpc-c-c-art-769-clt` — Ação Trabalhista com Pedido de Tutela de Evidência (art. 311 CPC c/c art. 769 CLT)
+
+## Tributário (86)
+
+- `tributario-mandado-de-seguranca-tributario` — Mandado de Segurança Tributário
+- `tributario-acao-anulatoria-de-debito-fiscal` — Ação Anulatória de Débito Fiscal
+- `tributario-excecao-de-pre-executividade` — Exceção de Pré-Executividade
+- `tributario-defesa-impugnacao-administrativa-fiscal` — Defesa/Impugnação Administrativa Fiscal
+- `tributario-parecer-tributario` — Parecer Tributário
+- `tributario-planejamento-tributario` — Planejamento Tributário
+- `tributario-embargos-a-execucao-fiscal` — Embargos à Execução Fiscal
+- `tributario-acao-de-repeticao-de-indebito-tributario` — Ação de Repetição de Indébito Tributário
+- `tributario-acao-declaratoria-de-inexistencia-de-relacao-juridico-tributaria` — Ação Declaratória de Inexistência de Relação Jurídico-Tributária
+- `tributario-acao-anulatoria-de-debito-fiscal-10` — Ação Anulatória de Débito Fiscal
+- `tributario-acao-de-consignacao-em-pagamento-tributaria` — Ação de Consignação em Pagamento Tributária
+- `tributario-caucao-e-contracautela-tributaria` — Caução e Contracautela Tributária
+- `tributario-defesa-em-medida-cautelar-fiscal` — Defesa em Medida Cautelar Fiscal
+- `tributario-acao-rescisoria-tributaria` — Ação Rescisória Tributária
+- `tributario-embargos-de-terceiro-em-execucao-fiscal` — Embargos de Terceiro em Execução Fiscal
+- `tributario-agravo-de-instrumento-em-materia-tributaria` — Agravo de Instrumento em Matéria Tributária
+- `tributario-impugnacao-de-auto-de-infracao` — Impugnação de Auto de Infração
+- `tributario-recurso-voluntario-ao-carf` — Recurso Voluntário ao CARF
+- `tributario-recurso-especial-a-csrf-carf-camara-superior` — Recurso Especial à CSRF (CARF — Câmara Superior)
+- `tributario-sustentacao-oral-no-carf-csrf` — Sustentação Oral no CARF/CSRF
+- `tributario-recurso-hierarquico-em-processo-administrativo-tributario-estadual` — Recurso Hierárquico em Processo Administrativo Tributário Estadual
+- `tributario-pedido-de-compensacao-tributaria` — Pedido de Compensação Tributária
+- `tributario-habilitacao-de-credito-judicial-tributario` — Habilitação de Crédito Judicial Tributário
+- `tributario-formulacao-de-consulta-tributaria` — Formulação de Consulta Tributária
+- `tributario-pedido-de-parcelamento-e-adesao-a-programas-de-refinanciamento-refis-pert-outros` — Pedido de Parcelamento e Adesão a Programas de Refinanciamento (REFIS/PERT/Outros)
+- `tributario-transacao-tributaria-lei-13-988-2020` — Transação Tributária (Lei 13.988/2020)
+- `tributario-compliance-tributario` — Compliance Tributário
+- `tributario-regime-especial-de-tributacao` — Regime Especial de Tributação
+- `tributario-revisao-de-lancamento-tributario` — Revisão de Lançamento Tributário
+- `tributario-certidao-negativa-de-debitos-e-cpen` — Certidão Negativa de Débitos e CPEN
+- `tributario-cancelamento-de-cda-divida-ativa` — Cancelamento de CDA — Dívida Ativa
+- `tributario-recurso-especial-tributario` — Recurso Especial Tributário
+- `tributario-amicus-curiae-tributario` — Amicus Curiae Tributário
+- `tributario-defesa-ao-redirecionamento-da-execucao-fiscal` — Defesa ao Redirecionamento da Execução Fiscal
+- `tributario-acao-regressiva-contra-corresponsaveis-tributarios` — Ação Regressiva contra Corresponsáveis Tributários
+- `tributario-impugnacao-de-itbi-sobre-valor-de-referencia` — Impugnação de ITBI sobre Valor de Referência
+- `tributario-exclusao-do-icms-da-base-de-calculo-do-pis-cofins-tese-do-seculo` — Exclusão do ICMS da Base de Cálculo do PIS/COFINS (Tese do Século)
+- `tributario-aproveitamento-de-creditos-de-pis-cofins-regime-nao-cumulativo-insumos` — Aproveitamento de Créditos de PIS/COFINS — Regime Não Cumulativo (Insumos)
+- `tributario-restituicao-de-icms-st-por-inocorrencia-ou-reducao-do-fato-gerador` — Restituição de ICMS-ST por Inocorrência ou Redução do Fato Gerador
+- `tributario-credito-acumulado-de-icms-pedido-de-ressarcimento-ou-transferencia` — Crédito Acumulado de ICMS — Pedido de Ressarcimento ou Transferência
+- `tributario-impugnacao-de-auto-de-infracao-aduaneiro` — Impugnação de Auto de Infração Aduaneiro
+- `tributario-defesa-em-processo-de-classificacao-fiscal-de-mercadorias-ncm-tipi` — Defesa em Processo de Classificação Fiscal de Mercadorias (NCM/TIPI)
+- `tributario-valoracao-aduaneira-defesa-e-impugnacao` — Valoração Aduaneira — Defesa e Impugnação
+- `tributario-habilitacao-em-regime-aduaneiro-especial-drawback-entreposto-admissao-temporaria` — Habilitação em Regime Aduaneiro Especial (Drawback, Entreposto, Admissão Temporária)
+- `tributario-defesa-em-processo-de-responsabilidade-tributaria-de-socios-art-135-ctn` — Defesa em Processo de Responsabilidade Tributária de Sócios (art. 135 CTN)
+- `tributario-impugnacao-de-arrolamento-administrativo-de-bens-art-64-lei-9-532-97` — Impugnação de Arrolamento Administrativo de Bens (art. 64 Lei 9.532/97)
+- `tributario-denuncia-espontanea-tributaria-art-138-ctn` — Denúncia Espontânea Tributária (art. 138 CTN)
+- `tributario-recurso-de-exclusao-do-simples-nacional` — Recurso de Exclusão do Simples Nacional
+- `tributario-recuperacao-de-credito-de-ipi-sobre-insumos-e-embalagens` — Recuperação de Crédito de IPI sobre Insumos e Embalagens
+- `tributario-transfer-pricing-analise-e-defesa-lei-14-596-2023-in-rfb-2-161-2023` — Transfer Pricing — Análise e Defesa (Lei 14.596/2023 / IN RFB 2.161/2023)
+- `tributario-impugnacao-de-iptu-planta-generica-de-valores-e-base-de-calculo` — Impugnação de IPTU — Planta Genérica de Valores e Base de Cálculo
+- `tributario-impugnacao-de-iss-conflito-de-competencia-entre-municipios-lc-116-2003` — Impugnação de ISS — Conflito de Competência entre Municípios (LC 116/2003)
+- `tributario-restituicao-de-iss-pago-a-municipio-incompetente` — Restituição de ISS Pago a Município Incompetente
+- `tributario-icms-difal-impugnacao-e-repeticao-de-indebito-adi-5-469-lc-190-2022` — ICMS-DIFAL — Impugnação e Repetição de Indébito (ADI 5.469 / LC 190/2022)
+- `tributario-impugnacao-de-itcmd-base-de-calculo-progressividade-e-aliquota` — Impugnação de ITCMD — Base de Cálculo, Progressividade e Alíquota
+- `tributario-extincao-da-punibilidade-em-crimes-tributarios-pelo-pagamento-art-9o-lei-10-684-2003` — Extinção da Punibilidade em Crimes Tributários pelo Pagamento (art. 9º Lei 10.684/2003)
+- `tributario-reconhecimento-de-imunidade-tributaria-de-entidade-sem-fins-lucrativos-art-150-vi-c-cf` — Reconhecimento de Imunidade Tributária de Entidade sem Fins Lucrativos (art. 150, VI, c CF)
+- `tributario-suspensao-da-exigibilidade-do-credito-tributario-tutela-de-urgencia-art-151-ctn` — Suspensão da Exigibilidade do Crédito Tributário — Tutela de Urgência (art. 151 CTN)
+- `tributario-impugnacao-de-notificacao-fiscal-de-lancamento-de-debitos-previdenciarios-nfld` — Impugnação de Notificação Fiscal de Lançamento de Débitos Previdenciários (NFLD)
+- `tributario-recuperacao-de-contribuicoes-previdenciarias-sobre-verbas-indenizatorias` — Recuperação de Contribuições Previdenciárias sobre Verbas Indenizatórias
+- `tributario-compensacao-de-prejuizo-fiscal-e-base-de-calculo-negativa-de-csll-irpj-csll` — Compensação de Prejuízo Fiscal e Base de Cálculo Negativa de CSLL (IRPJ/CSLL)
+- `tributario-tributacao-de-stock-options-analise-e-defesa` — Tributação de Stock Options — Análise e Defesa
+- `tributario-defesa-em-procedimento-fiscal-termo-de-inicio-de-fiscalizacao-tif` — Defesa em Procedimento Fiscal (Termo de Início de Fiscalização — TIF)
+- `tributario-elaboracao-e-retificacao-de-declaracoes-tributarias-ecf-efd-dctf-pgdas-com-fins-de-compensacao` — Elaboração e Retificação de Declarações Tributárias (ECF, EFD, DCTF, PGDAS) com Fins de Compensação
+- `tributario-auditoria-e-correcao-de-efd-contribuicoes-pis-cofins` — Auditoria e Correção de EFD-Contribuições (PIS/COFINS)
+- `tributario-defesa-em-autuacao-por-erro-de-escrituracao-no-sped-efd-icms-ipi` — Defesa em Autuação por Erro de Escrituração no SPED (EFD ICMS/IPI)
+- `tributario-planejamento-tributario-de-holding-familiar-itcmd-irpf-e-dividendos` — Planejamento Tributário de Holding Familiar (ITCMD, IRPF e Dividendos)
+- `tributario-revisao-de-enquadramento-no-simples-nacional-sublimite-atividade-e-anexo-aplicavel` — Revisão de Enquadramento no Simples Nacional — Sublimite, Atividade e Anexo Aplicável
+- `tributario-acao-de-indenizacao-por-ato-ilicito-do-fisco-responsabilidade-civil-do-estado-tributario` — Ação de Indenização por Ato Ilícito do Fisco (Responsabilidade Civil do Estado Tributário)
+- `tributario-defesa-contra-protesto-extrajudicial-de-certidao-de-divida-ativa-cda` — Defesa contra Protesto Extrajudicial de Certidão de Dívida Ativa (CDA)
+- `tributario-acao-cautelar-de-garantia-do-juizo-na-execucao-fiscal-carta-de-fianca-seguro-garantia` — Ação Cautelar de Garantia do Juízo na Execução Fiscal (Carta de Fiança / Seguro Garantia)
+- `tributario-defesa-contra-penhora-on-line-sisbajud-em-execucao-fiscal-substituicao-e-levantamento` — Defesa contra Penhora On-Line (SISBAJUD) em Execução Fiscal — Substituição e Levantamento
+- `tributario-defesa-contra-decretacao-de-indisponibilidade-universal-de-bens-art-185-a-ctn` — Defesa contra Decretação de Indisponibilidade Universal de Bens (art. 185-A CTN)
+- `tributario-habilitacao-de-credito-tributario-em-recuperacao-judicial-e-falencia` — Habilitação de Crédito Tributário em Recuperação Judicial e Falência
+- `tributario-parcelamento-de-debitos-tributarios-em-recuperacao-judicial-arts-10-a-a-10-c-da-lei-10-522-2002` — Parcelamento de Débitos Tributários em Recuperação Judicial (arts. 10-A a 10-C da Lei 10.522/2002)
+- `tributario-analise-de-incidencia-tributaria-sobre-software-iss-vs-icms-adis-1-945-e-5-659-stf` — Análise de Incidência Tributária sobre Software — ISS vs ICMS (ADIs 1.945 e 5.659 STF)
+- `tributario-defesa-em-processo-por-planejamento-tributario-abusivo-desconsideracao-de-ato-ou-negocio-juridico-paragrafo-unico-art-116-ctn` — Defesa em Processo por Planejamento Tributário Abusivo (Desconsideração de Ato ou Negócio Jurídico — Parágrafo Único art. 116 CTN)
+- `tributario-defesa-em-auto-de-infracao-com-multa-de-oficio-qualificada-regime-temporal-e-reincidencia` — Defesa em Auto de Infração com Multa de Ofício Qualificada — Regime Temporal e Reincidência
+- `tributario-analise-e-defesa-em-beneficios-fiscais-de-icms-guerra-fiscal-e-lc-160-2017` — Análise e Defesa em Benefícios Fiscais de ICMS — Guerra Fiscal e LC 160/2017
+- `tributario-pedido-judicial-de-certidao-positiva-com-efeito-de-negativa-impugnacao-de-obice-indevido` — Pedido Judicial de Certidão Positiva com Efeito de Negativa — Impugnação de Óbice Indevido
+- `tributario-credito-presumido-de-ipi-como-ressarcimento-de-pis-pasep-e-cofins-nas-exportacoes` — Crédito Presumido de IPI como Ressarcimento de PIS/Pasep e Cofins nas Exportações
+- `tributario-imunidade-de-ipi-na-saida-de-produtos-industrializados-para-exportacao` — Imunidade de IPI na Saída de Produtos Industrializados para Exportação
+- `tributario-revisao-e-defesa-na-tributacao-de-lucros-e-dividendos-recebidos-do-exterior-art-74-mp-2-158-35-2001` — Revisão e Defesa na Tributação de Lucros e Dividendos Recebidos do Exterior (art. 74 MP 2.158-35/2001)
+- `tributario-defesa-e-analise-na-tributacao-de-juros-sobre-capital-proprio-jcp-art-9o-lei-9-249-95` — Defesa e Análise na Tributação de Juros sobre Capital Próprio (JCP — art. 9º Lei 9.249/95)
+- `tributario-defesa-em-auto-de-infracao-por-omissao-de-receitas-irpj-csll-presuncao-legal` — Defesa em Auto de Infração por Omissão de Receitas (IRPJ/CSLL — Presunção Legal)
+- `tributario-adesao-e-defesa-em-programa-de-parcelamento-estadual-refis-estadual-regularize-pert-estadual` — Adesão e Defesa em Programa de Parcelamento Estadual (REFIS Estadual / Regularize / PERT Estadual)

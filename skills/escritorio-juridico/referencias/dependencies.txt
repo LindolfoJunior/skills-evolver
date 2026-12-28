@@ -1,0 +1,27 @@
+# Paths relative to this file; each must be present with the promoted skill.
+nucleo-obrigatorio.md
+nucleo-teste-adversarial.md
+nucleo-perspectivas-posteriores.md
+catalogo-skills-juridicas.md
+skills-administrativo
+skills-aeronautico
+skills-agrario
+skills-ambiental
+skills-bancario
+skills-civel
+skills-consumidor
+skills-contratos
+skills-desportivo
+skills-digital
+skills-eleitoral
+skills-familia
+skills-imobiliario
+skills-internacional
+skills-militar
+skills-penal
+skills-previdenciario
+skills-regulatorio
+skills-saude
+skills-societario
+skills-trabalhista
+skills-tributario

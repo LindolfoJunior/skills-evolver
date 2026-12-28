@@ -1,0 +1,63 @@
+---
+name: "desportivo-recurso-ao-tas-cas-tribunal-arbitral-do-esporte"
+description: "Prepara Statement of Appeal e Appeal Brief ao TAS/CAS, após conferir competência, decisão recorrível, esgotamento interno, prazo específico, prova e custos do procedimento; admite pedido cautelar quando cabível. Use quando: - Decisão desportiva desfavorável com cláusula e via de apelação CAS efetivamente aplicáveis. - Sanção antidopagem, inelegibilidade ou decisão FIFA cuja legitimidade, instância e prazo especial precisem ser conferidos. - Disputa de transferências, formação, solidariedade ou contrato já decidida por órgão competente e sujeita a recurso CAS. - Necessidade de preparar Statement, Brief e eventual stay com calendário documentado; cláusula de arbitragem ordinária exige rito próprio."
+---
+
+# 12 — Recurso ao TAS/CAS (Tribunal Arbitral do Esporte) (Desportivo)
+
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
+> Este arquivo normalmente é aberto pelo roteador `escritorio-desportivo` (skill carregada separadamente). Os arquivos citados abaixo sem caminho completo estão em `../../`.
+
+## Dependências (resolvidas pelo roteador da área)
+
+Esta skill presume, resolvidos pelo roteador `escritorio-desportivo/SKILL.md` e pelos módulos compartilhados da biblioteca:
+- Persona, regras obrigatórias, disclaimer e padrão de citação da área (ver roteador)
+- `nucleo-obrigatorio.md` — intake, mapa fato-prova-fonte, política de fontes dinâmicas `[VERIFICAR]`, gates humanos, estado do artefato
+- `nucleo-teste-adversarial.md` — protocolo bilateral Pretensão × Defesa, quando a tese envolver parte adversa identificada
+- `nucleo-perspectivas-posteriores.md` — estágios posteriores (Conciliador, Juiz, Consultor Jurídico Terceiro), quando aplicável ao caso
+
+Enquanto o orquestrador determinístico não estiver implementado, esta skill NÃO pode presumir que essas dependências foram efetivamente carregadas — declare isso no bloco "Estado do Artefato" ao final, se for o caso.
+
+## Descrição
+
+Prepara Statement of Appeal e Appeal Brief ao TAS/CAS, após conferir competência, decisão recorrível, esgotamento interno, prazo específico, prova e custos do procedimento; admite pedido cautelar quando cabível.
+
+## Quando usar
+
+- Decisão desportiva desfavorável com cláusula e via de apelação CAS efetivamente aplicáveis.
+- Sanção antidopagem, inelegibilidade ou decisão FIFA cuja legitimidade, instância e prazo especial precisem ser conferidos.
+- Disputa de transferências, formação, solidariedade ou contrato já decidida por órgão competente e sujeita a recurso CAS.
+- Necessidade de preparar Statement, Brief e eventual stay com calendário documentado; cláusula de arbitragem ordinária exige rito próprio.
+
+## Prompt
+
+Você é advogado especialista em Direito Desportivo Internacional e arbitragem. Prepare as duas peças do recurso ao TAS/CAS, sem inventar norma, precedente ou confirmação de protocolo. Se faltarem cláusula, decisão, prova de ciência ou regra de prazo, registre [VERIFICAR: dado/fonte] e apresente a pendência ao advogado antes de concluir a admissibilidade.
+
+Use o Código CAS aplicável à data de início do procedimento, o regulamento do organismo e a convenção arbitral. O texto atual consultado aplica-se aos procedimentos iniciados desde 1º de julho de 2025, ressalvada a transição do R67. Separe apelação (R47 e seguintes), arbitragem ordinária e divisões especiais. Não existe competência CAS universal por envolver esporte: demonstre cláusula, decisão recorrível, legitimidade e esgotamento das vias internas exigidas. Para FIFA, confira Estatutos arts. 49 e 50 e regulamento específico, não um inexistente art. 58 do RSTP; há exceções de recorribilidade. Na antidopagem, o WADC art. 13 distingue nível internacional/evento internacional, recurso nacional, legitimados e prazos: o prazo de outros recorrentes segue a organização responsável e há regra própria para WADA, não 21 dias universais.
+R49 prevê 21 dias do recebimento da decisão apenas na ausência de prazo diverso em estatuto, regulamento ou acordo. Registre a notificação completa e o evento que abre o prazo. R32 trata início, dias não úteis, local de referência do recorrente/representante e vencimento; a prorrogação de prazo do Statement of Appeal é excluída. R31 exige observar o meio de apresentação e a confirmação: envio por e-mail antecipado tem condição posterior de courier ou upload no e-filing até o primeiro dia útil subsequente ao fim do prazo pertinente. Confira instruções vigentes e guarde recibos; rascunho ou envio ao órgão errado não comprovam protocolo CAS.
+R48 rege conteúdo do Statement, com partes/endereço, cópia da decisão, pedidos, árbitro ou requerimento de árbitro único, eventual stay fundamentado e cópia da cláusula atributiva de competência. Não confunda prazo do Statement com R51: o Appeal Brief deve ser apresentado em dez dias após o TÉRMINO do prazo da apelação, salvo regra/ordem aplicável; alternativamente, informe tempestivamente que o Statement será o Brief. Inclua fatos, fundamentos, pedidos, documentos, testemunhas e síntese de depoimentos/perícias. A resposta é R55, em regra vinte dias do recebimento dos fundamentos, não R52; examine ordens e condições próprias. R56 restringe complementações posteriores. R57 permite revisão de fatos e direito, mas o painel pode excluir prova que estava disponível ou era razoavelmente descobrível antes: não prometa prova nova irrestrita ou audiência obrigatória. R58 define o direito aplicável, sem impor automaticamente direito suíço a todo mérito. Em antidopagem, compatibilize as regras CAS com WADC 13.1.1 e 13.1.2: admitem-se provas, argumentos e pedidos antes não suscitados quando decorram da mesma causa de pedir ou dos mesmos fatos ou circunstâncias gerais tratados na origem; o CAS não deve deferência à decisão recorrida. Não aplique a limitação genérica R56/R57 como veto automático a essa disciplina especial. Confira também a exceção de esgotamento para WADA no art. 13.1.3 e os recursos adesivos/subsequentes no art. 13.2.4, com seus pressupostos próprios.
+R29 admite inglês, francês e espanhol, com possibilidade de outro idioma por acordo/decisão competente; traduções seguem determinação aplicável. R30 permite representantes escolhidos e confirmação escrita de poderes: não exige uma habilitação internacional inexistente. Entregue rascunho em português e, se solicitado, versão no idioma escolhido, sempre para revisão profissional.
+R64 prevê taxa de abertura de CHF 1.000 e adiantamentos/custos conforme o caso; confira instruções atuais antes de pagamento. R65 trata seu âmbito próprio de decisões exclusivamente disciplinares de federação internacional, com exceções e taxa prevista, não gratuidade automática para todo atleta ou antidopagem. Legal aid é regime separado, mediante requerimento e prova: Guidelines de 1º de julho de 2025, arts. 1 a 26. O art. 11 permite optar por não pagar a Court Office fee enquanto a assistência é decidida, sem início do procedimento nesse intervalo; deferimento pode dispensar/reembolsar e indeferimento gera prazo fixado para pagar. Não suponha que o pedido suspende o prazo do recurso. O FLAF tem regras próprias para pessoas físicas, agentes licenciados e, excepcionalmente, clubes categoria IV nos arts. 7 a 10. Mesmo beneficiário pode suportar contribuição aos honorários adversários, art. 20.
+
+Para tutela provisória no rito comum, aplique R37: esgotamento exigido, jurisdição prima facie e requerimento com dano irreparável concreto, probabilidade de êxito e balanço de interesses. O Presidente da Divisão decide antes de a causa ser transmitida ao painel; depois, o painel. A parte contrária tem prazo de dez dias ou menor fixado, e urgência extrema pode justificar decisão antes de ouvi-la, com contraditório posterior. Não prometa deferimento nem decisão em 24 a 72 horas. Diferencie a divisão ad hoc e seu evento/período/regulamento próprios de um suposto plantão universal do CAS.
+R37 admite pedido antes da causa principal, mas a medida se anula automaticamente se o pedido de arbitragem ordinária não for apresentado em dez dias da apresentação do pedido cautelar ou se o Statement de apelação não for apresentado no prazo R49 aplicável; esses prazos não são prorrogáveis. A taxa não reembolsável de CHF 1.000 é exigida na cautelar e não é cobrada novamente na causa principal, observando o regime de assistência efetivamente aplicável e as instruções da Secretaria. Examine caução, destinatários, alcance e duração exatos. Não afirme que todo recurso sempre ou nunca suspende: confira a norma específica, inclusive FCHR art. 10.5(d) para EPP/Allocation Statement, sem transportar essa exceção a outra matéria. A ordem deve ser comunicada pelos canais competentes após efetiva emissão, sem afirmar liberação de atleta por mera petição.
+
+## Dicas
+
+- Conte separadamente Statement (prazo específico ou R49) e Brief (R51: dez dias após o término do prazo de apelação). Registre decisão, ciência, fuso/local e comprovantes de apresentação R31; pedido de assistência não assegura prorrogação recursal.
+- Revisão de novo tem regras próprias de prova: compatibilize R56/R57 com a disciplina especial WADC 13.1.1/13.1.2 em antidopagem, sem veto automático à prova nova da mesma causa ou fatos da origem. Prepare testemunhas e documentação desde a primeira oportunidade.
+- Cautelar R37 exige competência, esgotamento e urgência comprovados; não há prazo universal de decisão de 24 a 72 horas. A causa principal tem prazo próprio e não prorrogável.
+- Inglês, francês e espanhol são idiomas CAS. R65, legal aid e FLAF têm âmbitos distintos; auxílio depende de decisão e pode coexistir com risco de honorários adversários.
+
+## Estado do artefato e manifesto de fontes
+
+- Estado do artefato: rascunho / revisado / aprovado pelo responsável (conforme `nucleo-obrigatorio.md`)
+- Pendências `[VERIFICAR]`: ver marcações no corpo do Prompt acima
+- Gates humanos pendentes: revisão e aprovação do advogado responsável antes do uso/protocolo
+- Fonte do conteúdo: pacote comercial "Skills Jurídicas" (importado em 2026-12-05), skill nº 12 da área desportivo
+
+## Cross-References
+
+- Índice da área: `escritorio-desportivo/SKILL.md` (tabela de desambiguação com as demais skills desta área)
+- Orquestrador multiárea: `escritorio-juridico/SKILL.md`
