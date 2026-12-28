@@ -76,7 +76,10 @@ específicos da demanda, torná-lo genérico e confirmar que ele integra o hub.
 Antes de concluir qualquer tarefa, verifique `git status --short` e corrija
 arquivos de demanda criados fora de `./work/`.
 
-Leia o `MEMORY.md` e também mantenha o mesmo atualizado.
+Leia o `MEMORY.md` na raiz deste hub antes de começar e mantenha-o atualizado:
+ele guarda as decisões e a evolução do hub que não se deduzem do código nem do
+histórico do git. Todo projeto deve ter o seu; se o repositório em que você
+estiver trabalhando não tiver `MEMORY.md`, crie-o.
 
 ## Execução reproduzível com Document Lab
 
@@ -126,6 +129,13 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
 
 # === PROTOCOLO DE EVOLUÇÃO DE SKILLS ===
 
+**Seleção de skill (antes de responder)**: a cada nova demanda, avalie se
+alguma skill do hub resolve melhor do que o comportamento padrão. Quando a
+tarefa cair numa área coberta, consulte o índice da área em `skills/` (ou o
+inventário em `docs/skills-inventory/`) e escolha a skill pertinente antes de
+começar — o protocolo abaixo só produz aprendizado se a skill certa for
+escolhida.
+
 1. **Antes de executar**: ao usar uma skill, se existir `LEARNINGS.md` na
    pasta dela, leia-o e aplique as lições ativas. Elas têm prioridade sobre o
    comportamento padrão da skill quando houver conflito.
@@ -137,10 +147,19 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
      registre no LEARNINGS.md da skill usada. Se lição equivalente já
      existir, incremente o campo `hits` em vez de duplicar.
    - hits >= 3 → mova a lição para a seção "Regras aprendidas (promovidas)"
-     do SKILL.md e atualize o painel de nível do LEARNINGS.md
-     (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 201+ regras promovidas).
+     do SKILL.md, atualize o painel de nível do LEARNINGS.md e informe ao
+     usuário se a skill subiu de nível.
    - Sem erros → não registre nada.
    - Candidatas sem hit há 45 dias → mover para a seção "Arquivo".
+
+   **Escala de níveis — padrão global**: Júnior 0–50, Pleno 51–100,
+   Sênior 101–200, Especialista 201+ regras promovidas. Vale para toda skill
+   que não diga o contrário. Uma skill pode definir escala própria quando o
+   usuário entender que há necessidade: nesse caso ela declara a escala no
+   próprio `SKILL.md`, em seção intitulada "Escala de níveis", e o
+   `LEARNINGS.md` dela é lido por essa escala, não pela global. Na ausência
+   dessa seção, aplique sempre a global — nunca presuma escala personalizada
+   nem invente faixas.
 
 3. **Roteamento**: demanda fora do escopo da skill ativa?
    - Existe outra skill no hub para o tema → anuncie e use-a.
@@ -187,11 +206,24 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
      Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
      ```
 
-     Para cada arquivo encontrado, ler a linha que começa com `Nível:` e
-     reportar nível, lições ativas e última evolução. Se o comando não retornar
-     nada, REPORTAR a discrepância, mostrar o comando executado e o
-     `$SkillsRoot` resolvido — NUNCA concluir que não há lições sem confirmar
-     com o comando acima.
+     Para cada arquivo encontrado, ler a linha que começa com `Nível:` (é a
+     linha 2; a linha 1 é o título `# Learnings — <skill>`) e reportar nível,
+     lições ativas e última evolução. Se o comando não retornar nada, REPORTAR
+     a discrepância, mostrar o comando executado e o `$SkillsRoot` resolvido —
+     NUNCA concluir que não há lições sem confirmar com o comando acima.
+
+     O glob `*\LEARNINGS.md` só alcança o primeiro nível de `skills/`. As
+     sub-skills jurídicas têm `LEARNINGS.md` próprio aninhado e ficam de fora;
+     para incluí-las, acrescentar:
+
+     ```powershell
+     Get-ChildItem -Path (Join-Path $SkillsRoot 'escritorio-juridico\referencias') -Recurse -Filter LEARNINGS.md
+     ```
+
+     Em instalações locais, `.claude\skills`, `.codex\skills`,
+     `.kimi-code\skills` e `.qwen\skills` são apenas junctions para o hub, e
+     ferramentas de busca podem não atravessá-las: use sempre o caminho real
+     resolvido em `$SkillsRoot`.
    - "consolide a skill X" = curadoria: dedup, promover maduras (hits >= 3),
      arquivar mortas, reescrever confusas.
    - "aprenda com isso" = registrar imediatamente a lição do erro/correção
@@ -200,3 +232,22 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
 7. **Versionamento**: este hub é um repositório git. Após registrar ou
    promover lições, faça commit com mensagem curta em en-US
    (ex.: `react-expert: promote L-001 session state`).
+
+8. **Skills de origem vendorizada e retroalimentação cruzada**: a pasta
+   `skills/.system/` não existe mais (removida em `5cdf1ff`). As seis skills
+   que moravam nela — `lpbc_imagegen`, `lpbc_openai-docs`,
+   `lpbc_plugin-creator`, `lpbc_review-agent`, `lpbc_skill-creator`,
+   `lpbc_skill-installer` — passaram para a raiz de `skills/`, estão
+   versionadas e têm `LEARNINGS.md` próprio como qualquer outra: **registrar
+   lição nelas agora é normal e esperado**. Reconhece-se a origem vendorizada
+   pelo `LICENSE.txt` (Apache 2.0) e/ou pelo `agents/openai.yaml` na raiz da
+   skill. Como elas vieram de um bundle externo, um resync futuro pode
+   sobrescrevê-las: antes de confiar numa lição antiga de uma delas, confira
+   se ela ainda está lá, e se um sync precisar ser reintroduzido, aponte-o
+   para fora de `skills/` em vez de recriar `.system/`.
+   A retroalimentação cruzada continua valendo: quando uma skill vendorizada
+   tiver par autoral no hub (ex.: `lpbc_imagegen` ↔
+   `lpbc_image-generation-toolkit`), ao final da tarefa avalie se o que foi
+   aprendido também serve para aprimorar a correlata (mesmo tema, provedor
+   diferente, ou skill adjacente) — o objetivo é manter o hub completo e
+   sem lacunas, em vez de deixar o conhecimento preso a uma única skill.
