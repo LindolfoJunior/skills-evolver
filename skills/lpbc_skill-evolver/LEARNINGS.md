@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 7 · Última evolução: 2026-12-22
+Nível: Júnior (0 regras promovidas) · Lições ativas: 8 · Última evolução: 2026-12-28
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -36,6 +36,9 @@ Windows PowerShell 5.1 com texto acentuado, porque ele lê UTF-8 sem BOM incorre
 ### L-007 🟡 [hits: 1] [criada: 2026-12-20] [último hit: 2026-12-20]
 Sempre usar `ErrorActionPreference='Continue'` temporariamente ao testar comando
 nativo que escreve stderr no PowerShell 5.1, porque `Stop` pode interromper antes da checagem do exit code.
+
+### L-008 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
+Nunca contar lições de um LEARNINGS.md sem antes descartar os blocos de código: o template `- id: L-00N` dentro da seção "Lições ativas" é exemplo, não lição, e inflou o painel de duas skills nesta auditoria.
 
 ## Arquivo
 
