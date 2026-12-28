@@ -103,4 +103,4 @@ Bloco 2 — Blindagem
 - `escritorio-{area}` (22 índices) — roteamento interno de cada área
 - `nucleo-teste-adversarial.md` — protocolo obrigatório do Bloco 6 (teste bilateral Pretensão × Defesa)
 - `nucleo-perspectivas-posteriores.md` — os três estágios posteriores do Bloco 6
-- `skill-creator` — para criar/ajustar qualquer skill individual
+- `lpbc_skill-creator` — para criar/ajustar qualquer skill individual
