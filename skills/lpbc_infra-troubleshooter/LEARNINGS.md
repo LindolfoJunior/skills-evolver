@@ -1,8 +1,5 @@
-# lpbc_infra-troubleshooter - LEARNINGS
-
-Nível: Júnior
-Lições ativas: 3
-Última evolução: 2026-09-10
+# Learnings — lpbc_infra-troubleshooter
+Nível: Júnior (0 regras promovidas) · Lições ativas: 3 · Última evolução: 2026-09-10
 
 ## Lições ativas
 
@@ -20,7 +17,5 @@ Lições ativas: 3
 
 - hits: 1
 - Sempre trate alterações independentes de serviços, tarefas e inicialização por item, porque serviços protegidos podem negar acesso e não devem impedir o processamento dos demais alvos.
-
-## Regras aprendidas (promovidas)
 
 ## Arquivo

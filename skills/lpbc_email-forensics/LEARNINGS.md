@@ -1,12 +1,7 @@
-# Aprendizados — lpbc_email-forensics
+# Learnings — lpbc_email-forensics
+Nível: Júnior (0 regras promovidas) · Lições ativas: 2 · Última evolução: 2026-07-30
 
-Nível: Júnior
-
-## Painel
-
-- Regras promovidas: 0
-- Lições ativas: 2
-- Última evolução: 2026-07-30 — prefixos locais de arquivos separados da identidade probatória
+> Última evolução (2026-07-30): prefixos locais de arquivos separados da identidade probatória
 
 ## Lições ativas
 

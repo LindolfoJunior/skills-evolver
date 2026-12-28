@@ -1,8 +1,7 @@
-# LEARNINGS - lpbc_frontend-design
+# Learnings — lpbc_frontend-design
+Nível: Júnior (4 regras promovidas) · Lições ativas: 15 · Última evolução: 2026-07-23
 
-Nivel: Junior | promovidas: 4 | ativas: 13 | ultima evolucao: 2026-07-23
-
-## Licoes ativas
+## Lições ativas
 
 - id: L-019
   hits: 1
@@ -102,6 +101,3 @@ Nivel: Junior | promovidas: 4 | ativas: 13 | ultima evolucao: 2026-07-23
   regra: "Sempre esconder submenus e labels no breakpoint icon-only de sidebars recolhidas, porque accordions abertos podem vazar largura e cortar a area de trabalho mobile."
 
 ## Arquivo
-
-
-

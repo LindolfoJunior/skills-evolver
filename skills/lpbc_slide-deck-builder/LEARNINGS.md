@@ -1,8 +1,5 @@
-# Aprendizados — lpbc_slide-deck-builder
-
-Nível: Júnior
-Última evolução: 2026-08-02
-Lições ativas: 1
+# Learnings — lpbc_slide-deck-builder
+Nível: Júnior (0 regras promovidas) · Lições ativas: 1 · Última evolução: 2026-08-02
 
 ## Lições ativas
 

@@ -1,17 +1,12 @@
-# lpbc_ai-governance-workflow - LEARNINGS
-
-Nível: Júnior
-Lições ativas: 1
-Última evolução: 2026-12-23
+# Learnings — lpbc_ai-governance-workflow
+Nível: Júnior (0 regras promovidas) · Lições ativas: 1 · Última evolução: 2026-12-23
 
 ## Lições ativas
 
 - id: L-002
   hits: 1
   last_seen: 2026-12-23
-  rule: "Sempre examine script, configuração do host e executor antes de afirmar ausência de timeout, porque cada camada pode limitar tempos diferentes sem garantir encerramento dos descendentes ou memória de saída."
-
-## Regras aprendidas (promovidas)
+  regra: "Sempre examine script, configuração do host e executor antes de afirmar ausência de timeout, porque cada camada pode limitar tempos diferentes sem garantir encerramento dos descendentes ou memória de saída."
 
 ## Arquivo
 
@@ -21,4 +16,4 @@ de container primeiro e fallback explícito prevalece sobre a orientação antig
 - id: L-001
   hits: 1
   last_seen: 2026-08-02
-  rule: "Sempre instalar dependências de validação em virtualenv isolado e persistir `DOCUMENT_LAB_PYTHON` quando o Docker estiver indisponível, porque o Python global pode não ter dependências e não deve ser alterado."
+  regra: "Sempre instalar dependências de validação em virtualenv isolado e persistir `DOCUMENT_LAB_PYTHON` quando o Docker estiver indisponível, porque o Python global pode não ter dependências e não deve ser alterado."
