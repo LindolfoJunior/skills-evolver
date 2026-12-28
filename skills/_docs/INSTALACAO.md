@@ -22,7 +22,15 @@ Linux/macOS:
 pwsh -NoProfile -File ./skills/_docs/instalar.ps1
 ```
 
-Para instalar apenas em um cliente, acrescente `-Clients Kimi` (ou `Claude`, `Codex`, `Qwen`). Para prévia, acrescente `-WhatIf`. Em um clone completo do repositório, `scripts/setup-windows.ps1` e `scripts/install-skills.ps1` chamam o mesmo instalador portátil.
+Para instalar apenas em um cliente, acrescente `-Clients Kimi` (ou `Claude`, `Codex`, `Qwen`). Para prévia, acrescente `-WhatIf`.
+
+Para **vários** clientes de uma vez, não use `-File`: com ele o PowerShell entrega `Claude,Codex,Kimi` como uma única string e o `ValidateSet` recusa ("does not belong to the set"); separar por espaço também falha ("parâmetro posicional"). Use `-Command`, que interpreta a lista:
+
+```powershell
+pwsh -NoProfile -Command "& '<caminho>\skills\_docs\install-skills.ps1' -Clients Claude,Codex,Kimi -WhatIf"
+```
+
+Ou simplesmente omita `-Clients`, já que o padrão é instalar em todos. Em um clone completo do repositório, `scripts/setup-windows.ps1` e `scripts/install-skills.ps1` chamam o mesmo instalador portátil.
 
 No Windows, o instalador define `AI_SKILLS_HOME` no perfil do usuário. Abra uma nova sessão para ler a variável. Em Linux/macOS, ele a define na execução e mostra o valor a persistir no perfil do shell.
 
