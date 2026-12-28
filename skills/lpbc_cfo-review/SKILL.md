@@ -55,9 +55,9 @@ The numerate skeptic stress-tests anything that touches money. Six questions bef
 
 1. **Run the numbers:**
    ```bash
-   python ../../../skills/lpbc_cfo-advisor/scripts/burn_rate_calculator.py
-   python ../../../skills/lpbc_cfo-advisor/scripts/unit_economics_analyzer.py
-   python ../../../skills/lpbc_cfo-advisor/scripts/fundraising_model.py
+   python ../lpbc_cfo-advisor/scripts/burn_rate_calculator.py
+   python ../lpbc_cfo-advisor/scripts/unit_economics_analyzer.py
+   python ../lpbc_cfo-advisor/scripts/fundraising_model.py
    ```
 2. **Answer all six questions** with numbers, not adjectives.
 3. **Apply the verdict:**
@@ -100,7 +100,7 @@ The numerate skeptic stress-tests anything that touches money. Six questions bef
 ## Related
 
 - Agent: [`cs-cfo-advisor`](../../agents/cs-cfo-advisor.md)
-- Skill: [`lpbc_cfo-advisor`](../../../skills/lpbc_cfo-advisor/SKILL.md)
+- Skill: [`lpbc_cfo-advisor`](../lpbc_cfo-advisor/SKILL.md)
 
 ---
 

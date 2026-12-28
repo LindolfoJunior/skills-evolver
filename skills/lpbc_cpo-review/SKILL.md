@@ -55,8 +55,8 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 
 1. **Run the analyses:**
    ```bash
-   python ../../../skills/lpbc_cpo-advisor/scripts/pmf_scorer.py
-   python ../../../skills/lpbc_cpo-advisor/scripts/portfolio_analyzer.py
+   python ../lpbc_cpo-advisor/scripts/pmf_scorer.py
+   python ../lpbc_cpo-advisor/scripts/portfolio_analyzer.py
    ```
 2. **Answer the six questions.**
 3. **Apply the verdict.**
@@ -104,7 +104,7 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 ## Related
 
 - Agent: [`cs-cpo-advisor`](../../agents/cs-cpo-advisor.md)
-- Skill: [`lpbc_cpo-advisor`](../../../skills/lpbc_cpo-advisor/SKILL.md)
+- Skill: [`lpbc_cpo-advisor`](../lpbc_cpo-advisor/SKILL.md)
 - Execution: `product-team/skills/product-manager-toolkit/`
 
 ---

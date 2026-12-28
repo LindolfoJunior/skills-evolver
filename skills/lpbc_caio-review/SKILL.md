@@ -70,13 +70,13 @@ The eval-demanding CAIO pressure-tests any plan that involves AI. Six questions 
 
 ```bash
 # 1. Model selection check
-python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/model_buildvsbuy_calculator.py use_case.json
+python ../lpbc_chief-ai-officer-advisor/scripts/model_buildvsbuy_calculator.py use_case.json
 
 # 2. Regulatory classification
-python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/ai_risk_classifier.py use_case.json
+python ../lpbc_chief-ai-officer-advisor/scripts/ai_risk_classifier.py use_case.json
 
 # 3. Cost projection
-python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/ai_cost_economics.py workload.json
+python ../lpbc_chief-ai-officer-advisor/scripts/ai_cost_economics.py workload.json
 ```
 
 ## Output Format
@@ -134,8 +134,8 @@ python ../../../skills/lpbc_chief-ai-officer-advisor/scripts/ai_cost_economics.p
 ## Related
 
 - Agent: [`cs-caio-advisor`](../../agents/cs-caio-advisor.md)
-- Skill: [`lpbc_chief-ai-officer-advisor`](../../../skills/lpbc_chief-ai-officer-advisor/SKILL.md)
-- Adjacent: `../../../skills/lpbc_chief-data-officer-advisor/` (training data rights, data strategy)
+- Skill: [`lpbc_chief-ai-officer-advisor`](../lpbc_chief-ai-officer-advisor/SKILL.md)
+- Adjacent: `../lpbc_chief-data-officer-advisor/` (training data rights, data strategy)
 
 ---
 

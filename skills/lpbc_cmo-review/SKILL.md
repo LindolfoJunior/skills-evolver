@@ -53,8 +53,8 @@ The narrative-first strategist pressure-tests positioning before debating tactic
 
 1. **Run the models:**
    ```bash
-   python ../../../skills/lpbc_cmo-advisor/scripts/marketing_budget_modeler.py
-   python ../../../skills/lpbc_cmo-advisor/scripts/growth_model_simulator.py
+   python ../lpbc_cmo-advisor/scripts/marketing_budget_modeler.py
+   python ../lpbc_cmo-advisor/scripts/growth_model_simulator.py
    ```
 2. **Answer the six questions** in writing.
 3. **Apply the verdict:**
@@ -95,7 +95,7 @@ One-sentence statement: <here>
 ## Related
 
 - Agent: [`cs-cmo-advisor`](../../agents/cs-cmo-advisor.md)
-- Skill: [`lpbc_cmo-advisor`](../../../skills/lpbc_cmo-advisor/SKILL.md)
+- Skill: [`lpbc_cmo-advisor`](../lpbc_cmo-advisor/SKILL.md)
 - Execution domain: `../../../../marketing-skill/`
 
 ---

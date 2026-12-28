@@ -66,13 +66,13 @@ The retention-obsessed CCO pressure-tests any plan that touches customer experie
 
 ```bash
 # 1. Retention decomposition (always start here)
-python ../../../skills/lpbc_chief-customer-officer-advisor/scripts/retention_decomposition_analyzer.py cohorts.json
+python ../lpbc_chief-customer-officer-advisor/scripts/retention_decomposition_analyzer.py cohorts.json
 
 # 2. Segmentation audit
-python ../../../skills/lpbc_chief-customer-officer-advisor/scripts/customer_segmentation_designer.py customers.json
+python ../lpbc_chief-customer-officer-advisor/scripts/customer_segmentation_designer.py customers.json
 
 # 3. Coverage sizing (if making CS team changes)
-python ../../../skills/lpbc_chief-customer-officer-advisor/scripts/cs_coverage_calculator.py book.json
+python ../lpbc_chief-customer-officer-advisor/scripts/cs_coverage_calculator.py book.json
 ```
 
 ## Output Format
@@ -124,7 +124,7 @@ python ../../../skills/lpbc_chief-customer-officer-advisor/scripts/cs_coverage_c
 ## Related
 
 - Agent: [`cs-cco-advisor`](../../agents/cs-cco-advisor.md)
-- Skill: [`lpbc_chief-customer-officer-advisor`](../../../skills/lpbc_chief-customer-officer-advisor/SKILL.md)
+- Skill: [`lpbc_chief-customer-officer-advisor`](../lpbc_chief-customer-officer-advisor/SKILL.md)
 - Adjacent: `../../../../business-growth/` (tactical CS execution)
 
 ---

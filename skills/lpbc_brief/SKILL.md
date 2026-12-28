@@ -113,7 +113,7 @@ This is also the **artifact handoff** — the next command consumes this file, n
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Skills: [`context-engine`](../../../skills/lpbc_context-engine/SKILL.md), [`lpbc_board-meeting`](../../../skills/lpbc_board-meeting/SKILL.md)
+- Skills: [`context-engine`](../lpbc_context-engine/SKILL.md), [`lpbc_board-meeting`](../lpbc_board-meeting/SKILL.md)
 
 ---
 

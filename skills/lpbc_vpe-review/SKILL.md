@@ -63,13 +63,13 @@ The throughput-first VPE pressure-tests any plan touching eng operations. Six qu
 
 ```bash
 # 1. Delivery throughput
-python ../../../skills/lpbc_vpe-advisor/scripts/delivery_throughput_analyzer.py sprint_metrics.json
+python ../lpbc_vpe-advisor/scripts/delivery_throughput_analyzer.py sprint_metrics.json
 
 # 2. Hiring funnel
-python ../../../skills/lpbc_vpe-advisor/scripts/eng_hiring_funnel_calculator.py funnel.json
+python ../lpbc_vpe-advisor/scripts/eng_hiring_funnel_calculator.py funnel.json
 
 # 3. Team structure
-python ../../../skills/lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team.json
+python ../lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team.json
 ```
 
 ## Output Format
@@ -123,7 +123,7 @@ python ../../../skills/lpbc_vpe-advisor/scripts/eng_team_structure_designer.py t
 ## Related
 
 - Agent: [`cs-vpe-advisor`](../../agents/cs-vpe-advisor.md)
-- Skill: [`lpbc_vpe-advisor`](../../../skills/lpbc_vpe-advisor/SKILL.md)
+- Skill: [`lpbc_vpe-advisor`](../lpbc_vpe-advisor/SKILL.md)
 - Adjacent: `../../../../engineering/slo-architect/`, `../../../../engineering/feature-flags-architect/`, `../../../../engineering/chaos-engineering/`
 
 ---

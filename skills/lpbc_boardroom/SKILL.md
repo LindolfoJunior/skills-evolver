@@ -129,7 +129,7 @@ If advisors see each other's positions before forming their own, they anchor. Ph
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Skills: [`lpbc_board-meeting`](../../../skills/lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../../../executive-mentor/)
+- Skills: [`lpbc_board-meeting`](../lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../../../executive-mentor/)
 
 ---
 

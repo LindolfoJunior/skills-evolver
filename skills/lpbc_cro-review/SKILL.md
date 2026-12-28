@@ -54,8 +54,8 @@ The pipeline-paranoid operator pressure-tests revenue assumptions. Six questions
 ## Workflow
 
 ```bash
-python ../../../skills/lpbc_cro-advisor/scripts/revenue_forecast_model.py
-python ../../../skills/lpbc_cro-advisor/scripts/churn_analyzer.py
+python ../lpbc_cro-advisor/scripts/revenue_forecast_model.py
+python ../lpbc_cro-advisor/scripts/churn_analyzer.py
 ```
 
 ## Output Format
@@ -104,7 +104,7 @@ python ../../../skills/lpbc_cro-advisor/scripts/churn_analyzer.py
 ## Related
 
 - Agent: [`cs-cro-advisor`](../../agents/cs-cro-advisor.md)
-- Skill: [`lpbc_cro-advisor`](../../../skills/lpbc_cro-advisor/SKILL.md)
+- Skill: [`lpbc_cro-advisor`](../lpbc_cro-advisor/SKILL.md)
 - Execution: `../../../../business-growth/`
 
 ---

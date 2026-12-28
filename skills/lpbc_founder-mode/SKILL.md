@@ -102,8 +102,8 @@ gstack requires the founder to know all 23 slash commands and pick the right one
 ## Related
 
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — does the routing
-- Skill: [`lpbc_chief-of-staff`](../../../skills/lpbc_chief-of-staff/SKILL.md) — routing logic
-- Skill: [`context-engine`](../../../skills/lpbc_context-engine/SKILL.md) — loads context
+- Skill: [`lpbc_chief-of-staff`](../lpbc_chief-of-staff/SKILL.md) — routing logic
+- Skill: [`context-engine`](../lpbc_context-engine/SKILL.md) — loads context
 
 ---
 
