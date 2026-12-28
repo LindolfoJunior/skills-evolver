@@ -129,109 +129,15 @@ Comandos shell triviais que não executam Python não passam pelo Document Lab.
 
 # === PROTOCOLO DE EVOLUÇÃO DE SKILLS ===
 
-**Seleção de skill (antes de responder)**: a cada nova demanda, avalie se
-alguma skill do hub resolve melhor do que o comportamento padrão. Quando a
-tarefa cair numa área coberta, consulte o índice da área em `skills/` (ou o
-inventário em `docs/skills-inventory/`) e escolha a skill pertinente antes de
-começar — o protocolo abaixo só produz aprendizado se a skill certa for
-escolhida.
+O protocolo completo — seleção de skill, ciclo de aprendizado, escala de
+níveis, formato canônico do `LEARNINGS.md`, comandos do usuário e
+versionamento — é **global** e vive em [`global/CLAUDE.md`](global/CLAUDE.md)
+(mesmo conteúdo em `global/AGENTS.md`), de onde o instalador liga os arquivos
+de cada cliente. Essa é a fonte única: não duplique o protocolo aqui nem nos
+arquivos globais instalados; alterou a regra, altere em `global/`.
 
-1. **Antes de executar**: ao usar uma skill, se existir `LEARNINGS.md` na
-   pasta dela, leia-o e aplique as lições ativas. Elas têm prioridade sobre o
-   comportamento padrão da skill quando houver conflito.
-
-2. **Ciclo de aprendizado (fim de tarefa)**: Fez → Errou? → Corrigiu →
-   Aprendeu → Evoluiu.
-   - Se houve erro, retrabalho ou correção do usuário: destile UMA regra
-     acionável ("Sempre/Nunca X quando Y, porque Z", máx. 3 linhas) e
-     registre no LEARNINGS.md da skill usada. Se lição equivalente já
-     existir, incremente o campo `hits` em vez de duplicar.
-   - hits >= 3 → mova a lição para a seção "Regras aprendidas (promovidas)"
-     do SKILL.md, atualize o painel de nível do LEARNINGS.md e informe ao
-     usuário se a skill subiu de nível.
-   - Sem erros → não registre nada.
-   - Candidatas sem hit há 45 dias → mover para a seção "Arquivo".
-
-   **Escala de níveis — padrão global**: Júnior 0–50, Pleno 51–100,
-   Sênior 101–200, Especialista 201+ regras promovidas. Vale para toda skill
-   que não diga o contrário. Uma skill pode definir escala própria quando o
-   usuário entender que há necessidade: nesse caso ela declara a escala no
-   próprio `SKILL.md`, em seção intitulada "Escala de níveis", e o
-   `LEARNINGS.md` dela é lido por essa escala, não pela global. Na ausência
-   dessa seção, aplique sempre a global — nunca presuma escala personalizada
-   nem invente faixas.
-
-3. **Roteamento**: demanda fora do escopo da skill ativa?
-   - Existe outra skill no hub para o tema → anuncie e use-a.
-   - Não existe → recomende criar uma skill nova (sugira o nome), conclua a
-     tarefa atual mesmo assim e, ao final, ofereça criar a pasta da nova
-     skill com SKILL.md + LEARNINGS.md semeado com o que foi aprendido.
-
-4. **Sinal máximo de alerta**: o usuário repetir uma instrução já dada em
-   sessão anterior = lição não aprendida. Registre imediatamente com
-   prioridade de promoção.
-
-5. **Higiene**: nunca registrar segredos/credenciais em lições. Máximo de 25
-   lições ativas por skill; deduplicar sempre.
-
-   **Formato canônico do LEARNINGS.md** (obrigatório, não criar variantes):
-
-   ```
-   # Learnings — <nome-da-skill>
-   Nível: <Júnior|Pleno|Sênior|Especialista> (<N> regras promovidas) · Lições ativas: <N> · Última evolução: <YYYY-MM-DD|nunca>
-
-   ## Lições ativas
-
-   - id: L-001
-     hits: 1
-     last_seen: YYYY-MM-DD
-     regra: "Sempre/Nunca X quando Y, porque Z."
-
-   ## Regras aprendidas (promovidas)   <- criar só quando houver promoção
-
-   ## Arquivo
-   ```
-
-   Título na linha 1, painel na linha 2. Campo da regra é `regra:` (nunca
-   `rule:`); ids são `L-NNN`. Os contadores do painel derivam do conteúdo:
-   ao editar lições, recalcule-os na mesma edição, e derive o nível das
-   **promovidas** (Júnior 0–50, Pleno 51–100, Sênior 101–200, Especialista 201+).
-
-6. **Comandos do usuário**:
-   - "status das skills" = executar em PowerShell EXATAMENTE:
-
-     ```powershell
-     $RepoRoot = git rev-parse --show-toplevel 2>$null
-     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } elseif ($RepoRoot -and (Test-Path (Join-Path $RepoRoot 'skills'))) { Join-Path $RepoRoot 'skills' } elseif (Test-Path (Join-Path (Get-Location) 'skills')) { Join-Path (Get-Location) 'skills' } else { Join-Path ([Environment]::GetFolderPath('MyDocuments')) 'Trabalhos\AI\skills' }
-     Get-ChildItem -Path (Join-Path $SkillsRoot '*\LEARNINGS.md')
-     ```
-
-     Para cada arquivo encontrado, ler a linha que começa com `Nível:` (é a
-     linha 2; a linha 1 é o título `# Learnings — <skill>`) e reportar nível,
-     lições ativas e última evolução. Se o comando não retornar nada, REPORTAR
-     a discrepância, mostrar o comando executado e o `$SkillsRoot` resolvido —
-     NUNCA concluir que não há lições sem confirmar com o comando acima.
-
-     O glob `*\LEARNINGS.md` só alcança o primeiro nível de `skills/`. As
-     sub-skills jurídicas têm `LEARNINGS.md` próprio aninhado e ficam de fora;
-     para incluí-las, acrescentar:
-
-     ```powershell
-     Get-ChildItem -Path (Join-Path $SkillsRoot 'escritorio-juridico\referencias') -Recurse -Filter LEARNINGS.md
-     ```
-
-     Em instalações locais, `.claude\skills`, `.codex\skills`,
-     `.kimi-code\skills` e `.qwen\skills` são apenas junctions para o hub, e
-     ferramentas de busca podem não atravessá-las: use sempre o caminho real
-     resolvido em `$SkillsRoot`.
-   - "consolide a skill X" = curadoria: dedup, promover maduras (hits >= 3),
-     arquivar mortas, reescrever confusas.
-   - "aprenda com isso" = registrar imediatamente a lição do erro/correção
-     mais recente na skill pertinente.
-
-7. **Versionamento**: este hub é um repositório git. Após registrar ou
-   promover lições, faça commit com mensagem curta em en-US
-   (ex.: `react-expert: promote L-001 session state`).
+Vale neste repositório tudo o que está lá, mais o item abaixo, que só faz
+sentido dentro do hub:
 
 8. **Skills de origem vendorizada e retroalimentação cruzada**: a pasta
    `skills/.system/` não existe mais (removida em `5cdf1ff`). As seis skills

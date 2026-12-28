@@ -1,0 +1,46 @@
+REGISTRO HISTÓRICO — descreve a instalação antiga por cópia. Para instalar o
+pacote atual, use skills/_docs/INSTALACAO.md e skills/_docs/instalar.ps1.
+
+Concluído. Resumo das duas entregas:
+
+   1. Skills escritorio-* com caminhos relativos
+
+   • 24 SKILL.md alterados (23 roteadores + master):
+     C:/Users/lindo/Documents/Trabalhos/AI/work/skill-legal/hub-juridico/ → ../escritorio-juridico/referencias/
+     (roteadores) e referencias/ (master), com as frases de explicação ajustadas ("esse prefixo absoluto" → "esse
+     prefixo"; "caminho absoluto…" → "caminho relativo à pasta desta skill — funciona em qualquer máquina e usuário").
+     Resíduo de caminho absoluto: 0. Fins de linha CRLF preservados.
+   • Descoberta importante: o hub jurídico não existe mais nesta máquina (nem em Documents nem em OneDrive) — as
+     referências já estavam mortas antes desta mudança. Criei escritorio-juridico/referencias/LEIA-ME.md explicando o
+     que falta (nucleo-*.md, catalogo-skills-juridicas.md, skills-{area}/), de onde vem e para onde copiar. As skills
+     agora falham honestamente (instrução clara do que falta) em vez de apontar para um caminho fantasma de outro
+     usuário.
+
+   2. Instalador automático
+
+   • _docs/instalar.ps1 (com BOM): detecta %USERPROFILE%, valida a origem, copia as skills se necessário, instala os
+     hooks, grava o [[hooks]] no config.toml idempotentemente (backup datado antes de alterar; pula se os hooks já
+     existem), define AI_SKILLS_HOME, roda kimi doctor e testa os 3 cenários dos hooks — falhando com mensagem clara se
+     algo não passar.
+   • _docs/hooks/ — cópias dos dois .ps1 dos hooks (viajam no backup; o instalador os copia para ~/.kimi-code/hooks).
+   • INSTALACAO.md atualizado — "Instalação rápida" com o comando único como caminho principal; seções manuais mantidas
+     como referência/debug.
+   • Testado de verdade: rodei o instalador nesta máquina (execução idempotente) — passou nos 7 passos com exit 0. A
+     primeira versão falhou no teste do hook Stop por um bug clássico de PS 5.1 ($ErrorActionPreference='Stop' converte
+     stderr de comando nativo em exceção fatal mesmo com exit 2 esperado) — corrigido isolando os testes em preference
+     Continue.
+
+   Passe de aprendizado
+
+   O erro do instalador virou a lição L-008 no LEARNINGS.md do evolver (8 lições ativas): "Em PowerShell 5.1, nunca
+   chamar comando nativo que escreve stderr com $ErrorActionPreference='Stop'… capturar $LASTEXITCODE com preference
+   'Continue' temporário". O backup da pasta skills agora carrega instalação de um comando só, independente de nome de
+   usuário.
+
+   Thought for 2s
+
+ ● Ok.
+
+   (Turno já revisado no próprio fechamento: o erro do instalador (NativeCommandError + $ErrorActionPreference='Stop')
+   foi destilado na lição L-008, registrada no LEARNINGS.md do lpbc_skill-evolver. Nenhum erro após o registro — nada a
+   adicionar.)

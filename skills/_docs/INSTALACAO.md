@@ -1,0 +1,72 @@
+# Instalação portátil do hub de skills
+
+A pasta `skills/` é a fonte única. O instalador cria um link por skill no primeiro nível de Claude Code, Codex, Kimi Code e Qwen. Alterações em `SKILL.md` e `LEARNINGS.md` feitas por qualquer cliente chegam ao mesmo arquivo do hub.
+
+## Preparação
+
+Mantenha a pasta `skills/` inteira em um local permanente e gravável. Inclua `_docs/`, `escritorio-juridico/referencias/` e todos os `LEARNINGS.md`. Não mova essa pasta depois da instalação sem executar o instalador novamente. Instale PowerShell 7 para Linux/macOS; no Windows, PowerShell 5.1 ou 7 serve.
+
+## Instalação com somente a pasta `skills/`
+
+Abra o terminal na pasta que contém `skills/`.
+
+Windows:
+
+```powershell
+powershell -NoProfile -ExecutionPolicy Bypass -File .\skills\_docs\instalar.ps1
+```
+
+Linux/macOS:
+
+```bash
+pwsh -NoProfile -File ./skills/_docs/instalar.ps1
+```
+
+Para instalar apenas em um cliente, acrescente `-Clients Kimi` (ou `Claude`, `Codex`, `Qwen`). Para prévia, acrescente `-WhatIf`. Em um clone completo do repositório, `scripts/setup-windows.ps1` e `scripts/install-skills.ps1` chamam o mesmo instalador portátil.
+
+No Windows, o instalador define `AI_SKILLS_HOME` no perfil do usuário. Abra uma nova sessão para ler a variável. Em Linux/macOS, ele a define na execução e mostra o valor a persistir no perfil do shell.
+
+## Arquivos de regras globais
+
+Além das skills, o instalador liga o arquivo de regras globais de cada cliente
+à sua fonte única em `global/` no hub:
+
+| Cliente | Arquivo do cliente | Fonte no hub |
+| --- | --- | --- |
+| Claude | `~/.claude/CLAUDE.md` | `global/CLAUDE.md` |
+| Codex | `~/.codex/AGENTS.md` | `global/AGENTS.md` |
+| Kimi | `~/.agents/AGENTS.md` | `global/AGENTS.md` |
+
+Com isso, regra alterada no hub vale para todos os clientes sem recópia. Edite
+sempre em `global/`, nunca na cópia instalada. Os dois arquivos de `global/`
+têm o mesmo conteúdo e diferem apenas no título; `global/AGENTS.md` é gerado a
+partir de `global/CLAUDE.md`.
+
+O que o instalador faz com um arquivo que já existe no cliente:
+
+- já é link para a fonte certa → mantém;
+- é cópia idêntica à fonte → troca por link;
+- é link para outro lugar → refaz;
+- tem conteúdo diferente (editado à mão) → move para
+  `<arquivo>.backup-<data>` antes de criar o link, e nunca o apaga.
+
+No Windows, criar link simbólico de **arquivo** exige Modo de Desenvolvedor
+ativo ou terminal elevado. Sem isso, o instalador grava uma cópia e emite
+aviso: ela funciona, mas precisa de nova execução a cada mudança no hub. As
+skills não têm essa limitação, pois usam junction de diretório. Em Linux e
+macOS o link simbólico é criado sem privilégio adicional.
+
+Qwen não tem arquivo global mapeado; acrescente-o em `$globalRuleFiles` no
+instalador se precisar.
+
+## Atualizações e conflitos
+
+Execute novamente após acrescentar ou promover skills. Links existentes que já apontam ao hub são mantidos. Antes de trocar uma pasta real, o instalador compara arquivos e SHA-256: conteúdo local mais novo, diferente com data igual, ou ausente no hub vira conflito e é preservado. Uma pasta local antiga é movida para `skill-backups/<data>/` no perfil do cliente antes da criação do link. Se houver conflito, reconcilie-o no hub e rode o instalador novamente. O instalador não apaga o backup.
+
+O Kimi recebe um hook `UserPromptSubmit` que lembra de ler o `LEARNINGS.md` e aplicar o evolver no próprio turno. O instalador salva cópia do `config.toml` antes de alterar os hooks antigos. Reinicie os clientes depois da instalação.
+
+## Validação rápida
+
+Confira que `~/.codex/skills/escritorio-juridico/SKILL.md` e `~/.kimi-code/skills/lpbc_skill-evolver/LEARNINGS.md` abrem. No Windows, substitua `~` pelo perfil do usuário. Os links devem apontar para a mesma pasta `skills/` preservada acima. O pacote jurídico inclui 1.551 especialidades em 22 áreas sob `escritorio-juridico/referencias/`.
+
+Em iOS, o conteúdo usa caminhos relativos, mas esta instalação exige um ambiente com PowerShell e suporte a links simbólicos; não foi validada em iOS.
