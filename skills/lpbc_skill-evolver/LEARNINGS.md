@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 8 · Última evolução: 2026-12-28
+Nível: Júnior (0 regras promovidas) · Lições ativas: 9 · Última evolução: 2026-12-28
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -39,6 +39,9 @@ nativo que escreve stderr no PowerShell 5.1, porque `Stop` pode interromper ante
 
 ### L-008 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
 Nunca contar lições de um LEARNINGS.md sem antes descartar os blocos de código: o template `- id: L-00N` dentro da seção "Lições ativas" é exemplo, não lição, e inflou o painel de duas skills nesta auditoria.
+
+### L-009 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
+Sempre confirme que a seção existe em cada arquivo antes de editar "o mesmo item" em documentos espelho (CLAUDE.md e AGENTS.md do hub), porque eles divergem: o item 8 só existe no CLAUDE.md e a edição falhou no AGENTS.md.
 
 ## Arquivo
 
