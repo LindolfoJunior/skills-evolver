@@ -79,7 +79,7 @@ For multi-step tasks, state a brief plan:
 
 ## Slash command
 
-`/karpathy-check` — Run the full 4-principle review on your staged changes.
+`/karpathy-check` (where registered) — Run the full 4-principle review on your staged changes. Portable (any client): run `complexity_checker.py` and `diff_surgeon.py` from `scripts/` against the staged diff.
 
 ## Python tools (`scripts/`)
 
@@ -94,11 +94,11 @@ All tools are stdlib-only. Run with `--help`.
 
 ## Sub-agent
 
-`karpathy-reviewer` — Runs all 4 principles against a diff. Dispatched by `/karpathy-check` or manually before committing.
+`karpathy-reviewer` — Runs all 4 principles against a diff. Dispatched by `/karpathy-check` where registered, or manually before committing.
 
 ## Pre-commit hook
 
-`hooks/karpathy-gate.sh` — runs `complexity_checker.py` and `diff_surgeon.py` on staged files. Warns (non-blocking) when violations are found. Wire it via `.claude/settings.json` or Husky.
+`hooks/karpathy-gate.sh` — runs `complexity_checker.py` and `diff_surgeon.py` on staged files. Warns (non-blocking) when violations are found. Wire it via your client's own settings file (`.claude/settings.json` in Claude Code, the equivalent under `.codex/`, `.agents/` or `.qwen/` elsewhere) or Husky.
 
 ## References
 

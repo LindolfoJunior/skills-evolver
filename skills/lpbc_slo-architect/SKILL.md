@@ -207,7 +207,7 @@ The `error_budget_calculator.py` output is in the same shape `engineering/skills
 
 ## Slash command
 
-`/slo-design` — interactive SLO design wizard that runs all 3 tools.
+`/slo-design` (where registered) — interactive SLO design wizard that runs all 3 tools. Portable (any client): run the three scripts in order yourself.
 
 ## Asset templates
 

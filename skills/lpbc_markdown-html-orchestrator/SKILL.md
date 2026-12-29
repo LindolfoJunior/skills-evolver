@@ -90,14 +90,14 @@ The routed converter sub-skill's renderer (`md-document/scripts/`, `md-review/sc
 
 ## Forcing-question library (Matt Pocock grill-with-docs pattern)
 
-Walk these one at a time, with a recommended answer per question, citing the canon. Lift this list into `/cs:grill-markdown-html` for plan-stage interrogation.
+Walk these one at a time, with a recommended answer per question, citing the canon. Lift this list into `/cs:grill-markdown-html`, where registered, for plan-stage interrogation; otherwise walk it here.
 
 1. **What decision does this HTML drive — is the reader skimming, deciding, or presenting?**
    Recommended: name it first; density follows from purpose. Canon: Shihipar — "match output format to consumption context"; Tufte — *Visual Display of Quantitative Information*, ch. 1.
 2. **Is the input markdown ≥ 100 lines?**
    Recommended: yes — below that, keep it as markdown. Canon: Shihipar — markdown still wins under 100 lines.
 3. **Is the design-system onboarded?**
-   Recommended: yes, globally (`~/.config/markdown-html/design-system.json`). Canon: research-ops onboarding pattern (`research-ops/CLAUDE.md` §8); WCAG 2.2 §1.4.3 (text contrast 4.5:1).
+   Recommended: yes, globally (`~/.config/markdown-html/design-system.json`). Canon: research-ops onboarding pattern (`research-ops/CLAUDE.md` §8, named `AGENTS.md` in Codex and Kimi); WCAG 2.2 §1.4.3 (text contrast 4.5:1).
 4. **Where does the output save, and will it overwrite anything?**
    Recommended: the configured `default_output_dir` with `--on-collision suffix`. Canon: Matt Pocock `handoff` skill — never silently overwrite a working artifact.
 5. **Document type confidence — silent-route or one question?**
@@ -122,7 +122,7 @@ Never run a sub-skill before the lane is locked.
 
 ## Distinct from
 
-- **Anthropic Playground plugin** (`/playground`) — builds interactive controls (sliders, knobs, drag-drop) for prompt tuning, with a copy-prompt-back loop. This plugin converts existing markdown documents to HTML. Different tools for different jobs.
+- **Anthropic Playground plugin** (`/playground`, where registered) — builds interactive controls (sliders, knobs, drag-drop) for prompt tuning, with a copy-prompt-back loop. This plugin converts existing markdown documents to HTML. Different tools for different jobs.
 - **`marketing/landing/`** — generates landing pages from scratch (Phase-0 intake → 3 sections → branded TSX/HTML). This plugin converts an existing markdown file you already have.
 - **`engineering/handoff/` + `productivity/handoff/`** — preserve session continuity between Claude conversations. Different artifact type (handoff brief vs. document conversion).
 

@@ -52,7 +52,7 @@ vault/
 
 - **Layer 1 (raw/)** — you own. LLM only reads; never writes.
 - **Layer 2 (wiki/)** — LLM owns. It creates, updates, and cross-references pages. You read it.
-- **Layer 3 (CLAUDE.md / AGENTS.md)** — the *schema*. Conventions, workflows, frontmatter rules. Co-evolved by you and the LLM.
+- **Layer 3 (the client's own rules file: `CLAUDE.md` in Claude Code, `AGENTS.md` in Codex and Kimi, `.cursorrules` in Cursor)** — the *schema*. Conventions, workflows, frontmatter rules. Co-evolved by you and the LLM.
 
 ## Three core operations
 
@@ -66,22 +66,22 @@ vault/
 # 1. Initialize a vault (in Obsidian's vault directory)
 python scripts/init_vault.py --path ~/vaults/research --topic "LLM interpretability"
 
-# 2. Drop a source into raw/, then ingest
+# 2. Drop a source into raw/, then ingest (shortcut, where registered; portable: python scripts/ingest_source.py <path>)
 /wiki-ingest ~/vaults/research/raw/anthropic-monosemanticity.pdf
 
-# 3. Ask questions (answers can be re-filed into the wiki)
+# 3. Ask questions, answers can be re-filed (shortcut, where registered; portable: read the vault and use scripts/graph_analyzer.py)
 /wiki-query "how does monosemanticity compare to mechanistic interpretability?"
 
-# 4. Periodic health check
+# 4. Periodic health check (shortcut, where registered; portable: python scripts/lint_wiki.py)
 /wiki-lint
 
-# 5. See the timeline
+# 5. See the timeline (shortcut, where registered; portable: read log.md, append with scripts/append_log.py)
 /wiki-log --last 10
 ```
 
 ## Slash commands (this plugin ships)
 
-| Command | Purpose |
+| Command, where registered | Purpose |
 |---|---|
 | `/wiki-init` | Bootstrap a fresh vault with schema files + starter structure |
 | `/wiki-ingest <path>` | Read a source, discuss, update wiki, log it |
@@ -103,7 +103,7 @@ All tools are **standard library only** (no pip installs). Run with `python scri
 
 | Script | Purpose |
 |---|---|
-| `init_vault.py` | Create folder structure + seed CLAUDE.md, AGENTS.md, index.md, log.md |
+| `init_vault.py` | Create folder structure + seed the per-client schema files (CLAUDE.md for Claude Code, AGENTS.md for Codex and Kimi), index.md, log.md |
 | `ingest_source.py` | Helper: extract text/frontmatter from a source file, ready for LLM review |
 | `update_index.py` | Regenerate `index.md` from wiki page frontmatter (category, date, source count) |
 | `append_log.py` | Append a standardized log entry `## [YYYY-MM-DD] <op> \| <title>` |
@@ -170,7 +170,7 @@ This skill is marked `context: fork` so other skills can chain into it:
 
 ## Templates (`assets/`)
 
-- `CLAUDE.md.template`, `AGENTS.md.template`, `.cursorrules.template` — schema loaders per tool
+- `CLAUDE.md.template` (Claude Code), `AGENTS.md.template` (Codex, Kimi), `.cursorrules.template` (Cursor) — schema loaders per tool
 - `index.md.template`, `log.md.template` — starter index and log
 - `page-templates/` — entity, concept, source-summary, comparison, synthesis
 - `example-vault/` — small worked example you can study or copy

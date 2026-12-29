@@ -71,10 +71,14 @@ Answers are saved to `~/.config/research-ops/product-research.json` (global) or 
 This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize the synthesis" / "run a loop" does an autoresearch experiment iteratively refine the coding/clustering of a fixed evidence set so more cross-participant patterns surface. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `validated_insights: <int>` (higher is better). It optimizes the **coding**, never fabricates evidence.
 
 ```bash
+# portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
+# shortcut, where registered:
 /ar:setup --domain custom --name insight-synthesis \
   --target observations.json \
   --eval "python3 ar_evaluator.py --target observations.json" \
   --metric validated_insights --direction higher
+# portable (any client): run_experiment.py from lpbc_autoresearch-agent/scripts/
+# shortcut, where registered:
 /ar:loop custom/insight-synthesis
 ```
 
@@ -122,7 +126,7 @@ The synthesizer sample correctly promotes "import-confusion" (3 independent part
 
 ## Forcing-question library (Matt Pocock grill discipline)
 
-Walked one at a time by `/cs:grill-research-ops` or the orchestrator. Recommended answer + canon citation per question. Never bundled.
+Walked one at a time by `/cs:grill-research-ops` (where registered) or the orchestrator. Recommended answer + canon citation per question. Never bundled.
 
 1. **"Is this study generative (discover problems) or evaluative (test a solution)?"**
    Recommended: name it first — the method follows from the goal.

@@ -198,7 +198,7 @@ Decision rules:
 
 ## Slash command
 
-`/flag-cleanup` — Run the full cleanup workflow on the current repo: scan for debt, generate a removal plan, audit kill switches.
+`/flag-cleanup` (where registered; portable: run the scripts below in order) — Run the full cleanup workflow on the current repo: scan for debt, generate a removal plan, audit kill switches.
 
 ## Asset templates
 

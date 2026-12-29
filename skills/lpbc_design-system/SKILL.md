@@ -92,7 +92,7 @@ One question per turn, recommended answer, canon citation.
 2. **Should accent be derived or set?** Recommended: derive on first run (hue-shift + lighten produces a coherent companion); set explicitly only if your brand kit specifies one. Canon: Adobe Spectrum, *Color Foundations*.
 3. **Editorial, technical, minimal, or playful?** Recommended: `technical` for engineering specs/reports, `editorial` for long-read narratives, `minimal` for sparse reference docs, `playful` for marketing/landing content. Canon: Ellen Lupton, *Thinking with Type* (style serves the rhetorical purpose).
 4. **Sticky-sidebar TOC, or inline?** Recommended: `sticky-sidebar` for documents over 800 words, `inline` for short reads. Canon: Nielsen-Norman, *Table of Contents Best Practices* (2023).
-5. **Save to global or per-project?** Recommended: global by default (consistent across your work); use `--scope project` only when this repo has a different brand. Canon: research-ops onboarding pattern, `research-ops/CLAUDE.md` §8.
+5. **Save to global or per-project?** Recommended: global by default (consistent across your work); use `--scope project` only when this repo has a different brand. Canon: research-ops onboarding pattern, `research-ops/CLAUDE.md` §8 (`AGENTS.md` in Codex and Kimi).
 
 ## Customization in use (worked example)
 
@@ -162,5 +162,5 @@ python3 .../brand_palette_validator.py --primary "#FF6B35" --accent "#00D4AA"
 - Ellen Lupton — *Thinking with Type*
 - Adobe Spectrum — *Color Foundations*
 - Nielsen-Norman — *Table of Contents Best Practices* (2023)
-- research-ops onboarding pattern: `research-ops/CLAUDE.md` §8
+- research-ops onboarding pattern: `research-ops/CLAUDE.md` §8 (`AGENTS.md` in Codex and Kimi)
 - Brand palette math source: `marketing/landing/skills/landing/scripts/brand_palette_validator.py`

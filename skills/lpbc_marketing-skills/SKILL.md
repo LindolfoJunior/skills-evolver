@@ -77,7 +77,7 @@ This is the index skill for the marketing plugin. It does one job: route you to 
 
 ## Start Here
 
-1. **First run ever?** Use `skills/lpbc_marketing-context/` to create `.claude/product-marketing-context.md`. Every other skill reads it for brand voice, personas, and competitive landscape.
+1. **First run ever?** Use `skills/lpbc_marketing-context/` to create `product-marketing-context.md` in the client's own folder (`.claude/` in Claude Code, `.codex/` in Codex, `.agents/` in Kimi, `.qwen/` in Qwen). Every other skill reads it for brand voice, personas, and competitive landscape.
 2. **Know your task?** Find it in the route table below and load only that skill's `SKILL.md`.
 3. **Ambiguous request?** Load `skills/lpbc_marketing-ops/` — its routing matrix maps phrasings to skills.
 
@@ -171,6 +171,6 @@ All 59 scripts are stdlib-only; most run a demo with no args.
 ## Rules
 
 - Load ONE specialist skill per task — never bulk-load.
-- If `.claude/product-marketing-context.md` exists, read it before any marketing task.
+- If `product-marketing-context.md` exists in the client's own folder (`.claude/` in Claude Code, `.codex/` in Codex, `.agents/` in Kimi, `.qwen/` in Qwen), read it before any marketing task.
 - `lpbc_content-creator` is deprecated — use `skills/lpbc_content-production/`.
 - Don't pip-install anything for these tools.

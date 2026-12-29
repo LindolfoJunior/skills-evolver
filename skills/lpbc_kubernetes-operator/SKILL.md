@@ -216,7 +216,7 @@ See `references/reconcile_loop.md` for full detail. Quick rules:
 
 ## Slash command
 
-`/operator-audit` — Run all 3 tools on an operator repo and produce a markdown report.
+`/operator-audit` (where registered) — Run all 3 tools on an operator repo and produce a markdown report. Portable (any client): run the three scripts in order yourself.
 
 ## Asset templates
 

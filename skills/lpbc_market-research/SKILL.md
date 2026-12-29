@@ -71,10 +71,14 @@ Answers are saved to `~/.config/research-ops/market-research.json` (global) or `
 This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize" / "reconcile the sizing" / "run a loop" does an autoresearch experiment iteratively reconcile your market model so top-down and bottoms-up triangulate. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `tam_divergence: <fraction>` (**lower** is better).
 
 ```bash
+# portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
+# shortcut, where registered:
 /ar:setup --domain custom --name tam-triangulation \
   --target market.json \
   --eval "python3 ar_evaluator.py --target market.json" \
   --metric tam_divergence --direction lower
+# portable (any client): run_experiment.py from lpbc_autoresearch-agent/scripts/
+# shortcut, where registered:
 /ar:loop custom/tam-triangulation
 ```
 
@@ -123,7 +127,7 @@ The sample market triangulates a ~$1.47B top-down SAM against the bottoms-up fig
 
 ## Forcing-question library (Matt Pocock grill discipline)
 
-Walked one at a time by `/cs:grill-research-ops` or the orchestrator. Recommended answer + canon citation per question. Never bundled.
+Walked one at a time by `/cs:grill-research-ops` (where registered) or the orchestrator. Recommended answer + canon citation per question. Never bundled.
 
 1. **"Is your TAM top-down or bottoms-up — and have you computed it both ways to triangulate?"**
    Recommended: both; reconcile the delta before quoting a number.

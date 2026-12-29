@@ -98,7 +98,7 @@ python3 finance/skills/saas-metrics-coach/scripts/metrics_calculator.py --help
 ## Related (packaged separately, not in this bundle)
 
 - `finance/business-investment-advisor/` — investment thesis evaluation, ROI modeling (prompt-only skill, separate nested plugin)
-- Root commands `/financial-health` and `/saas-health` wrap these skills' scripts.
+- Root commands `/financial-health` and `/saas-health` wrap these skills' scripts, where registered. Portable (any client): call the scripts directly.
 
 ## Rules
 

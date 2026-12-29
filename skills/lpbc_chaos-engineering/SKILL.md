@@ -215,7 +215,7 @@ This skill explicitly composes with two others in this library:
 
 ## Slash command
 
-`/chaos-experiment` — interactive experiment design wizard that runs all 3 tools.
+`/chaos-experiment` (where registered) — interactive experiment design wizard that runs all 3 tools. Portable (any client): run the three scripts in order yourself.
 
 ## Asset templates
 
