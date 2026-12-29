@@ -76,6 +76,16 @@ $markers = @(
 $blockRx = '(?mi)^#{2,4}\s*(Claude Code|Claude\.ai|Codex( CLI)?|Kimi|Qwen|Gemini( CLI)?|Cursor|OpenCode|Antigravity|OpenClaw)\b'
 $inlineRx = '(?i)\b(Claude Code|Claude\.ai|Codex|Kimi|Qwen|Gemini|Cursor|OpenCode|Antigravity|OpenClaw)\b'
 
+# So does the conditional convention of CONVENTION.md: the command stays, and a
+# portable path stands beside it. The goal is to keep the shortcut's gain, not
+# to strip it -- a skill that offers both is portable and must pass.
+$conventionRx = '(?i)(onde registrado|where registered|se registrado|if registered|' +
+                'Port[aá]vel \(qualquer cliente\)|Portable \(any client\))'
+
+# How many lines above the hit still count as its context. The portable path is
+# written before the shortcut, so the marker usually sits a line or two up.
+$ctxLines = 3
+
 $dirs = Get-ChildItem -LiteralPath $skillsRoot -Directory |
         Where-Object { $_.Name -ne 'synced' -and (Test-Path (Join-Path $_.FullName 'SKILL.md')) }
 if ($Skill) {
@@ -116,12 +126,38 @@ foreach ($dir in $dirs) {
             $lineEnd = $body.IndexOf("`n", $lineStart)
             if ($lineEnd -lt 0) { $lineEnd = $body.Length }
             $line = $body.Substring($lineStart, $lineEnd - $lineStart)
+
+            # The convention marker may sit a few lines above the command.
+            $ctxStart = $lineStart
+            for ($b = 0; $b -lt $ctxLines -and $ctxStart -gt 0; $b++) {
+                $ctxStart = $body.LastIndexOf("`n", [Math]::Max(0, $ctxStart - 2)) + 1
+            }
+            $context = $body.Substring($ctxStart, $lineEnd - $ctxStart)
+
+            # A markdown table is one structure, and the hub documents its
+            # commands in tables of a dozen rows. A fixed window of lines would
+            # reach the top rows and miss the rest, so when the hit is in a
+            # table, walk up its contiguous rows and take the header too.
+            if ($line.TrimStart().StartsWith('|')) {
+                $head = $lineStart
+                while ($head -gt 0) {
+                    $prev = $body.LastIndexOf("`n", [Math]::Max(0, $head - 2)) + 1
+                    $prevEnd = $body.IndexOf("`n", $prev); if ($prevEnd -lt 0) { $prevEnd = $body.Length }
+                    if (-not $body.Substring($prev, $prevEnd - $prev).TrimStart().StartsWith('|')) { break }
+                    $head = $prev
+                }
+                if ($head -lt $ctxStart) {
+                    $headEnd = $body.IndexOf("`n", $head); if ($headEnd -lt 0) { $headEnd = $body.Length }
+                    $context = $body.Substring($head, $headEnd - $head) + "`n" + $context
+                }
+            }
+
             $found.Add([pscustomobject]@{
                 marcador = $m.id
                 cliente  = $m.client
                 trecho   = $hit.Value.Trim()
                 linha    = $line.Trim()
-                nomeado  = [bool]($line -match $inlineRx)
+                nomeado  = [bool](($line -match $inlineRx) -or ($context -match $conventionRx))
             })
         }
     }
