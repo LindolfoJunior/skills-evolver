@@ -718,3 +718,106 @@ Para evitar reanálise e duplicação, estas entradas do pacote Manus já possue
 3. Consolidar `finance-pro-playbooks`, devido ao volume e ao potencial de duplicação entre três skills financeiras.
 4. Revisar os aprimoramentos de imagem, PDF, Docker, armazenamento, LLM e Google Workspace em lotes menores.
 5. Manter `data-backup-restoration` fora da fila de promoção enquanto estiver em quarentena.
+
+## Orquestradores de área e o contrato de loop (2026-12-29)
+
+O pedido foi portar o `loop-library` do upstream e converter os roteadores de
+área em orquestradores. Ambos feitos; quatro commits locais
+(`7c8cec9`, `5cf5510`, `d69efc3`, `e4932a4`).
+
+### O que o loop-library é, e de quem
+
+`skills/lpbc_loop-library` veio de `alirezarezvani/claude-skills` v2.14.1, que
+por sua vez o vendoriza **verbatim** de `Forward-Future/loop-library`. A
+licença é **MIT © 2026 Forward Future**, não do Alireza — foi essa checagem que
+evitou atribuir o pacote à fonte errada. O `README.md` da pasta lista os dois
+únicos desvios do hub (prefixo `lpbc_` no `name`, aviso do protocolo após o H1)
+para que um re-vendor consiga reaplicá-los. `LEARNINGS.md` já nasce com a lição
+L-001: não editar a skill no lugar.
+
+Os loops publicados **não** estão no repositório e nem no upstream original:
+ficam num catálogo vivo em `signals.forwardfuture.ai`, buscado em tempo de
+execução. Logo, *achar* um loop publicado toca um serviço externo; descobrir,
+auditar e desenhar loops funciona offline.
+
+O contrato que interessa ao hub: **Observe → Choose → Act → Verify → Record →
+Repeat-or-stop**, com estados terminais nomeados (success, clean no-op,
+blocked, approval-required, exhausted, stagnated) e a regra de que erro ou
+orçamento esgotado nunca é reportado como sucesso.
+
+### Como os 12 roteadores viraram orquestradores
+
+Levantamento prévio: dos 12 roteadores de área, **3 já declaravam
+`context: fork`** (`business-operations-skills`, `commercial-skills`,
+`research-ops-skills`) e **nenhum tinha script**. O upstream só construiu
+roteador determinístico para 3 domínios (`pm`, `product`, `linkedin`); os
+demais ficaram em prosa. O hub agora tem os 12.
+
+Cada `SKILL.md` ganhou duas seções logo após o aviso do protocolo:
+
+- **Route the request (deterministic)** — manda classificar a meta com o
+  script próprio antes de responder. Exit 0 roteia, exit 2 faz UMA pergunta
+  nomeando os candidatos, exit 3 cai no mapa em prosa que já existia. O mapa
+  foi **mantido** de propósito: é o fallback, então uma tabela magra degrada
+  para o comportamento de hoje em vez de errar o destino.
+- **Delivery loop** — amarra a entrega ao contrato do `lpbc_loop-library`.
+
+Nove ganharam `context: fork`. São 108 lanes nos 12, e as 108 apontam para
+skill que existe em disco (verificado, não presumido).
+
+### De onde vêm as palavras-chave
+
+Nada foi inventado nem copiado de outro repositório. `derive_lanes.py` extrai
+n-gramas da `description`, do nome da pasta e das `tags` do **próprio alvo**, e
+filtra em três níveis:
+
+1. nenhum termo pode aparecer em duas lanes do mesmo roteador — se aparecer,
+   as duas pontuam e a decisão cai para ASK, anulando a disciplina de dois
+   sinais;
+2. palavra isolada presente em mais de 15% das 482 descrições do hub é
+   descartada (matou `client`, `create`, `professional`);
+3. n-grama com qualquer stopword interna é descartado (matou
+   `management or executive-level`).
+
+**A descoberta que mudou o desenho:** descrições são escritas em estilo nominal
+formal ("velocity tracking retrospectives standup facilitation") e o usuário
+escreve "our sprints feel off". A primeira versão pontuou **zero** nesse caso.
+Daí duas correções: radicais de palavra (`retrospectives` → `retrospective`) e
+uma lista **`SEEDS`** curada à mão com os termos curtos que um profissional
+digita de fato (`sprint`, `retro`, `capa`, `slo`, `arr`, `jql`, `cro`, `gdpr`).
+Um seed **vence**: é removido de toda lane irmã e vale **o dobro** de um
+n-grama derivado. Foi o peso duplo que resolveu um empate 2–2 em
+`business-growth` e uma margem 3–2 em `c-level` — ambos viravam ASK antes.
+
+### A verificação é a entrega
+
+`check_routers.py` exige de cada roteador: compila, `--list-lanes` funciona,
+`--sample` roteia para a lane declarada, texto vazio devolve 3 (NO_SIGNAL) e
+texto fora do domínio devolve 2 ou 3 — **nunca** uma rota. Começou 4/12 e
+fechou **12/12**, e cada falha intermediária apontou um defeito real da tabela,
+não do teste.
+
+`regen-area-routers.ps1` roda os três estágios dentro do container do Document
+Lab e só grava em `skills/` com `-Apply` **e** depois do smoke test passar.
+Logo, reescrever a `description` de uma skill-alvo não quebra roteamento em
+silêncio: a regeneração acusa.
+
+### Restrições do ambiente que custaram tempo
+
+- O container monta o workspace **read-only**. Saída vai para `/output`, que
+  mapeia a pasta passada em `--output`; `DOCUMENT_LAB_OUTPUT` confirma.
+- O relatório do worker **corta stdout em ~100 mil caracteres**. Gerar 12
+  arquivos por stdout truncou o JSON no meio. Por isso o emissor grava em
+  `/output` em vez de imprimir.
+- `document-lab python` não enxerga nada fora do workspace, e o hub está fora
+  dele. Por isso o frontmatter das 483 skills é exportado para um JSON antes.
+- `validate-python` sai com código 5 quando não há teste coletado; a
+  compilação em si passou. Não confundir com falha de compilação.
+
+### Pendências herdadas, não tocadas
+
+Dos 12 arquivos, **2** (`engineering-skills`, `engineering-advanced-skills`)
+ainda tinham a linha do protocolo não commitada; foi commitada à parte em
+`7c8cec9` antes da conversão, para o diff da conversão sair simétrico. Os
+outros 10 já a tinham commitada — a contagem anterior confundia linha de
+contexto do diff com linha adicionada.
