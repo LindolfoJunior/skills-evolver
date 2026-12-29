@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 12 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 13 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -51,6 +51,9 @@ Nunca declarar que um caminho quebrado "não tem destino no hub" sem testar o no
 
 ### L-013 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
 Sempre exclua a elipse de documentação (`.../arquivo`) ao varrer caminhos relativos em Markdown, porque `(\.\./)+` casa com o `../` de dentro de `...`: isso criou 20 falsos positivos (`.../onboard.py`) que quase viraram "script faltando" no relatório.
+
+### L-014 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre preserve a newline final ao gravar backup e arquivo editado (`$lines -join` não a recoloca), porque restaurar do backup entrou num commit como "\ No newline at end of file" e só se corrigiu no commit seguinte.
 
 ## Arquivo
 

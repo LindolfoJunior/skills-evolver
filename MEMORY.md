@@ -32,8 +32,59 @@ promovida.
 **Nenhuma skill nova se justifica para essas 57.** 42 têm capacidade já
 promovida sob outro nome — é repontar, não criar. As 15 restantes (13
 megaprompts + 2 persona-voices) apontam para conteúdo que não existe no hub nem
-em `work/`; o tratamento é retirar a referência, não reconstruir o arquivo.
-Isso exige editar a prosa de skills promovidas e ficou aguardando decisão.
+em `work/`.
+
+**As 42 foram repontadas (commit `10f8782`).** Cada bullet passou a nomear a
+skill promovida equivalente, mantendo o nome do artefato original como texto
+simples para continuar pesquisável. Onde um bullet irmão já linkava a mesma
+skill, a linha diz isso em vez de repetir o link; onde o bullet tinha nota
+própria ("enforces freezes in routing"), a nota foi preservada. Referências que
+resolvem: 297 → 315. Restam só as 15 mortas e 17 exemplos de código.
+
+### Origem das 15 referências mortas — rastreada em 2026-12-29
+
+Para busca nos pacotes comprados. Os dois conjuntos vêm do **mesmo
+repositório**, num layout de marketplace multi-plugin.
+
+**Repositório: `github.com/alirezarezvani/claude-skills`** — citado
+explicitamente em 10 `SKILL.md` do hub; `author: Alireza Rezvani` aparece em
+**100** skills. As `category` declaradas (`c-level` 35, `marketing` 39,
+`engineering` 5, `ra-qm-team` 2, `business-growth` 1, `product` 2) batem
+exatamente com as pastas agrupadoras que as referências quebradas citavam, o que
+confirma a correspondência. Os roteadores de área do hub (`lpbc_*-skills`) são
+os arquivos de índice de plugin desse repo.
+
+Layout reconstruído a partir da profundidade das referências:
+
+```
+<repo>/
+├── CLAUDE.md                        <- "Parent c-level CLAUDE.md"
+├── agents/cs-*.md                   <- 13 personas + c-level/cs-cto-advisor.md
+├── commands/cs-*.md
+├── references/persona-voices.md     <- FALTA (2 refs)
+├── references/llm-wiki-bridge.md
+├── megaprompts/01..13-*.md          <- FALTA (13 refs)
+└── <plugin>/skills/<skill>/SKILL.md
+```
+
+**A recuperar — `references/persona-voices.md`:** specs de voz dos 13 agentes
+`cs-*` (cada um tinha voz cognitiva própria + forcing questions). Referenciado
+por `lpbc_c-level-agents`.
+
+**A recuperar — os 13 megaprompts**, na raiz do mesmo repo:
+`01-pulse`, `02-reflect`, `03-notebooklm`, `04-landing`, `05-capture`,
+`06-inbox-setup`, `07-inbox-triage`, `08-grants`, `09-litreview`,
+`10-syllabus`, `11-patent`, `12-dossier`, `13-research` (sufixo
+`-megaprompt.md`). Marcadores para confirmar a origem: `source_spec:` no
+frontmatter, `build_pattern: "Path B (direct conversion)"`,
+`research_pack_convention: "Agent Integrity Rules block preserved verbatim per
+PR #657 audit"`, e o rodapé mandando re-grill com `/cs:grill-with-docs` —
+comando do próprio pacote. Seis das treze (`dossier`, `grants`, `litreview`,
+`patent`, `pulse`, `syllabus`) formam o "research pack" e citam o **PR #657**.
+
+**Não confundir:** `github.com/mattpocock/skills` aparece 10 vezes, mas é a
+origem só de `grill-with-docs` (MIT, © Matt Pocock) — o pacote de Alireza
+declara derivar dele. Os megaprompts não são de lá.
 
 **Fora da contagem:** 17 ocorrências são exemplo de código ou prosa
 (`../src/lib/auth`, `../out.docx`, `../../../etc/passwd` num exemplo de path
