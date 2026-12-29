@@ -921,3 +921,63 @@ Isso se aplica retroativamente ao Grupo D ainda não aplicado: o texto novo de
 caminho do upstream que entraria quebrado, e os avisos de `browserstack`/
 `testrail` apontam para `integrations/*-mcp` e o `CLAUDE.md` do plugin, que não
 existem aqui.
+
+## Convenção condicional de comando (2026-12-29)
+
+O objetivo deixou de ser remover comando de ferramenta e passou a ser **usá-lo
+onde existe**: o atalho encapsula passos e já traz os argumentos certos, e o
+problema era só depender dele em silêncio. A convenção está em
+`tools/skill-audit/CONVENTION.md` e o lint a reconhece.
+
+Antes de desenhar, a premissa foi conferida e **não se sustentou**: há 753
+referências a comando nos `SKILL.md`, **zero** pastas `commands/` dentro de
+`skills/` e **nenhuma** pasta `commands/` em `.claude/`, `.codex/`, `.agents/`
+ou `.qwen/`. Os atalhos não funcionam em cliente nenhum hoje, Claude Code
+incluído. O upstream tem 67 pastas `commands/` nunca portadas. E `/cs:` (407
+referências), `/ar:`, `/hub:` e `/helm:` **só existem no hub** — a versão
+upstream dessas mesmas skills não usa a forma com dois-pontos, e o upstream já
+renomeou `/helm:create` para `/helm-chart-builder create`.
+
+Aplicada nas 28 `CONFLITO` (`3077642`, 28 arquivos, +60/−44). **`CONFLITO`
+zerado**: 0 CONFLITO, 160 implícito, 8 parcial, 31 declarado.
+
+Quatro formas, conforme o que a marca era de fato:
+
+- `/cs:grill-*` em 13 skills **já nomeava** o orquestrador como alternativa; só
+  faltou marcar o comando como atalho.
+- `/ar:setup` e `/ar:loop` embrulham scripts do `autoresearch-agent`, agora
+  nomeados em comentário acima de cada linha da fence.
+- `/karpathy-check`, `/chaos-experiment`, `/flag-cleanup`, `/operator-audit`,
+  `/slo-design`, `/financial-health` e `/saas-health` embrulham scripts da
+  própria skill.
+- `CLAUDE.md` e `.claude/` passaram a nomear o arquivo de cada cliente. O caso
+  mais concreto era `marketing-skills`, que criava e depois lia
+  `.claude/product-marketing-context.md` — caminho inexistente no Codex, Kimi e
+  Qwen, para um arquivo que ela manda ler antes de qualquer tarefa.
+
+O lint ganhou duas regras de contexto: janela de 3 linhas acima da marca, e
+para marca dentro de tabela o **cabeçalho da tabela** também conta, porque o
+hub documenta comandos em tabelas de uma dúzia de linhas.
+
+### Defeitos do próprio lint corrigidos no caminho
+
+Quatro, todos achados por estranhar o dado, não por sorte:
+
+1. Exigia espaço antes da barra → **468 comandos reais invisíveis**, porque
+   quase todos estão entre crases ou em célula de tabela.
+2. Sem guarda depois da barra → 170 caminhos lidos como comando (`/tmp/...`).
+3. Lookbehind alargado passou a ler tag HTML de fechamento (`/div` 28x,
+   `/script` 9x) e caminho após chave de template
+   (`{default_output_dir}/doc-{slug}.html`).
+4. Endpoints de probe do Kubernetes (`/healthz`, `/readyz`, `/livez`) têm a
+   forma exata de um comando e nunca são um.
+
+`test-slash-pattern.ps1` fixa 29 casos e **lê o padrão de dentro do
+verificador**. Ele mesmo teve um defeito: lia só dois trechos da lista de nomes
+depois que ela cresceu para três, e reportou uma falha que o lint não tinha.
+
+### Pendência aberta
+
+Portar as 67 pastas `commands/` do upstream é o que **cria** o ganho, e exige
+resolver antes a sintaxe: o hub escreve `/cs:decide` e não existe `decide.md`
+em lugar nenhum, nem aqui nem lá.
