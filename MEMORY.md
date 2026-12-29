@@ -861,10 +861,22 @@ as 483 skills de topo — 179 têm alguma marca de ferramenta:
 
 | Status | Skills | O que é |
 |---|---|---|
-| `CONFLITO` | **11** | declara vários clientes no frontmatter, mas o corpo instrui um só, sem bloco |
-| `implicito` | **157** | não declara cliente e não isola a parte específica |
-| `parcial` | 9 | tem bloco por ferramenta, mas nem toda marca está dentro dele |
-| `declarado` | 2 | toda marca está numa linha que nomeia o cliente |
+| `CONFLITO` | **28** | declara vários clientes no frontmatter, mas o corpo instrui um só, sem bloco |
+| `implicito` | **163** | não declara cliente e não isola a parte específica |
+| `parcial` | 8 | tem bloco por ferramenta, mas nem toda marca está dentro dele |
+| `declarado` | 3 | toda marca está numa linha que nomeia o cliente |
+
+> Estes são os números **corrigidos** (`535e705`). A primeira medição deu
+> 11/157/9/2 e estava errada nos dois sentidos: o padrão de `/comando` exigia
+> espaço antes da barra e não tinha guarda depois dela, então lia caminho POSIX
+> como comando (170 marcas falsas: `/tmp/slides.json`, `/dev/stdin`) e **não
+> via 468 comandos reais**, porque quase todos aparecem entre crases ou em
+> célula de tabela (`` `/cs:decide` ``, `` | `/helm:create` | ``). Um segundo
+> defeito, introduzido ao alargar o lookbehind, lia tag HTML de fechamento como
+> comando (`/div` 28x, `/script` 9x). O número subiu porque a cegueira do
+> padrão antigo pesava mais que o seu ruído. `test-slash-pattern.ps1` fixa os
+> 25 casos e lê o padrão do próprio verificador, para os dois não
+> dessincronizarem.
 
 Outros números: **444 das 483 não declaram cliente nenhum**; só **4**
 documentam comando por ferramenta (`### Claude Code` / `### Codex CLI`); 4
@@ -872,10 +884,21 @@ citam ferramenta MCP pelo nome (`mcp__*`); 4 citam `browserstack_*`/
 `testrail_*`; 76 citam `CLAUDE.md` ou `.claude/`; 11 citam `AGENTS.md` ou
 `.codex/`.
 
-Os 11 `CONFLITO` são a fila de ataque, piores primeiro: `llm-wiki` (10),
-`md-slides` (4), `clinical-research`, `design-system`, `market-research`,
-`marketing-skills`, `product-research`, `research-finance` (2 cada),
-`karpathy-coder`, `markdown-html-orchestrator`, `md-document` (1 cada).
+Os 28 `CONFLITO` são a fila de ataque, piores primeiro: `llm-wiki` (15),
+`md-document` (4), depois `clinical-research`, `karpathy-coder`,
+`knowledge-ops`, `markdown-html-orchestrator`, `market-research`, `md-review`,
+`product-research`, `research-finance` (3 cada), `design-system`,
+`finance-skills`, `marketing-skills`, `md-slides` (2 cada) e mais 14 com 1
+marca.
+
+O que há neles, conferido linha a linha: quatro famílias de comando de outro
+plugin — `/ar:*` (autoresearch-agent) em `clinical-research`,
+`market-research`, `product-research`, `research-finance`; `/cs:*` (suíte
+c-level, 44 ocorrências só de `/cs:decide`); `/si:*`; `/hub:*`. E caminho
+específico de cliente, do qual o caso mais concreto é `marketing-skills`, que
+manda criar e depois ler `.claude/product-marketing-context.md` — no Codex a
+pasta é `.codex/`, no Kimi `.agents/`, e a skill diz "read it before any
+marketing task".
 
 **É lint, não veredito.** Classe de falso positivo conhecida: skill cujo
 *assunto* é configuração por cliente (`llm-wiki` gera templates de `CLAUDE.md`
