@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 16 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 17 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -73,6 +73,12 @@ negativo — antes de reportar a contagem, porque um padrão cego por omissão
 inverte a conclusão: o de `/comando` lia 170 caminhos como comando mas deixava
 passar 468 comandos reais, e "corrigir" subiu o placar de 11 para 28 em vez de
 baixá-lo.
+### L-018 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Nunca generalizar um caminho antes de verificar se a biblioteca o declara como
+canônico, porque caminho fixo que a própria skill cria é portável e
+fragmentá-lo quebra a busca entre skills irmãs: `.claude/product-marketing-
+context.md` é "the canonical path every marketing skill in this library
+reads", e eu o dividi por cliente em 30 skills antes de ler isso.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
