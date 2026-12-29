@@ -43,6 +43,20 @@ param(
 $ErrorActionPreference = 'Stop'
 $skillsRoot = Join-Path $HubRoot 'skills'
 
+# A slash command, not a POSIX path and not an HTML closing tag. `/ar:setup`
+# and `/wiki-log` are commands a client has to register; `/tmp/slides.json` is a
+# path and `</div>` is markup, and neither says anything about portability.
+#
+# Three guards, each earned from a wrong reading of the hub's own text:
+#   * the lookbehind rejects `<`, so `</div>` and `</script>` are markup;
+#   * the trailing lookahead rejects `/`, so a path that continues is a path;
+#   * the name list rejects a bare filesystem root such as `/tmp`.
+# The lookbehind deliberately allows a backtick and a table pipe: the first
+# version required whitespace and so missed every `` `/cs:decide` `` in the hub.
+$posixRoot = 'tmp|dev|usr|etc|var|opt|home|root|bin|sbin|lib|lib64|mnt|media|' +
+             'proc|sys|srv|run|workspace|output|path|mingw64|ucrt64|c|d'
+$slashRx = "(?<![\w~./<-])/(?!(?:$posixRoot)(?![\w:-]))[a-z][a-z0-9-]+(?::[a-z0-9-]+)?(?![\w/.:-])"
+
 # A marker and what it ties the skill to. Keep the list honest: a pattern that
 # fires on ordinary prose is worse than no pattern at all.
 $markers = @(
@@ -55,7 +69,7 @@ $markers = @(
     @{ id = 'codex-path';   client = 'Codex / Kimi';            rx = '(AGENTS\.md|\.codex/)' }
     @{ id = 'codex-cli';    client = 'Codex';                   rx = 'npx agent-skills-cli' }
     @{ id = 'gemini-path';  client = 'Gemini';                  rx = '(\.gemini/|gemini-cli)' }
-    @{ id = 'slash';        client = 'cliente com slash command'; rx = '(?m)(^|\s)/[a-z][a-z0-9-]*(:[a-z0-9-]+)?\b' }
+    @{ id = 'slash';        client = 'cliente com slash command'; rx = $slashRx }
 )
 
 # A per-tool block, or the client named on the line itself, counts as declared.
