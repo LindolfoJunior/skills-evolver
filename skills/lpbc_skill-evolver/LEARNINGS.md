@@ -67,6 +67,12 @@ ferramenta (cliente no frontmatter **e** bloco por ferramenta ou cliente
 nomeado na linha), porque o hub é carregado por Claude Code, Codex, Kimi, Qwen
 e Gemini pela mesma pasta e a instrução de um cliente falha em silêncio nos
 outros — o agente a segue e reporta sucesso.
+### L-017 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre medir um padrão de detecção nos dois sentidos — falso positivo E falso
+negativo — antes de reportar a contagem, porque um padrão cego por omissão
+inverte a conclusão: o de `/comando` lia 170 caminhos como comando mas deixava
+passar 468 comandos reais, e "corrigir" subiu o placar de 11 para 28 em vez de
+baixá-lo.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
