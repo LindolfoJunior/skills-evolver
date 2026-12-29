@@ -29,7 +29,7 @@ From the user's request, identify:
 
 If the user's request is clear enough, write the email immediately. Only ask clarifying questions if critical information is missing (like who it's going to or what it's about).
 
-Check CLAUDE.md for the user's name, role, and communication style if available.
+Check the client's rules file (CLAUDE.md in Claude Code, AGENTS.md in Codex and Kimi) for the user's name, role, and communication style if available.
 
 ### Step 2: Write the Email
 

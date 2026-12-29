@@ -23,14 +23,14 @@ From the user's request, identify:
 
 - **Client name** — Who is being billed?
 - **Client email or address** — Optional but include if provided
-- **Your business name** — Pull from CLAUDE.md if available
+- **Your business name** — Pull from the client's rules file (CLAUDE.md in Claude Code, AGENTS.md in Codex and Kimi) if available
 - **Invoice number** — Auto-generate if not provided (format: INV-YYYY-001)
 - **Date** — Today's date unless specified
 - **Due date** — Default to Net 30 unless specified
 - **Line items** — What services or products are being billed?
 - **Amounts** — Price per item or flat rate
 - **Tax rate** — Only include if the user mentions tax
-- **Payment instructions** — Bank details, PayPal, Venmo, etc. Pull from CLAUDE.md or ask.
+- **Payment instructions** — Bank details, PayPal, Venmo, etc. Pull from the client's rules file (CLAUDE.md, or AGENTS.md in Codex and Kimi) or ask.
 
 If you have enough to build the invoice, build it. Only ask if you're missing the client name or the amounts.
 
@@ -101,6 +101,6 @@ Offer: "Want me to adjust anything, add notes, or create a recurring template fo
 
 - Always double-check math. Subtotals and totals must be correct.
 - Keep it clean and professional. No decorative clutter.
-- Use the user's business name and details from CLAUDE.md when available.
+- Use the user's business name and details from the client's rules file (CLAUDE.md, or AGENTS.md in Codex and Kimi) when available.
 - Default to USD unless the user specifies another currency.
 - Never fabricate payment details. If you don't have them, leave a placeholder.

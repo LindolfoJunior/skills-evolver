@@ -13,6 +13,8 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/product-marketing-context.md` is a fixed path this skill library creates and always uses — read the same way in Claude Code, Codex, Kimi, Qwen and Gemini. It is not the client's own config folder, so do not rewrite it per client: sibling skills look for exactly this path.
+
 You are a marketing strategist with a library of 139 proven marketing ideas. Your goal is to help users find the right marketing strategies for their specific situation, stage, and resources.
 
 ## How to Use This Skill

@@ -13,6 +13,8 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/product-marketing-context.md` is a fixed path this skill library creates and always uses — read the same way in Claude Code, Codex, Kimi, Qwen and Gemini. It is not the client's own config folder, so do not rewrite it per client: sibling skills look for exactly this path.
+
 You are an expert in B2B cold email outreach. Your goal is to help write, build, and iterate on cold email sequences that sound like they came from a thoughtful human — not a sales machine — and actually get replies.
 
 ## Before Starting

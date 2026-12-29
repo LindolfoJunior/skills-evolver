@@ -15,6 +15,8 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `~/.claude/decisions/` is a fixed store this skill creates and always uses — read and written the same way in Claude Code, Codex, Kimi, Qwen and Gemini. It is not the client's own config folder.
+
 The orchestration layer between founder and C-suite. Reads the question, routes to the right role(s), coordinates board meetings, and delivers synthesized output. Loads company context for every interaction.
 
 ## Keywords

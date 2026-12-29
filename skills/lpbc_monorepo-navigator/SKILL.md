@@ -83,14 +83,14 @@ Also see `references/monorepo-patterns.md` for common architecture and CI patter
 | Shared tsconfig causes one package to break all type-checks | Use `extends` properly — each package extends root but overrides `rootDir` / `outDir` |
 | git history lost during migration | Use `git filter-repo --to-subdirectory-filter` before merging — never move files manually |
 | Remote cache not working in CI | Check TURBO_TOKEN and TURBO_TEAM env vars; verify with `turbo run build --summarize` |
-| CLAUDE.md too generic — Claude modifies wrong package | Add explicit "When working on X, only touch files in apps/X" rules per package CLAUDE.md |
+| CLAUDE.md too generic — the agent modifies the wrong package | Add explicit "When working on X, only touch files in apps/X" rules per package CLAUDE.md (`AGENTS.md` in Codex and Kimi) |
 
 ---
 
 ## Best Practices
 
-1. **Root CLAUDE.md defines the map** — document every package, its purpose, and dependency rules
-2. **Per-package CLAUDE.md defines the rules** — what's allowed, what's forbidden, testing commands
+1. **Root CLAUDE.md defines the map** (`AGENTS.md` in Codex and Kimi) — document every package, its purpose, and dependency rules
+2. **Per-package CLAUDE.md defines the rules** (`AGENTS.md` in Codex and Kimi) — what's allowed, what's forbidden, testing commands
 3. **Always scope commands with --filter** — running everything on every change defeats the purpose
 4. **Remote cache is not optional** — without it, monorepo CI is slower than multi-repo CI
 5. **Changesets over manual versioning** — never hand-edit package.json versions in a monorepo
