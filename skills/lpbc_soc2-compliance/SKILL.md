@@ -417,3 +417,12 @@ python scripts/gap_analyzer.py --controls current_controls.json --type type2 --j
 - **[gdpr-dsgvo-expert](../lpbc_gdpr-dsgvo-expert/SKILL.md)** — SOC 2 Privacy criteria overlaps significantly with GDPR requirements; use together when processing EU personal data
 - **[information-security-manager-iso27001](../lpbc_information-security-manager-iso27001/SKILL.md)** — ISO 27001 Annex A controls map closely to SOC 2 Security criteria; organizations pursuing both can share evidence
 - **[isms-audit-expert](../lpbc_isms-audit-expert/SKILL.md)** — Audit methodology and finding management patterns transfer directly to SOC 2 audit preparation
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/evidence_collection_guide.md](references/evidence_collection_guide.md) — SOC 2 Evidence Collection Guide
+- [references/soc2_audit_playbook.md](references/soc2_audit_playbook.md) — SOC 2 Type II Audit Playbook
+- [references/trust_service_criteria.md](references/trust_service_criteria.md) — SOC 2 Trust Service Criteria Reference
+- [references/type1_vs_type2.md](references/type1_vs_type2.md) — SOC 2 Type I vs Type II Comparison

@@ -69,3 +69,11 @@ See [references/companion_tooling.md](references/companion_tooling.md). Tools: c
 
 **Version:** 1.0.0
 **Derived:** Matt Pocock (MIT) + this repo's wrapper
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/companion_tooling.md](references/companion_tooling.md) — Companion Tooling
+- [references/compression_principles.md](references/compression_principles.md) — Compression Principles for LLM Output
+- [references/when_caveman_backfires.md](references/when_caveman_backfires.md) — When Caveman Backfires

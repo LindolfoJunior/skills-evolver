@@ -234,3 +234,12 @@ python scripts/isms_audit_scheduler.py --controls controls.csv --format markdown
 | Finding closure rate | >90% within SLA | Closed on time vs. total |
 | Major nonconformities | 0 at certification | Count per certification cycle |
 | Audit effectiveness | Incidents prevented | Security improvements implemented |
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/cloud-security-audit.md](references/cloud-security-audit.md) — Cloud Security Audit Guide
+- [references/iso27001_audit_playbook.md](references/iso27001_audit_playbook.md) — ISO/IEC 27001:2022 Internal Audit Playbook
+- [references/iso27001-audit-methodology.md](references/iso27001-audit-methodology.md) — ISO 27001 ISMS Audit Methodology
+- [references/security-control-testing.md](references/security-control-testing.md) — Security Control Testing Guide

@@ -357,3 +357,13 @@ Always confirm conversion tracking is in place before recommending creative or t
 | Audience Targeting Brief | Primary audiences, lookalike seeds, retargeting segments, and exclusion lists per platform |
 | Pre-Launch Checklist | Platform-specific tracking verification, landing page audit, and UTM parameter setup |
 | Weekly Optimization Report Template | Metrics dashboard structure with CPA/ROAS targets, fatigue signals, and decision triggers |
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/ad-copy-templates.md](references/ad-copy-templates.md) — Ad Copy Templates Reference
+- [references/audience-targeting.md](references/audience-targeting.md) — Audience Targeting Reference
+- [references/copy-frameworks.md](references/copy-frameworks.md) — Ad Copy Frameworks
+- [references/platform-setup-checklists.md](references/platform-setup-checklists.md) — Platform Setup Checklists
+- [references/scoring-system.md](references/scoring-system.md) — Ad Account Scoring System

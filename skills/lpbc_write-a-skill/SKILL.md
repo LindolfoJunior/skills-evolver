@@ -141,3 +141,12 @@ See [references/companion_tooling.md](references/companion_tooling.md) for the t
 
 **Version:** 1.0.0
 **Derived:** Matt Pocock (MIT) + this repo's wrapper
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/companion_tooling.md](references/companion_tooling.md) — Companion Tooling
+- [references/description_design_patterns.md](references/description_design_patterns.md) — Description Design Patterns for Skills
+- [references/progressive_disclosure_principles.md](references/progressive_disclosure_principles.md) — Progressive Disclosure for Skill Files
+- [references/quality_gates_for_skills.md](references/quality_gates_for_skills.md) — Quality Gates for Skill Libraries

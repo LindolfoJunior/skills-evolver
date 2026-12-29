@@ -85,3 +85,12 @@ python3 scripts/license_checker.py . --policy strict --format json
 4. **False positives**: whitelist with documentation; contact maintainers for license ambiguity.
 
 See [README.md](README.md) for detailed usage and `references/` for the vulnerability/license knowledge bases.
+
+## More in this skill
+
+Load these only when the task needs them.
+
+- [references/dependency_management_best_practices.md](references/dependency_management_best_practices.md) — Dependency Management Best Practices
+- [references/evidence-based-audit.md](references/evidence-based-audit.md) — Evidence-based dependency audit
+- [references/license_compatibility_matrix.md](references/license_compatibility_matrix.md) — License Compatibility Matrix
+- [references/vulnerability_assessment_guide.md](references/vulnerability_assessment_guide.md) — Vulnerability Assessment Guide
