@@ -19,9 +19,14 @@ $ErrorActionPreference = 'Stop'
 # Keep in step with $slashRx in check-tool-coupling.ps1.
 $checker = Join-Path $PSScriptRoot 'check-tool-coupling.ps1'
 $src = [IO.File]::ReadAllText($checker)
-$rootsM = [regex]::Match($src, "(?s)\`$posixRoot = '(.*?)'\s*\+\s*`r?`n\s*'(.*?)'")
-if (-not $rootsM.Success) { throw "Nao achei \$posixRoot em $checker" }
-$posixRoot = $rootsM.Groups[1].Value + $rootsM.Groups[2].Value
+# The list is a concatenation that grows a part at a time, so read every
+# quoted literal of the assignment and join them. An earlier version of this
+# test hard-coded two parts and silently dropped the third.
+$assign = [regex]::Match($src, "(?s)\`$posixRoot = (.*?)\r?\n\`$slashRx")
+if (-not $assign.Success) { throw "Nao achei a atribuicao de \$posixRoot em $checker" }
+$parts = [regex]::Matches($assign.Groups[1].Value, "'([^']*)'") | ForEach-Object { $_.Groups[1].Value }
+if (-not $parts) { throw "Nao achei literais em \$posixRoot" }
+$posixRoot = -join $parts
 $rxM = [regex]::Match($src, '(?m)^\$slashRx = "(.*)"$')
 if (-not $rxM.Success) { throw "Nao achei \$slashRx em $checker" }
 $slashRx = $rxM.Groups[1].Value -replace '\$posixRoot', $posixRoot
@@ -51,6 +56,14 @@ $cases = @(
     @{ text = 'rode em C:/Users/lindo/skills';                      expect = $false }
     @{ text = 'monte o volume em /mnt/data';                        expect = $false }
     @{ text = 'leia /proc/mounts';                                  expect = $false }
+
+    # kubernetes probe endpoints -- never a command
+    @{ text = 'a concrete observable ("HTTP 200 from `/healthz`")';   expect = $false }
+    @{ text = 'probe `/readyz` and `/livez`';                         expect = $false }
+
+    # a path built from a template variable continues after the brace
+    @{ text = '`{default_output_dir}/doc-{slug}.html`';              expect = $false }
+    @{ text = 'writes {out}/deck-{slug}.html';                       expect = $false }
 
     # HTML closing tags -- markup, not commands
     @{ text = '<div class="card">texto</div>';                      expect = $false }

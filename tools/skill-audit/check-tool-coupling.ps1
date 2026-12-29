@@ -47,15 +47,19 @@ $skillsRoot = Join-Path $HubRoot 'skills'
 # and `/wiki-log` are commands a client has to register; `/tmp/slides.json` is a
 # path and `</div>` is markup, and neither says anything about portability.
 #
-# Three guards, each earned from a wrong reading of the hub's own text:
+# Four guards, each earned from a wrong reading of the hub's own text:
 #   * the lookbehind rejects `<`, so `</div>` and `</script>` are markup;
+#   * it also rejects `}`, so `{default_output_dir}/doc-{slug}.html` is a path;
 #   * the trailing lookahead rejects `/`, so a path that continues is a path;
-#   * the name list rejects a bare filesystem root such as `/tmp`.
+#   * the name list rejects a bare filesystem root such as `/tmp`, and the
+#     kubernetes probe endpoints, which read exactly like a command and never
+#     are one ("HTTP 200 from `/healthz`").
 # The lookbehind deliberately allows a backtick and a table pipe: the first
 # version required whitespace and so missed every `` `/cs:decide` `` in the hub.
 $posixRoot = 'tmp|dev|usr|etc|var|opt|home|root|bin|sbin|lib|lib64|mnt|media|' +
-             'proc|sys|srv|run|workspace|output|path|mingw64|ucrt64|c|d'
-$slashRx = "(?<![\w~./<-])/(?!(?:$posixRoot)(?![\w:-]))[a-z][a-z0-9-]+(?::[a-z0-9-]+)?(?![\w/.:-])"
+             'proc|sys|srv|run|workspace|output|path|mingw64|ucrt64|c|d|' +
+             'healthz|livez|readyz'
+$slashRx = "(?<![\w~./<}-])/(?!(?:$posixRoot)(?![\w:-]))[a-z][a-z0-9-]+(?::[a-z0-9-]+)?(?![\w/.:-])"
 
 # A marker and what it ties the skill to. Keep the list honest: a pattern that
 # fires on ordinary prose is worse than no pattern at all.
