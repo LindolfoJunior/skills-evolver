@@ -124,7 +124,7 @@ python ../lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team.json
 
 - Agent: [`cs-vpe-advisor`](../../agents/cs-vpe-advisor.md)
 - Skill: [`lpbc_vpe-advisor`](../lpbc_vpe-advisor/SKILL.md)
-- Adjacent: `../../../../engineering/slo-architect/`, `../../../../engineering/feature-flags-architect/`, `../../../../engineering/chaos-engineering/`
+- Adjacent: `../lpbc_slo-architect/`, `../lpbc_feature-flags-architect/`, `../lpbc_chaos-engineering/`
 
 ---
 

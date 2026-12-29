@@ -451,7 +451,7 @@ What is the risk level?
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS integration |
-| [capa-officer](../capa-officer/) | Risk-based CAPA |
-| [regulatory-affairs-head](../regulatory-affairs-head/) | Regulatory submissions |
-| [quality-documentation-manager](../quality-documentation-manager/) | Risk file management |
+| [quality-manager-qms-iso13485](../lpbc_quality-manager-qms-iso13485/) | QMS integration |
+| [capa-officer](../lpbc_capa-officer/) | Risk-based CAPA |
+| [regulatory-affairs-head](../lpbc_regulatory-affairs-head/) | Regulatory submissions |
+| [quality-documentation-manager](../lpbc_quality-documentation-manager/) | Risk file management |

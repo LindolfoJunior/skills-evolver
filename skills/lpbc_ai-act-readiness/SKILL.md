@@ -143,8 +143,8 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 ## Related
 
 - Agent: [`cs-ai-act-compliance`](../../agents/cs-ai-act-compliance.md)
-- Skill: [`lpbc_eu-ai-act-specialist`](../../../ra-qm-team/skills/eu-ai-act-specialist/SKILL.md)
-- Adjacent: `../../skills/lpbc_compliance-os/`, `../aims-audit/`, `../compliance-readiness/`, `../../../ra-qm-team/skills/gdpr-dsgvo-expert/`
+- Skill: [`lpbc_eu-ai-act-specialist`](../lpbc_eu-ai-act-specialist/SKILL.md)
+- Adjacent: `../../skills/lpbc_compliance-os/`, `../lpbc_aims-audit/`, `../lpbc_compliance-readiness/`, `../lpbc_gdpr-dsgvo-expert/`
 
 ---
 

@@ -461,9 +461,9 @@ Trusted by 500,000+ professionals.
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [content-creator](../content-creator/) | App description copywriting |
-| [marketing-demand-acquisition](../marketing-demand-acquisition/) | Launch promotion campaigns |
-| [marketing-strategy-pmm](../marketing-strategy-pmm/) | Go-to-market planning |
+| [content-creator](../lpbc_content-creator/) | App description copywriting |
+| [marketing-demand-acquisition](../lpbc_marketing-demand-acquisition/) | Launch promotion campaigns |
+| [marketing-strategy-pmm](../lpbc_marketing-strategy-pmm/) | Go-to-market planning |
 
 ## Proactive Triggers
 

@@ -93,8 +93,8 @@ See `references/integration-playbook.md` for the 100-day integration plan.
 
 This skill frames the deal; two sibling skills verify it. Hand off — don't duplicate:
 
-1. **Legal terms** → `lpbc_general-counsel-advisor`: run the LOI/term sheet through `../general-counsel-advisor/scripts/term_sheet_analyzer.py` (12-dimension 0-100 score) and the definitive docs through `../general-counsel-advisor/scripts/contract_risk_scanner.py` (12 founder-killer patterns: earnout traps, uncapped indemnity, vague IP, etc.). Any 🔴 finding goes to outside counsel before signing.
-2. **Data diligence** → `lpbc_chief-data-officer-advisor`: run `../chief-data-officer-advisor/scripts/ai_training_data_audit.py` (training-data rights, GDPR Art. 6 basis) and `../chief-data-officer-advisor/scripts/data_asset_valuator.py` (data-asset value, M&A multiplier with carve-out penalties) on the target's data estate. Undocumented consent provenance is a price-reduction or walk-away item.
+1. **Legal terms** → `lpbc_general-counsel-advisor`: run the LOI/term sheet through `../lpbc_general-counsel-advisor/scripts/term_sheet_analyzer.py` (12-dimension 0-100 score) and the definitive docs through `../lpbc_general-counsel-advisor/scripts/contract_risk_scanner.py` (12 founder-killer patterns: earnout traps, uncapped indemnity, vague IP, etc.). Any 🔴 finding goes to outside counsel before signing.
+2. **Data diligence** → `lpbc_chief-data-officer-advisor`: run `../lpbc_chief-data-officer-advisor/scripts/ai_training_data_audit.py` (training-data rights, GDPR Art. 6 basis) and `../lpbc_chief-data-officer-advisor/scripts/data_asset_valuator.py` (data-asset value, M&A multiplier with carve-out penalties) on the target's data estate. Undocumented consent provenance is a price-reduction or walk-away item.
 3. **Valuation math** → `lpbc_cfo-advisor` tools for the quantitative model; this playbook stays qualitative.
 
 Loop the findings back into the negotiation-points table above before the next counter.

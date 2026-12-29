@@ -150,9 +150,9 @@ python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py iso13485_scope
 ## Related
 
 - Agent: [`cs-cqm-iso13485`](../../agents/cs-cqm-iso13485.md)
-- Skill: [`lpbc_qms-audit-expert`](../../../ra-qm-team/skills/qms-audit-expert/SKILL.md)
-- Playbook: [iso13485_audit_playbook.md](../../../ra-qm-team/skills/qms-audit-expert/references/iso13485_audit_playbook.md)
-- Adjacent: `../fda-qsr-audit-prep/`, `../aims-audit/`, `../compliance-readiness/`
+- Skill: [`lpbc_qms-audit-expert`](../lpbc_qms-audit-expert/SKILL.md)
+- Playbook: [iso13485_audit_playbook.md](../lpbc_qms-audit-expert/references/iso13485_audit_playbook.md)
+- Adjacent: `../lpbc_fda-qsr-audit-prep/`, `../lpbc_aims-audit/`, `../lpbc_compliance-readiness/`
 
 ---
 

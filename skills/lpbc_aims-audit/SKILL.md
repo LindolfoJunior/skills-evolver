@@ -126,8 +126,8 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 ## Related
 
 - Agent: [`cs-aims-iso42001`](../../agents/cs-aims-iso42001.md)
-- Skill: [`lpbc_iso42001-specialist`](../../../ra-qm-team/skills/iso42001-specialist/SKILL.md)
-- Adjacent: `../../skills/lpbc_compliance-os/`, `../ai-act-readiness/`, `../compliance-readiness/`
+- Skill: [`lpbc_iso42001-specialist`](../lpbc_iso42001-specialist/SKILL.md)
+- Adjacent: `../../skills/lpbc_compliance-os/`, `../lpbc_ai-act-readiness/`, `../lpbc_compliance-readiness/`
 
 ---
 

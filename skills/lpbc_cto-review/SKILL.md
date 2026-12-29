@@ -112,7 +112,7 @@ python ../lpbc_cto-advisor/scripts/team_scaling_calculator.py
 
 - Agent: [`cs-cto-advisor`](../../../../agents/c-level/cs-cto-advisor.md)
 - Skill: [`lpbc_cto-advisor`](../lpbc_cto-advisor/SKILL.md)
-- SLO: `../../../../engineering/slo-architect/`
+- SLO: `../lpbc_slo-architect/`
 
 ---
 

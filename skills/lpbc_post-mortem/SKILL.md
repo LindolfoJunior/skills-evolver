@@ -110,7 +110,7 @@ The dissent column from `/cs:boardroom` is the single most useful piece of organ
 
 - Skill: [`lpbc_decision-logger`](../lpbc_decision-logger/SKILL.md)
 - Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
-- Sibling: [`/em:postmortem`](../../../executive-mentor/skills/postmortem/SKILL.md) — adversarial single-decision post-mortem
+- Sibling: [`/em:postmortem`](../lpbc_postmortem/SKILL.md) — adversarial single-decision post-mortem
 
 ---
 

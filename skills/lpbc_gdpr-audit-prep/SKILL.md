@@ -158,9 +158,9 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 ## Related
 
 - Agent: [`cs-dpo-gdpr`](../../agents/cs-dpo-gdpr.md)
-- Skill: [`lpbc_gdpr-dsgvo-expert`](../../../ra-qm-team/skills/gdpr-dsgvo-expert/SKILL.md)
-- Playbook: [gdpr_audit_playbook.md](../../../ra-qm-team/skills/gdpr-dsgvo-expert/references/gdpr_audit_playbook.md)
-- Adjacent: `../iso27001-audit-prep/`, `../ai-act-readiness/`, `../soc2-audit-prep/`, `../compliance-readiness/`
+- Skill: [`lpbc_gdpr-dsgvo-expert`](../lpbc_gdpr-dsgvo-expert/SKILL.md)
+- Playbook: [gdpr_audit_playbook.md](../lpbc_gdpr-dsgvo-expert/references/gdpr_audit_playbook.md)
+- Adjacent: `../lpbc_iso27001-audit-prep/`, `../lpbc_ai-act-readiness/`, `../lpbc_soc2-audit-prep/`, `../lpbc_compliance-readiness/`
 
 ---
 

@@ -486,7 +486,7 @@ immediately    Yes─┴─No
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS process management |
-| [capa-officer](../capa-officer/) | CAPA system oversight |
-| [qms-audit-expert](../qms-audit-expert/) | Internal audit program |
-| [quality-documentation-manager](../quality-documentation-manager/) | Document control oversight |
+| [quality-manager-qms-iso13485](../lpbc_quality-manager-qms-iso13485/) | QMS process management |
+| [capa-officer](../lpbc_capa-officer/) | CAPA system oversight |
+| [qms-audit-expert](../lpbc_qms-audit-expert/) | Internal audit program |
+| [quality-documentation-manager](../lpbc_quality-documentation-manager/) | Document control oversight |

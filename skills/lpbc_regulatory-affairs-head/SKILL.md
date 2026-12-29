@@ -477,7 +477,7 @@ Submission Status Report — 2024-11-01
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [mdr-745-specialist](../mdr-745-specialist/) | Detailed EU MDR technical requirements |
-| [fda-consultant-specialist](../fda-consultant-specialist/) | FDA submission deep expertise |
-| [quality-manager-qms-iso13485](../quality-manager-qms-iso13485/) | QMS for regulatory compliance |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 risk management |
+| [mdr-745-specialist](../lpbc_mdr-745-specialist/) | Detailed EU MDR technical requirements |
+| [fda-consultant-specialist](../lpbc_fda-consultant-specialist/) | FDA submission deep expertise |
+| [quality-manager-qms-iso13485](../lpbc_quality-manager-qms-iso13485/) | QMS for regulatory compliance |
+| [risk-management-specialist](../lpbc_risk-management-specialist/) | ISO 14971 risk management |

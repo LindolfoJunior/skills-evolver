@@ -434,8 +434,8 @@ Nonconforming Product Identified
 
 | Skill | Integration Point |
 |-------|-------------------|
-| [quality-manager-qmr](../quality-manager-qmr/) | Management review, quality policy |
-| [capa-officer](../capa-officer/) | CAPA system management |
-| [qms-audit-expert](../qms-audit-expert/) | Advanced audit techniques |
-| [quality-documentation-manager](../quality-documentation-manager/) | DHF, DMR, DHR management |
-| [risk-management-specialist](../risk-management-specialist/) | ISO 14971 integration |
+| [quality-manager-qmr](../lpbc_quality-manager-qmr/) | Management review, quality policy |
+| [capa-officer](../lpbc_capa-officer/) | CAPA system management |
+| [qms-audit-expert](../lpbc_qms-audit-expert/) | Advanced audit techniques |
+| [quality-documentation-manager](../lpbc_quality-documentation-manager/) | DHF, DMR, DHR management |
+| [risk-management-specialist](../lpbc_risk-management-specialist/) | ISO 14971 integration |

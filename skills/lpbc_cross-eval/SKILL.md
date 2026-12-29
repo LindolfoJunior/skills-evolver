@@ -109,7 +109,7 @@ This is weaker than true multi-model. Treat the result as suggestive, not conclu
 
 ## Related
 
-- Skills: [`lpbc_board-meeting`](../lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../../../executive-mentor/)
+- Skills: [`lpbc_board-meeting`](../lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../lpbc_executive-mentor/)
 - Inspiration: gstack's `/codex` cross-review pattern (adapted to business memos)
 
 ---

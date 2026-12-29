@@ -145,9 +145,9 @@ python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py soc2_scope.jso
 ## Related
 
 - Agent: [`cs-soc2-auditor`](../../agents/cs-soc2-auditor.md)
-- Skill: [`lpbc_soc2-compliance`](../../../ra-qm-team/skills/soc2-compliance/SKILL.md)
-- Playbook: [soc2_audit_playbook.md](../../../ra-qm-team/skills/soc2-compliance/references/soc2_audit_playbook.md)
-- Adjacent: `../iso27001-audit-prep/`, `../gdpr-audit-prep/`, `../compliance-readiness/`
+- Skill: [`lpbc_soc2-compliance`](../lpbc_soc2-compliance/SKILL.md)
+- Playbook: [soc2_audit_playbook.md](../lpbc_soc2-compliance/references/soc2_audit_playbook.md)
+- Adjacent: `../lpbc_iso27001-audit-prep/`, `../lpbc_gdpr-audit-prep/`, `../lpbc_compliance-readiness/`
 
 ---
 

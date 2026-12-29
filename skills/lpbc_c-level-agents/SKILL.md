@@ -112,7 +112,7 @@ User question
 - [persona-voices.md](../../references/persona-voices.md)
 - [llm-wiki-bridge.md](../../references/llm-wiki-bridge.md)
 - [Parent c-level CLAUDE.md](../../../CLAUDE.md)
-- [Existing executive-mentor sibling](../../../executive-mentor/)
+- [Existing executive-mentor sibling](../lpbc_executive-mentor/)
 
 ---
 

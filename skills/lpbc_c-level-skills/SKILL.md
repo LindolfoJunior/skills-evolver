@@ -40,10 +40,10 @@ Plus this index (1). 37 stdlib-only Python tools and 68 reference docs across th
 
 ## Routing Quick Reference
 
-Full matrix in `../lpbc_chief-of-staff/SKILL.md` and `../chief-of-staff/references/routing-matrix.md`. Primary roles: CFO (capital/burn), CRO (pipeline/sales), CMO (positioning), CPO (roadmap/PMF), CTO (architecture), COO (ops/OKRs), CHRO (people), CISO (security), GC (contracts/term sheets), CDO (data strategy/training-data rights), CAIO (AI strategy/evals), CCO (retention/GRR), VPE (delivery/DORA), CEO (direction). Multi-domain or irreversible → board meeting.
+Full matrix in `../lpbc_chief-of-staff/SKILL.md` and `../lpbc_chief-of-staff/references/routing-matrix.md`. Primary roles: CFO (capital/burn), CRO (pipeline/sales), CMO (positioning), CPO (roadmap/PMF), CTO (architecture), COO (ops/OKRs), CHRO (people), CISO (security), GC (contracts/term sheets), CDO (data strategy/training-data rights), CAIO (AI strategy/evals), CCO (retention/GRR), VPE (delivery/DORA), CEO (direction). Multi-domain or irreversible → board meeting.
 
 ## Related Layers
 
-- `../../c-level-agents/` — 13 cs-* persona agents + 21 `/cs:*` slash commands on top of these skills
-- `../../executive-mentor/` — adversarial `/em:*` critic commands
+- `../lpbc_c-level-agents/` — 13 cs-* persona agents + 21 `/cs:*` slash commands on top of these skills
+- `../lpbc_executive-mentor/` — adversarial `/em:*` critic commands
 - `../../CLAUDE.md` — full architecture diagram and integration guide
