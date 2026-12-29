@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 14 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 15 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -60,6 +60,13 @@ Sempre gravar a saída de um script no `/output` do container (o diretório de
 `--output`) quando ele produzir mais de alguns KB, porque o workspace é montado
 read-only e o relatório do worker corta stdout em ~100 mil caracteres, truncando
 o JSON no meio sem acusar erro.
+### L-016 🔴 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre rodar `tools/skill-audit/check-tool-coupling.ps1` antes de promover uma
+skill ou trazer melhoria do upstream, e declarar todo conteúdo específico de
+ferramenta (cliente no frontmatter **e** bloco por ferramenta ou cliente
+nomeado na linha), porque o hub é carregado por Claude Code, Codex, Kimi, Qwen
+e Gemini pela mesma pasta e a instrução de um cliente falha em silêncio nos
+outros — o agente a segue e reporta sucesso.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]

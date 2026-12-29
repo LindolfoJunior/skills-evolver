@@ -821,3 +821,80 @@ ainda tinham a linha do protocolo não commitada; foi commitada à parte em
 `7c8cec9` antes da conversão, para o diff da conversão sair simétrico. Os
 outros 10 já a tinham commitada — a contagem anterior confundia linha de
 contexto do diff com linha adicionada.
+
+## Grupo A do diff do upstream aplicado (2026-12-29)
+
+Das 44 skills em que o upstream está mais completo, **35 diferiam só por uma
+seção** `## More in this skill`: um índice das próprias `references/` com a
+instrução "Load these only when the task needs them". Aplicado em `d182bd9`,
+com a linha do protocolo pendente de 26 delas commitada antes, à parte, em
+`0787d20`.
+
+Decisão de implementação que importa: o índice foi **gerado a partir das
+`references/` do próprio hub**, não copiado do upstream, porque
+`lpbc_dependency-auditor` carrega `evidence-based-audit.md` que a lista do
+upstream omite — copiar literal teria sub-listado a própria skill. Cada entrada
+é titulada pelo H1 do arquivo de referência. São 113 links, todos internos à
+pasta da skill (sem `../`), então o prefixo `lpbc_` não os quebra.
+
+As 44 se separam em cinco grupos, com decisões diferentes; o levantamento
+completo está em `Rascunhos/diff-upstream-44.md` da sessão. Resumo: **A** (35,
+aplicado), **B** `pm-skills`/`product-skills` (maquinário real faltando, ~40 KB
+cada, mas colide com a conversão em orquestrador — merge manual), **C**
+`seo-audit` (o hub está na frente: reescrita pt-BR com 10 references contra 4 —
+não mexer), **D** `pulse`/`litreview`/`senior-ml-engineer` (melhoria real; o
+último troca uma tabela de preços hardcoded hoje errada), **E**
+`browserstack`/`testrail`/`pw`/`helm-chart-builder` (descrevem o empacotamento
+de plugin do upstream, que não existe no hub).
+
+## PENDÊNCIA ABERTA — acoplamento a ferramenta específica
+
+Levantada pelo usuário em 2026-12-29 e **não analisada em nenhuma etapa
+anterior**. O hub é instalado em Claude Code, Codex, Kimi, Qwen e Gemini por
+junctions para a mesma pasta, então toda skill é carregada por todo cliente.
+Uma skill que assume um cliente em silêncio — um `/comando`, um nome de
+ferramenta MCP, um caminho `CLAUDE.md` — falha **sem avisar** nos outros: o
+agente segue uma instrução que não pode funcionar e reporta sucesso.
+
+Medição de 2026-12-29, por `tools/skill-audit/check-tool-coupling.ps1`, sobre
+as 483 skills de topo — 179 têm alguma marca de ferramenta:
+
+| Status | Skills | O que é |
+|---|---|---|
+| `CONFLITO` | **11** | declara vários clientes no frontmatter, mas o corpo instrui um só, sem bloco |
+| `implicito` | **157** | não declara cliente e não isola a parte específica |
+| `parcial` | 9 | tem bloco por ferramenta, mas nem toda marca está dentro dele |
+| `declarado` | 2 | toda marca está numa linha que nomeia o cliente |
+
+Outros números: **444 das 483 não declaram cliente nenhum**; só **4**
+documentam comando por ferramenta (`### Claude Code` / `### Codex CLI`); 4
+citam ferramenta MCP pelo nome (`mcp__*`); 4 citam `browserstack_*`/
+`testrail_*`; 76 citam `CLAUDE.md` ou `.claude/`; 11 citam `AGENTS.md` ou
+`.codex/`.
+
+Os 11 `CONFLITO` são a fila de ataque, piores primeiro: `llm-wiki` (10),
+`md-slides` (4), `clinical-research`, `design-system`, `market-research`,
+`marketing-skills`, `product-research`, `research-finance` (2 cada),
+`karpathy-coder`, `markdown-html-orchestrator`, `md-document` (1 cada).
+
+**É lint, não veredito.** Classe de falso positivo conhecida: skill cujo
+*assunto* é configuração por cliente (`llm-wiki` gera templates de `CLAUDE.md`
+e `AGENTS.md`; `skill-installer` instala em cada cliente) aparece como acoplada
+sendo justamente o caso portável. Rodar com `-Detail` e ler as linhas antes de
+mexer.
+
+### Critério de validação, válido a partir de agora
+
+Toda skill promovida e toda melhoria trazida do upstream passa por
+`check-tool-coupling.ps1` antes de entrar. Conteúdo específico de ferramenta
+não é proibido — é obrigatório **declarar**: nomear os clientes no frontmatter
+(`agents:`/`compatible_tools:`) **e** isolar a parte específica num bloco por
+ferramenta (`### Claude Code`, `### Codex CLI`) ou nomear o cliente na própria
+linha. Exit 1 do script barra a entrada.
+
+Isso se aplica retroativamente ao Grupo D ainda não aplicado: o texto novo de
+`senior-ml-engineer` cita
+`engineering-team/skills/senior-prompt-engineer/scripts/prompt_optimizer.py`,
+caminho do upstream que entraria quebrado, e os avisos de `browserstack`/
+`testrail` apontam para `integrations/*-mcp` e o `CLAUDE.md` do plugin, que não
+existem aqui.
