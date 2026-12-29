@@ -20,6 +20,8 @@ agents:
 
 # Engineering Advanced Skills (POWERFUL Tier)
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 37 advanced engineering skills for complex architecture, automation, reliability, and platform operations.
 
 ## Quick Start

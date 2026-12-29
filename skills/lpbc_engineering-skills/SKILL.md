@@ -20,6 +20,8 @@ agents:
 
 # Engineering Team Skills
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 32 production-ready engineering skills organized into core engineering, security, AI/ML/Data, and specialized tools.
 
 ## Quick Start
