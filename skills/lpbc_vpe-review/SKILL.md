@@ -122,7 +122,7 @@ python ../lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team.json
 
 ## Related
 
-- Agent: [`cs-vpe-advisor`](../../agents/cs-vpe-advisor.md)
+- Agent: `cs-vpe-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_vpe-advisor`](../lpbc_vpe-advisor/SKILL.md)
 - Adjacent: `../lpbc_slo-architect/`, `../lpbc_feature-flags-architect/`, `../lpbc_chaos-engineering/`
 

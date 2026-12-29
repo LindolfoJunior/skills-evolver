@@ -96,7 +96,7 @@ Founders have authority. Without an explicit lock + log, every wobble produces a
 ## Related
 
 - Skill: [`lpbc_decision-logger`](../lpbc_decision-logger/SKILL.md)
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md) — enforces freezes in routing
+- Agent: `cs-chief-of-staff` — enforces freezes in routing (persona wrapper not promoted to the hub; see [`lpbc_chief-of-staff`](../lpbc_chief-of-staff/SKILL.md))
 
 ---
 

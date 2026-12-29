@@ -149,7 +149,7 @@ python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py iso13485_scope
 
 ## Related
 
-- Agent: [`cs-cqm-iso13485`](../../agents/cs-cqm-iso13485.md)
+- Agent: `cs-cqm-iso13485` — persona wrapper not promoted to the hub; see [`lpbc_quality-manager-qms-iso13485`](../lpbc_quality-manager-qms-iso13485/SKILL.md)
 - Skill: [`lpbc_qms-audit-expert`](../lpbc_qms-audit-expert/SKILL.md)
 - Playbook: [iso13485_audit_playbook.md](../lpbc_qms-audit-expert/references/iso13485_audit_playbook.md)
 - Adjacent: `../lpbc_fda-qsr-audit-prep/`, `../lpbc_aims-audit/`, `../lpbc_compliance-readiness/`

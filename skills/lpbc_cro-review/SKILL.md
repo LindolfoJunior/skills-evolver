@@ -103,9 +103,9 @@ python ../lpbc_cro-advisor/scripts/churn_analyzer.py
 
 ## Related
 
-- Agent: [`cs-cro-advisor`](../../agents/cs-cro-advisor.md)
+- Agent: `cs-cro-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_cro-advisor`](../lpbc_cro-advisor/SKILL.md)
-- Execution: `../../../../business-growth/`
+- Execution: [`lpbc_business-growth-skills`](../lpbc_business-growth-skills/SKILL.md)
 
 ---
 

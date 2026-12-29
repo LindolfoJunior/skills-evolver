@@ -94,9 +94,9 @@ One-sentence statement: <here>
 
 ## Related
 
-- Agent: [`cs-cmo-advisor`](../../agents/cs-cmo-advisor.md)
+- Agent: `cs-cmo-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_cmo-advisor`](../lpbc_cmo-advisor/SKILL.md)
-- Execution domain: `../../../../marketing-skill/`
+- Execution domain: [`lpbc_marketing-skills`](../lpbc_marketing-skills/SKILL.md)
 
 ---
 

@@ -128,7 +128,7 @@ If advisors see each other's positions before forming their own, they anchor. Ph
 
 ## Related
 
-- Agent: [`cs-chief-of-staff`](../../agents/cs-chief-of-staff.md)
+- Agent: `cs-chief-of-staff` — persona wrapper not promoted to the hub; see [`lpbc_chief-of-staff`](../lpbc_chief-of-staff/SKILL.md)
 - Skills: [`lpbc_board-meeting`](../lpbc_board-meeting/SKILL.md), [`lpbc_executive-mentor`](../lpbc_executive-mentor/)
 
 ---

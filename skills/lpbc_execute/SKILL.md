@@ -94,7 +94,7 @@ Saved to `~/.claude/execution/YYYY-MM-DD-<slug>.md`:
 ## Related
 
 - Skills: [`lpbc_coo-advisor`](../lpbc_coo-advisor/SKILL.md), [`lpbc_strategic-alignment`](../lpbc_strategic-alignment/SKILL.md), [`lpbc_change-management`](../lpbc_change-management/SKILL.md)
-- Agent: [`cs-coo-advisor`](../../agents/cs-coo-advisor.md)
+- Agent: `cs-coo-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 
 ---
 

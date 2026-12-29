@@ -99,7 +99,7 @@ The numerate skeptic stress-tests anything that touches money. Six questions bef
 
 ## Related
 
-- Agent: [`cs-cfo-advisor`](../../agents/cs-cfo-advisor.md)
+- Agent: `cs-cfo-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_cfo-advisor`](../lpbc_cfo-advisor/SKILL.md)
 
 ---

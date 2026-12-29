@@ -119,7 +119,7 @@ python ../lpbc_chief-data-officer-advisor/scripts/data_asset_valuator.py corpus.
 
 ## Related
 
-- Agent: [`cs-cdo-advisor`](../../agents/cs-cdo-advisor.md)
+- Agent: `cs-cdo-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_chief-data-officer-advisor`](../lpbc_chief-data-officer-advisor/SKILL.md)
 - Adjacent: `../lpbc_general-counsel-advisor/` (contractual constraints), `../lpbc_cto-advisor/` (architecture capacity)
 

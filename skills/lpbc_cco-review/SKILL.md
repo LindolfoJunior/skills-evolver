@@ -123,9 +123,9 @@ python ../lpbc_chief-customer-officer-advisor/scripts/cs_coverage_calculator.py 
 
 ## Related
 
-- Agent: [`cs-cco-advisor`](../../agents/cs-cco-advisor.md)
+- Agent: `cs-cco-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_chief-customer-officer-advisor`](../lpbc_chief-customer-officer-advisor/SKILL.md)
-- Adjacent: `../../../../business-growth/` (tactical CS execution)
+- Adjacent: [`lpbc_business-growth-skills`](../lpbc_business-growth-skills/SKILL.md) (tactical CS execution)
 
 ---
 

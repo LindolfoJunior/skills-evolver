@@ -125,7 +125,7 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 
 ## Related
 
-- Agent: [`cs-aims-iso42001`](../../agents/cs-aims-iso42001.md)
+- Agent: `cs-aims-iso42001` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_iso42001-specialist`](../lpbc_iso42001-specialist/SKILL.md)
 - Adjacent: `../../skills/lpbc_compliance-os/`, `../lpbc_ai-act-readiness/`, `../lpbc_compliance-readiness/`
 

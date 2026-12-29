@@ -149,7 +149,7 @@ python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py fda_qsr_scope.
 
 ## Related
 
-- Agent: [`cs-fda-qsr-auditor`](../../agents/cs-fda-qsr-auditor.md)
+- Agent: `cs-fda-qsr-auditor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_fda-consultant-specialist`](../lpbc_fda-consultant-specialist/SKILL.md)
 - Adjacent: `../lpbc_iso13485-audit-prep/`, `../lpbc_compliance-readiness/`
 

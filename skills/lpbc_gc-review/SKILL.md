@@ -125,8 +125,8 @@ The `cs-general-counsel-advisor` agent orchestrates both tools plus 3 references
 ## Related
 
 - Skill: [`lpbc_general-counsel-advisor`](../lpbc_general-counsel-advisor/SKILL.md) — full skill with Python tools + references
-- Agent: [`cs-general-counsel-advisor`](../../agents/cs-general-counsel-advisor.md)
-- Compliance execution: `../../../../ra-qm-team/`
+- Agent: `cs-general-counsel-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
+- Compliance execution: [`lpbc_ra-qm-skills`](../lpbc_ra-qm-skills/SKILL.md)
 - Adjacent: `../lpbc_ma-playbook/`
 
 ---

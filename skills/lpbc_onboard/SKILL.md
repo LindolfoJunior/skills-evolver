@@ -113,7 +113,7 @@ The intake summary captured by the 12 questions:
 
 By default, `~/.claude/company-context.md` is local to the founder's machine. To make it persistent across machines / shareable:
 
-- **Markdown vault (recommended):** see [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
+- **Markdown vault (recommended):** see [`lpbc_llm-wiki`](../lpbc_llm-wiki/SKILL.md)
 - **Encrypted dotfile sync:** age + git
 - **Shared team:** keep in a private repo, symlink from `~/.claude/`
 
@@ -121,7 +121,7 @@ By default, `~/.claude/company-context.md` is local to the founder's machine. To
 
 - Skill: [`lpbc_cs-onboard`](../lpbc_cs-onboard/SKILL.md) — the underlying interview protocol
 - Skill: [`context-engine`](../lpbc_context-engine/SKILL.md) — reads this file
-- Reference: [`../../references/llm-wiki-bridge.md`](../../references/llm-wiki-bridge.md)
+- Reference: [`lpbc_llm-wiki`](../lpbc_llm-wiki/SKILL.md)
 
 ---
 

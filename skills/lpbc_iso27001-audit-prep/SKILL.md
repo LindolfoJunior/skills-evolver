@@ -148,7 +148,7 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 
 ## Related
 
-- Agent: [`cs-ciso-iso27001`](../../agents/cs-ciso-iso27001.md)
+- Agent: `cs-ciso-iso27001` — persona wrapper not promoted to the hub; see [`lpbc_information-security-manager-iso27001`](../lpbc_information-security-manager-iso27001/SKILL.md)
 - Skill: [`lpbc_isms-audit-expert`](../lpbc_isms-audit-expert/SKILL.md)
 - Playbook: [iso27001_audit_playbook.md](../lpbc_isms-audit-expert/references/iso27001_audit_playbook.md)
 - Adjacent: `../lpbc_soc2-audit-prep/`, `../lpbc_aims-audit/`, `../lpbc_gdpr-audit-prep/`, `../lpbc_compliance-readiness/`

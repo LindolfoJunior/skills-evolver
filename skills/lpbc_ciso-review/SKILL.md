@@ -106,9 +106,9 @@ python ../lpbc_ciso-advisor/scripts/compliance_tracker.py
 
 ## Related
 
-- Agent: [`cs-ciso-advisor`](../../agents/cs-ciso-advisor.md)
+- Agent: `cs-ciso-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_ciso-advisor`](../lpbc_ciso-advisor/SKILL.md)
-- Compliance: `../../../../ra-qm-team/`
+- Compliance: [`lpbc_ra-qm-skills`](../lpbc_ra-qm-skills/SKILL.md)
 
 ---
 

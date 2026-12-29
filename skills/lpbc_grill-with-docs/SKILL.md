@@ -136,8 +136,8 @@ The additions below are **not** part of Matt's upstream skill. They operationali
 
 ### Companion
 
-- Agent: `cs-grill-with-docs` (see `../../agents/cs-grill-with-docs.md`)
-- Command: `/cs:grill-with-docs` (see `../../commands/cs-grill-with-docs.md`)
+- Agent: `cs-grill-with-docs` — persona wrapper not promoted to the hub; this skill is its hub equivalent
+- Command: `/cs:grill-with-docs` — slash command of the upstream package, not promoted to the hub; invoke this skill directly
 
 ---
 

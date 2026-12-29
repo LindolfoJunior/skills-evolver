@@ -144,7 +144,7 @@ python ../../skills/lpbc_compliance-os/scripts/audit_simulator.py soc2_scope.jso
 
 ## Related
 
-- Agent: [`cs-soc2-auditor`](../../agents/cs-soc2-auditor.md)
+- Agent: `cs-soc2-auditor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_soc2-compliance`](../lpbc_soc2-compliance/SKILL.md)
 - Playbook: [soc2_audit_playbook.md](../lpbc_soc2-compliance/references/soc2_audit_playbook.md)
 - Adjacent: `../lpbc_iso27001-audit-prep/`, `../lpbc_gdpr-audit-prep/`, `../lpbc_compliance-readiness/`

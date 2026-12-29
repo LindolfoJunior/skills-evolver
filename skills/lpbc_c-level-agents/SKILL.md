@@ -96,7 +96,7 @@ User question
 - **decision-logger** — every `/cs:decide` writes here
 - **chief-of-staff** — routing layer the agent orchestrates
 - **board-meeting** — protocol the `/cs:boardroom` command runs
-- **llm-wiki** — optional persistent memory bridge (see `../../references/llm-wiki-bridge.md`)
+- **llm-wiki** — optional persistent memory bridge (see [`lpbc_llm-wiki`](../lpbc_llm-wiki/SKILL.md))
 - **executive-mentor** — adversarial `/em:*` commands stack cleanly on top
 
 ## Design Principles
@@ -110,8 +110,8 @@ User question
 ## References
 
 - [persona-voices.md](../../references/persona-voices.md)
-- [llm-wiki-bridge.md](../../references/llm-wiki-bridge.md)
-- [Parent c-level CLAUDE.md](../../../CLAUDE.md)
+- [lpbc_llm-wiki](../lpbc_llm-wiki/SKILL.md)
+- [lpbc_c-level-skills](../lpbc_c-level-skills/SKILL.md)
 - [Existing executive-mentor sibling](../lpbc_executive-mentor/)
 
 ---

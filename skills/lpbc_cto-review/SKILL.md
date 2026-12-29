@@ -110,7 +110,7 @@ python ../lpbc_cto-advisor/scripts/team_scaling_calculator.py
 
 ## Related
 
-- Agent: [`cs-cto-advisor`](../../../../agents/c-level/cs-cto-advisor.md)
+- Agent: `cs-cto-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_cto-advisor`](../lpbc_cto-advisor/SKILL.md)
 - SLO: `../lpbc_slo-architect/`
 

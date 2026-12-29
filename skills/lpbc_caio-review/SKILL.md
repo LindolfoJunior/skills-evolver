@@ -133,7 +133,7 @@ python ../lpbc_chief-ai-officer-advisor/scripts/ai_cost_economics.py workload.js
 
 ## Related
 
-- Agent: [`cs-caio-advisor`](../../agents/cs-caio-advisor.md)
+- Agent: `cs-caio-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_chief-ai-officer-advisor`](../lpbc_chief-ai-officer-advisor/SKILL.md)
 - Adjacent: `../lpbc_chief-data-officer-advisor/` (training data rights, data strategy)
 

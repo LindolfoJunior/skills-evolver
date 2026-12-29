@@ -157,7 +157,7 @@ python ../../skills/lpbc_compliance-os/scripts/cross_framework_mapper.py program
 
 ## Related
 
-- Agent: [`cs-dpo-gdpr`](../../agents/cs-dpo-gdpr.md)
+- Agent: `cs-dpo-gdpr` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_gdpr-dsgvo-expert`](../lpbc_gdpr-dsgvo-expert/SKILL.md)
 - Playbook: [gdpr_audit_playbook.md](../lpbc_gdpr-dsgvo-expert/references/gdpr_audit_playbook.md)
 - Adjacent: `../lpbc_iso27001-audit-prep/`, `../lpbc_ai-act-readiness/`, `../lpbc_soc2-audit-prep/`, `../lpbc_compliance-readiness/`
