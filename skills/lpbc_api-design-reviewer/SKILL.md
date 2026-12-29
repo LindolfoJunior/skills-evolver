@@ -5,6 +5,8 @@ description: "Comprehensive REST API design review with automated linting, break
 
 # API Design Reviewer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Engineering / Architecture  
 **Maintainer:** Claude Skills Team  

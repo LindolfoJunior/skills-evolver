@@ -15,6 +15,8 @@ triggers:
 
 # ISMS Audit Expert
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Internal and external ISMS audit management for ISO 27001 compliance verification, security control assessment, and certification support.
 
 ## Table of Contents

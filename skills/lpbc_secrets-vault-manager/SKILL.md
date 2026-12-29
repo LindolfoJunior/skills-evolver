@@ -5,6 +5,8 @@ description: "Use when the user asks to set up secret management infrastructure,
 
 # Secrets Vault Manager
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL
 **Category:** Engineering
 **Domain:** Security / Infrastructure / DevOps

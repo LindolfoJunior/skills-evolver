@@ -5,6 +5,8 @@ description: "Use when the user says 'build me an app', 'create a project from t
 
 # Spec to Repo
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Turn a natural-language project specification into a complete, runnable starter repository. Not a template filler — a spec interpreter that generates real, working code for any stack.
 
 ## When to Use

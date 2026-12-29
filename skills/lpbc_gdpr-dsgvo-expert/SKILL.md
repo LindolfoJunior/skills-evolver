@@ -5,6 +5,8 @@ description: GDPR and German DSGVO compliance automation. Scans codebases for pr
 
 # GDPR/DSGVO Expert
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Tools and guidance for EU General Data Protection Regulation (GDPR) and German Bundesdatenschutzgesetz (BDSG) compliance.
 
 ---

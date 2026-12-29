@@ -5,6 +5,8 @@ description: PreToolUse security-anti-pattern hook for Claude Code. Catches 12 c
 
 # Security Guidance Hook
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **A PreToolUse hook that blocks 12 common security anti-patterns before Claude Code writes them.**
 
 This skill is a **hook**, not a slash command. Once installed, it runs automatically before every `Edit`, `Write`, or `MultiEdit` operation and warns + blocks if it detects a known dangerous pattern.

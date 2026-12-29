@@ -5,6 +5,8 @@ description: "Analyzes competitor products and companies by synthesizing data fr
 
 # Competitive Teardown
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Product Team  
 **Domain:** Competitive Intelligence, Product Strategy, Market Analysis

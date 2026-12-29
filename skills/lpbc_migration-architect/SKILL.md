@@ -5,6 +5,8 @@ description: "Zero-downtime migration planning, compatibility validation, and ro
 
 # Migration Architect
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Engineering - Migration Strategy  
 **Purpose:** Zero-downtime migration planning, compatibility validation, and rollback strategy generation

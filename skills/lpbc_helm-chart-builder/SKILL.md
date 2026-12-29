@@ -11,6 +11,8 @@ metadata:
 
 # Helm Chart Builder
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 > Production-grade Helm charts. Sensible defaults. Secure by design. No cargo-culting.
 
 Opinionated Helm workflow that turns ad-hoc Kubernetes manifests into maintainable, testable, reusable charts. Covers chart structure, values design, template patterns, dependency management, and security hardening.

@@ -5,6 +5,8 @@ description: Atlassian Jira expert for creating and managing projects, planning,
 
 # Atlassian Jira Expert
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Master-level expertise in Jira configuration, project management, JQL, workflows, automation, and reporting. Handles all technical and operational aspects of Jira.
 
 ## Quick Start — Most Common Operations

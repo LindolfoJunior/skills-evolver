@@ -5,6 +5,8 @@ description: "Validate, test, and score the quality of skills within the claude-
 
 # Skill Tester
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier**: POWERFUL · **Category**: Engineering Quality Assurance · **Dependencies**: None (Python stdlib only)
 
 Meta-skill that validates, tests, and scores skills in this repository. Four tools, run from the **repo root** with full paths:

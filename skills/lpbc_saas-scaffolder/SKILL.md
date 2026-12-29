@@ -5,6 +5,8 @@ description: "Generates complete, production-ready SaaS project boilerplate incl
 
 # SaaS Scaffolder
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Product Team  
 **Domain:** Full-Stack Development / Project Bootstrapping

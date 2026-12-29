@@ -5,6 +5,8 @@ description: "Audit and manage dependencies across multi-language projects. Iden
 
 # Dependency Auditor
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 > **Skill Type:** POWERFUL · **Category:** Engineering · **Domain:** Dependency Management & Security
 
 Offline, deterministic dependency auditing across 8+ package ecosystems. The three scripts are pattern-matchers over manifests/lockfiles — they do **not** call live advisory APIs; pair their findings with `npm audit` / `pip-audit` / `cargo audit` for current CVE coverage.

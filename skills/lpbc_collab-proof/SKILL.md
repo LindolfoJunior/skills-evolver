@@ -6,6 +6,8 @@ license: MIT
 
 # collab-proof
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Surfaces AI collaboration evidence the developer didn't consciously record.
 Vela 3-layer pipeline × ADHD 4-frame reasoning — prompt-native, zero dependencies.
 

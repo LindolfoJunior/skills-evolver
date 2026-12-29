@@ -5,6 +5,8 @@ description: "Use when the user asks to design database schemas, plan data migra
 
 # Database Designer - POWERFUL Tier Skill
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Overview
 
 A comprehensive database design skill that provides expert-level analysis, optimization, and migration capabilities for modern database systems. This skill combines theoretical principles with practical tools to help architects and developers create scalable, performant, and maintainable database schemas.

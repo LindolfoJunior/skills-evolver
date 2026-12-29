@@ -5,6 +5,8 @@ description: Atlassian Administrator for managing and organizing Atlassian produ
 
 # Atlassian Administrator Expert
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Workflows
 
 ### User Provisioning
