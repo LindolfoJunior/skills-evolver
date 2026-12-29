@@ -981,3 +981,49 @@ depois que ela cresceu para três, e reportou uma falha que o lint não tinha.
 Portar as 67 pastas `commands/` do upstream é o que **cria** o ganho, e exige
 resolver antes a sintaxe: o hub escreve `/cs:decide` e não existe `decide.md`
 em lugar nenhum, nem aqui nem lá.
+
+## As 38 de caminho de cliente (2026-12-29)
+
+`implicito` 160 → **122**; `declarado` 31 → **69**. Commits `bcfb67b`
+(protocolo), `dd781e9` (convenção, 39 arquivos, +117/−45) e `73e4b8a` (lint).
+
+A descoberta que mudou o tratamento: **nem todo `.claude/` é caminho de
+cliente**. `lpbc_marketing-context` declara
+`.claude/product-marketing-context.md` como *"the canonical path every
+marketing skill in this library reads. Always write to this path"*, e ainda
+traz nota mandando **mover** `.agents/marketing-context.md` para lá. É pasta de
+projeto que a própria biblioteca cria, lida igual em qualquer cliente.
+Fragmentá-la por cliente deixaria 30 skills procurando em `.codex/` enquanto
+`marketing-context` grava em `.claude/` — quebraria a busca entre skills irmãs.
+
+**Isso era um defeito meu**: o commit `3077642` (convenção nas 28) fragmentou
+exatamente esse caminho em `marketing-skills`. Desfeito em `dd781e9`.
+
+Regra que fica: antes de generalizar um caminho, verificar se a biblioteca o
+declara como canônico. Caminho fixo criado pela própria skill é portável; só é
+acoplamento quando aponta para a configuração do cliente.
+
+Dois tratamentos, conforme o que a marca é:
+
+- **Caminho fixo da biblioteca** (36 skills) → uma **nota de portabilidade**
+  por arquivo, abaixo do aviso do protocolo. O lint passou a aceitar nota em
+  nível de arquivo para marcas de caminho, porque o fato é do arquivo e não da
+  linha — mesma lógica do cabeçalho de tabela.
+- **`CLAUDE.md` como arquivo de regras do usuário** (3 skills:
+  `monorepo-navigator`, `invoice-generator`, `email-drafter`) → nomear
+  `AGENTS.md` ao lado, linha a linha. Esse é acoplamento de verdade.
+
+O regex da nota teve um defeito: eu escrevi `**Portability:**` e o padrão
+esperava `**Portability**:`, então as 36 notas entraram e **não declararam
+nada** até eu corrigir. Agora aceita as duas formas.
+
+Verificado: 39/39 `declarado`, markdown íntegro, nenhum arquivo ganhou LF solto
+(comparado com os backups: 39 iguais ou melhores, 0 piores).
+
+### O que resta em `implicito` (122)
+
+Mantidas de fora por decisão do usuário: a suíte `/cs:*` (23 skills, 294
+marcas), travada até resolver a sintaxe e portar as `commands/`; e as 6 de
+ferramenta MCP (`jira-expert`, `confluence-expert`, `atlassian-*`,
+`browserstack`, `testrail`, 83 marcas), que precisam de convenção própria —
+`mcp__atlassian__*` não é comando com script atrás.
