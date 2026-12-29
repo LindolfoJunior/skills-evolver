@@ -310,5 +310,5 @@ Skip Steps 3–6 entirely on empty inbox.
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/07-inbox-triage-megaprompt.md`](../../../../megaprompts/07-inbox-triage-megaprompt.md)
+**Source spec:** `megaprompts/07-inbox-triage-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Paired with `lpbc_inbox-setup`.

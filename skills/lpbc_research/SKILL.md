@@ -317,5 +317,5 @@ All routing decisions + overrides also logged to `~/.research_sessions/<session>
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/13-research-megaprompt.md`](../../../../megaprompts/13-research-megaprompt.md)
+**Source spec:** `megaprompts/13-research-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion)

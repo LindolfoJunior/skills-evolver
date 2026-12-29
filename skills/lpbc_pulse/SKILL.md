@@ -256,5 +256,5 @@ Sources received: M. Sources cited: K. Training knowledge: 0 ([Background] exclu
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/01-pulse-megaprompt.md`](../../../../megaprompts/01-pulse-megaprompt.md)
+**Source spec:** `megaprompts/01-pulse-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Re-grill with `/cs:grill-with-docs` if drift between spec and implementation surfaces.

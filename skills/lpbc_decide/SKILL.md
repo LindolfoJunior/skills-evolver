@@ -99,7 +99,7 @@ The biggest risk in approved decisions is forgetting why someone disagreed. When
 
 - Skill: [`lpbc_decision-logger`](../lpbc_decision-logger/SKILL.md)
 - Agent: `cs-chief-of-staff` — persona wrapper not promoted to the hub; see [`lpbc_chief-of-staff`](../lpbc_chief-of-staff/SKILL.md)
-- Bridge: [`lpbc_llm-wiki`](../lpbc_llm-wiki/SKILL.md)
+- Bridge: [`llm-wiki-bridge.md`](../lpbc_c-level-agents/references/llm-wiki-bridge.md)
 
 ---
 

@@ -316,5 +316,5 @@ new ExternalHyperlink({
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/12-dossier-megaprompt.md`](../../../../megaprompts/12-dossier-megaprompt.md)
+**Source spec:** `megaprompts/12-dossier-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Research-pack sibling, hypothesis-testing variant.

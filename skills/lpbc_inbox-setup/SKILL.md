@@ -227,5 +227,5 @@ Re-running on an existing setup:
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/06-inbox-setup-megaprompt.md`](../../../../megaprompts/06-inbox-setup-megaprompt.md)
+**Source spec:** `megaprompts/06-inbox-setup-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Paired with `lpbc_inbox-triage`.

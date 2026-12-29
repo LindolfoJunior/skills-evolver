@@ -249,5 +249,5 @@ Plus:
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/09-litreview-megaprompt.md`](../../../../megaprompts/09-litreview-megaprompt.md)
+**Source spec:** `megaprompts/09-litreview-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Sibling of `pulse` (research-pack shape).

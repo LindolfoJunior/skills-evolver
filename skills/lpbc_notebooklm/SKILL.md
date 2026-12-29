@@ -296,5 +296,5 @@ After completing any action:
 ---
 
 **Version:** 1.0.0
-**Source spec:** [`megaprompts/03-notebooklm-megaprompt.md`](../../../../megaprompts/03-notebooklm-megaprompt.md)
+**Source spec:** `megaprompts/03-notebooklm-megaprompt.md` — draft spec kept private upstream (gitignored in alirezarezvani/claude-skills); converted verbatim into this SKILL.md (Path B)
 **Build pattern:** Path B (direct conversion). Browser-automation shape — distinct from research-pack convention.

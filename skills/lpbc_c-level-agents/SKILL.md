@@ -32,7 +32,7 @@ Each agent wraps an existing c-level skill and adds:
 - Workflow orchestration tied to skill Python tools
 - Output template: Bottom Line → What → Why → How to Act → Your Decision
 
-See `../../references/persona-voices.md` for voice specs.
+See [`persona-voices.md`](references/persona-voices.md) for voice specs.
 
 ### 21 /cs:* Slash Commands (in `skills/`)
 
@@ -96,7 +96,7 @@ User question
 - **decision-logger** — every `/cs:decide` writes here
 - **chief-of-staff** — routing layer the agent orchestrates
 - **board-meeting** — protocol the `/cs:boardroom` command runs
-- **llm-wiki** — optional persistent memory bridge (see [`lpbc_llm-wiki`](../lpbc_llm-wiki/SKILL.md))
+- **llm-wiki** — optional persistent memory bridge (see [`llm-wiki-bridge.md`](references/llm-wiki-bridge.md))
 - **executive-mentor** — adversarial `/em:*` commands stack cleanly on top
 
 ## Design Principles
@@ -109,8 +109,8 @@ User question
 
 ## References
 
-- [persona-voices.md](../../references/persona-voices.md)
-- [lpbc_llm-wiki](../lpbc_llm-wiki/SKILL.md)
+- [persona-voices.md](references/persona-voices.md)
+- [`llm-wiki-bridge.md`](references/llm-wiki-bridge.md)
 - [lpbc_c-level-skills](../lpbc_c-level-skills/SKILL.md)
 - [Existing executive-mentor sibling](../lpbc_executive-mentor/)
 
