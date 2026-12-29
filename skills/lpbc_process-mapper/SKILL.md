@@ -10,6 +10,8 @@ compatible_tools: [claude-code, codex-cli, cursor, antigravity, opencode, gemini
 
 # process-mapper
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 BPMN-style business process documentation, bottleneck detection, and cycle-time analysis for internal-operations leaders.
 
 ## Purpose
