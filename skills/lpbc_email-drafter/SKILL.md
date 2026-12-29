@@ -11,6 +11,8 @@ triggers:
 
 # Email Drafter
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Write a professional, ready-to-send email for any situation. Give it the context — who you're writing to, what about, and what tone — and get a polished email you can copy-paste or tweak.
 
 ## Instructions

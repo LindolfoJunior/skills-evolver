@@ -5,6 +5,8 @@ description: "Navigate, manage, and optimize monorepos. Covers Turborepo, Nx, pn
 
 # Monorepo Navigator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Engineering  
 **Domain:** Monorepo Architecture / Build Systems  

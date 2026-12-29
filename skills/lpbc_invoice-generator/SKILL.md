@@ -11,6 +11,8 @@ triggers:
 
 # Invoice Generator
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Create a clean, professional invoice as a PDF from a few simple inputs. No templates needed, no software to install. Just tell it who to bill, what for, and how much.
 
 ## Instructions
