@@ -86,6 +86,76 @@ comando do próprio pacote. Seis das treze (`dossier`, `grants`, `litreview`,
 origem só de `grill-with-docs` (MIT, © Matt Pocock) — o pacote de Alireza
 declara derivar dele. Os megaprompts não são de lá.
 
+### Repositório upstream baixado e conferido — 2026-12-29
+
+Cópia em `work/claude-skills` (sem `.git` próprio; `git` lá dentro responde pelo
+repo do hub — não confundir). **v2.14.20**, MIT © 2025 Alireza Rezvani.
+
+**Higiene de referências encerrada (commit `c0f1728`).**
+
+- `persona-voices.md` e `llm-wiki-bridge.md` **existem** em
+  `c-level-agents/references/` e foram copiados para
+  `skills/lpbc_c-level-agents/references/`. `lpbc_decide` e `lpbc_onboard`
+  passaram a linkar o bridge (que documenta a ligação) em vez da skill
+  `lpbc_llm-wiki`.
+- **Os 13 megaprompts não são recuperáveis e não precisam ser.** O `.gitignore`
+  do upstream exclui `megaprompts/` como "pre-skill draft specs (Path-B source
+  material)" — nunca foram publicados. E a convenção Path B é "megaprompt body →
+  SKILL.md **verbatim**", então o spec não guarda nada que a skill já não tenha.
+  Cada rodapé virou nota de proveniência em texto puro.
+- **Não resta referência cruzada quebrada no hub.** Os 17 caminhos relativos que
+  não resolvem são todos exemplo de código ou prosa.
+
+**Defasagem medida.** Hub e repo comparados skill a skill, pelo corpo do
+`SKILL.md` (sem frontmatter e sem a linha do protocolo), excluindo as pastas
+espelho `.gemini/.codex/.hermes`, que são cópias geradas e não skills.
+
+| | |
+|---|---:|
+| Skills reais no repo (sem espelhos) | 435 |
+| Existem no hub mas divergem | 332 |
+| — divergência trivial (±4 linhas, quase só o repontamento `lpbc_`) | 273 |
+| — **repo mais completo em 5+ linhas** | **44** |
+| — hub mais completo em 5+ linhas | 15 |
+| **Ausentes no hub** | **103** (≈86 nomes distintos) |
+
+Versão máxima declarada nas skills do hub: **v2.11.0**. O repo está em
+**v2.14.20** — três minors à frente.
+
+**Mudança de arquitetura upstream, relevante para a decisão da skill-índice.**
+O upstream resolveu o mesmo problema de contexto que medimos: **22 skills** usam
+`context: fork` e viraram *domain orchestrators* — roteamento determinístico por
+script com código de saída (route 0 / ask 2 / refuse 3) em vez de tabela em
+prosa, mais um contrato de laço agêntico (`loop-library/`, pacote vendorizado
+verbatim: Observe → Choose → Act → Verify → Record → Repeat-or-stop). Os dois
+maiores deltas são exatamente isso: `pm-skills` 32 → 162 linhas e
+`product-skills` 43 → 169. Não presumir que é só "mais texto".
+
+**Ausentes, por tema** (nomes, sem avaliação de mérito — a comparação foi
+estrutural, não revisão de conteúdo):
+
+- **Infra de agente (engineering, ~20):** `agent-harness`, `agent-memory`,
+  `agent-regression-evals`, `agent-run-forensics`, `human-gate`, `hivemind`,
+  `hub-init/run/status`, `ar-loop/resume/run/status`, `memory-engineering`,
+  `skill-retro`, `zero-hallucination-coder`, `strict-api`, `mcp-oauth-triage`,
+  `skillopt-sleep`, `book-to-skill`, `commit-craft`, `readme-polish`.
+- **`loop-library`** (1) — contrato de que os orquestradores dependem.
+- **`agent-launcher`** (6) — Claude Managed Agents.
+- **Regulatório (ra-qm-team, 7):** `nis2-readiness`, `dora-readiness`,
+  `cra-readiness`, `cmmc-readiness`, `access-lifecycle`,
+  `medical-device-software`, `agent-decision-receipts`.
+- **Produtividade (8):** `weekly-review`, `deep-work`, `meetings`,
+  `session-handoff`, `fable-goal`, `monetize`, `roast`, `swedish-mentor`.
+- **`marketing/linkedin-*`** (6) · **`video/`** (4) · **`finance`** (4:
+  `month-end-close`, `passive-deal-screener`, `stock-analysis`) ·
+  **`engineering-team`** (7) · **`research`** (2: `deepread`, `meta-research`) ·
+  avulsos (`design-qa`, `support-ops`, `arquiteto-de-empresa`,
+  `interview-mapper`, `local-seo-manager`, `business-name-fit`,
+  `cinematic-shot-prompting`, `ai-decision-authority`, `source-audit`).
+
+Nada disso foi promovido. Vale a regra de curadoria do topo deste arquivo:
+comparar fonte e destino, incorporar só ganho concreto, registrar a decisão.
+
 **Fora da contagem:** 17 ocorrências são exemplo de código ou prosa
 (`../src/lib/auth`, `../out.docx`, `../../../etc/passwd` num exemplo de path
 traversal) e 103 usam `./`, todas do mesmo tipo. Não são referências a skill.
