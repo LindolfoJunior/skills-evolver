@@ -6,6 +6,8 @@ command: /hub:spawn
 
 # /hub:spawn — Launch Parallel Agents
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Spawn N subagents that work on the same task in parallel, each in an isolated git worktree.
 
 ## Usage

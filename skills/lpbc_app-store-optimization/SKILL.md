@@ -18,6 +18,8 @@ triggers:
 
 # App Store Optimization (ASO)
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ---
 
 ## Keyword Research Workflow

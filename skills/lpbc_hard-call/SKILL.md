@@ -5,6 +5,8 @@ description: "/em:hard-call — Framework for decisions with no good options. Us
 
 # /em:hard-call — Framework for Decisions With No Good Options
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Command:** `/em:hard-call <decision>`
 
 For the decisions that keep you up at 3am. Firing a co-founder. Laying off 20% of the team. Killing a product that customers love. Pivoting. Shutting down.

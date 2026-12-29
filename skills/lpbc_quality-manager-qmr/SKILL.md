@@ -18,6 +18,8 @@ triggers:
 
 # Senior Quality Manager Responsible Person (QMR)
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Quality system accountability, management review leadership, and regulatory compliance oversight per ISO 13485 Clause 5.5.2 requirements.
 
 ---

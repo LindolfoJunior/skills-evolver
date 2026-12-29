@@ -14,6 +14,8 @@ metadata:
 
 # c-level-agents — Founder-Mode Executive Team
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 A virtual C-suite delivered through slash commands and persona agents.
 
 ## Keywords

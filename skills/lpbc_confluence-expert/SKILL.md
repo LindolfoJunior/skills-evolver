@@ -5,6 +5,8 @@ description: Atlassian Confluence expert for creating and managing spaces, knowl
 
 # Atlassian Confluence Expert
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Master-level expertise in Confluence space management, documentation architecture, content creation, macros, templates, and collaborative knowledge management.
 
 ## Atlassian MCP Integration

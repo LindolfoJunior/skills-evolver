@@ -5,6 +5,8 @@ description: Medical device risk management specialist implementing ISO 14971 th
 
 # Risk Management Specialist
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ISO 14971:2019 risk management implementation throughout the medical device lifecycle.
 
 ---

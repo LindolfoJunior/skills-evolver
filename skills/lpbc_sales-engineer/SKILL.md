@@ -5,6 +5,8 @@ description: Analyzes RFP/RFI responses for coverage gaps, builds competitive fe
 
 # Sales Engineer Skill
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## 5-Phase Workflow
 
 ### Phase 1: Discovery & Research

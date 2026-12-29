@@ -8,6 +8,8 @@ description: >-
 
 # Generate Playwright Tests
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Generate production-ready Playwright tests from a user story, URL, component name, or feature description.
 
 ## Input

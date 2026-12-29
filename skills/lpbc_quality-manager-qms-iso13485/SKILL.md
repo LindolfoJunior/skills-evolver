@@ -18,6 +18,8 @@ triggers:
 
 # Quality Manager - QMS ISO 13485 Specialist
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ISO 13485:2016 Quality Management System implementation, maintenance, and certification support for medical device organizations.
 
 ---
