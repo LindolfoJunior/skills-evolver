@@ -10,6 +10,8 @@ metadata:
 
 # Capture — Brain-Dump Organizer
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 A fast-to-action skill for transforming unstructured streams of mixed thoughts, tasks, and ideas into a clean four-section actionable system with zero information loss.
 
 ## Invocation Triggers
