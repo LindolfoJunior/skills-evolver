@@ -90,6 +90,19 @@ $conventionRx = '(?i)(onde registrado|where registered|se registrado|if register
 # written before the shortcut, so the marker usually sits a line or two up.
 $ctxLines = 3
 
+# Some paths are not client-specific at all: a project folder the library
+# itself creates and always uses is read the same way everywhere, and splitting
+# it per client would break the skills that look for it. marketing-context
+# calls `.claude/product-marketing-context.md` "the canonical path every
+# marketing skill in this library reads", so naming it per client is a bug, not
+# a fix. That is a fact about the file, not about one line, so a skill may
+# declare it once with a portability note; it then covers that file's path
+# marks. The note must name the clients, or it declares nothing.
+# Accepts the colon inside or outside the bold: both are written in the wild,
+# and an earlier version of this pattern matched only one of them.
+$pathNoteRx = '(?mi)^>\s*\*\*(Portability|Portabilidade):?\*\*:?.*$'
+$pathMarkers = @('claude-path', 'codex-path', 'gemini-path')
+
 $dirs = Get-ChildItem -LiteralPath $skillsRoot -Directory |
         Where-Object { $_.Name -ne 'synced' -and (Test-Path (Join-Path $_.FullName 'SKILL.md')) }
 if ($Skill) {
@@ -117,6 +130,11 @@ foreach ($dir in $dirs) {
     }
 
     $hasBlock = $body -match $blockRx
+
+    # A portability note declares this file's path marks, if it names clients.
+    $noteM = [regex]::Match($body, $pathNoteRx)
+    $hasPathNote = $noteM.Success -and ($noteM.Value -match $inlineRx)
+
     $found = [System.Collections.Generic.List[object]]::new()
 
     foreach ($m in $markers) {
@@ -161,7 +179,9 @@ foreach ($dir in $dirs) {
                 cliente  = $m.client
                 trecho   = $hit.Value.Trim()
                 linha    = $line.Trim()
-                nomeado  = [bool](($line -match $inlineRx) -or ($context -match $conventionRx))
+                nomeado  = [bool](($line -match $inlineRx) -or
+                                  ($context -match $conventionRx) -or
+                                  ($hasPathNote -and $pathMarkers -contains $m.id))
             })
         }
     }
