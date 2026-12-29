@@ -1,0 +1,169 @@
+#Requires -Version 7
+<#
+.SYNOPSIS
+Flags skills that assume one specific agent tool without saying so.
+
+.DESCRIPTION
+The hub is installed into Claude Code, Codex, Kimi, Qwen and Gemini through
+junctions to the same folder, so every skill is loaded by every client. A skill
+that silently assumes one of them -- a slash command, an MCP tool name, a
+CLAUDE.md path -- misfires in the others, and the failure is quiet: the agent
+follows an instruction that cannot work and reports success.
+
+This does not forbid tool-specific content. It asks that it be DECLARED:
+
+  * name the clients in the frontmatter (`agents:` or `compatible_tools:`), and
+  * put a per-tool block around the tool-specific part, e.g.
+    `### Claude Code` / `### Codex CLI`, or name the client in the line itself.
+
+Read-only. Exits 1 if any skill in scope has an undeclared assumption, so it
+can gate a promotion or an upstream merge.
+
+This is a lint, not a verdict. It has a known false-positive class: a skill
+whose SUBJECT is per-client configuration (lpbc_llm-wiki generates CLAUDE.md
+and AGENTS.md templates; lpbc_skill-installer installs into each client) looks
+coupled while being the portable case. Run with -Detail and read the lines
+before changing anything -- the point is to surface candidates, not to decide.
+
+.EXAMPLE
+pwsh tools/skill-audit/check-tool-coupling.ps1
+Audits every skill and prints the summary.
+
+.EXAMPLE
+pwsh tools/skill-audit/check-tool-coupling.ps1 -Skill lpbc_pm-skills -Detail
+Audits one skill before editing or merging into it, listing each hit.
+#>
+param(
+    [string]$HubRoot = (Split-Path (Split-Path $PSScriptRoot -Parent) -Parent),
+    [string[]]$Skill,
+    [switch]$Detail,
+    [switch]$Quiet
+)
+
+$ErrorActionPreference = 'Stop'
+$skillsRoot = Join-Path $HubRoot 'skills'
+
+# A marker and what it ties the skill to. Keep the list honest: a pattern that
+# fires on ordinary prose is worse than no pattern at all.
+$markers = @(
+    @{ id = 'mcp-tool';     client = 'servidor MCP especifico'; rx = 'mcp__[a-z0-9_-]+' }
+    @{ id = 'mcp-browser';  client = 'MCP de browser';          rx = '\b(browser_navigate|browser_batch|tabs_create|tabs_context|get_page_text|read_page)\b' }
+    @{ id = 'mcp-vendor';   client = 'MCP de fornecedor';       rx = '\b(browserstack|testrail|atlassian)_[a-z_]+' }
+    @{ id = 'claude-tool';  client = 'Claude Code';             rx = '\b(WebFetch|WebSearch|NotebookEdit|TodoWrite|Task tool|Bash tool)\b' }
+    @{ id = 'claude-path';  client = 'Claude Code';             rx = '(CLAUDE\.md|\.claude/)' }
+    @{ id = 'claude-cli';   client = 'Claude Code';             rx = '(claude mcp add|claude-code\b)' }
+    @{ id = 'codex-path';   client = 'Codex / Kimi';            rx = '(AGENTS\.md|\.codex/)' }
+    @{ id = 'codex-cli';    client = 'Codex';                   rx = 'npx agent-skills-cli' }
+    @{ id = 'gemini-path';  client = 'Gemini';                  rx = '(\.gemini/|gemini-cli)' }
+    @{ id = 'slash';        client = 'cliente com slash command'; rx = '(?m)(^|\s)/[a-z][a-z0-9-]*(:[a-z0-9-]+)?\b' }
+)
+
+# A per-tool block, or the client named on the line itself, counts as declared.
+$blockRx = '(?mi)^#{2,4}\s*(Claude Code|Claude\.ai|Codex( CLI)?|Kimi|Qwen|Gemini( CLI)?|Cursor|OpenCode|Antigravity|OpenClaw)\b'
+$inlineRx = '(?i)\b(Claude Code|Claude\.ai|Codex|Kimi|Qwen|Gemini|Cursor|OpenCode|Antigravity|OpenClaw)\b'
+
+$dirs = Get-ChildItem -LiteralPath $skillsRoot -Directory |
+        Where-Object { $_.Name -ne 'synced' -and (Test-Path (Join-Path $_.FullName 'SKILL.md')) }
+if ($Skill) {
+    $dirs = $dirs | Where-Object { $Skill -contains $_.Name }
+    if (-not $dirs) { throw "Nenhuma skill encontrada para: $($Skill -join ', ')" }
+}
+
+$rows = [System.Collections.Generic.List[object]]::new()
+
+foreach ($dir in $dirs) {
+    $file = Join-Path $dir.FullName 'SKILL.md'
+    if (-not (Test-Path -LiteralPath $file)) { continue }
+
+    $text = [IO.File]::ReadAllText($file)
+    $fm   = [regex]::Match($text, '(?s)\A---\r?\n(.*?)\r?\n---').Groups[1].Value
+    $body = [regex]::Replace($text, '(?s)\A---\r?\n.*?\r?\n---\r?\n', '')
+
+    $declared = @()
+    if ($fm -match '(?ms)^agents:\s*\r?\n((?:\s+-\s+.+\r?\n?)+)') {
+        $declared = [regex]::Matches($Matches[1], '(?m)-\s+(.+?)\s*$') |
+                    ForEach-Object { $_.Groups[1].Value.Trim() }
+    }
+    elseif ($fm -match '(?m)^\s*compatible_tools:\s*\[([^\]]+)\]') {
+        $declared = ($Matches[1] -split ',') | ForEach-Object { $_.Trim().Trim('"', "'") }
+    }
+
+    $hasBlock = $body -match $blockRx
+    $found = [System.Collections.Generic.List[object]]::new()
+
+    foreach ($m in $markers) {
+        foreach ($hit in [regex]::Matches($body, $m.rx)) {
+            # the line itself naming a client is a declaration.
+            # The slash pattern can match starting ON the newline, so anchor the
+            # line to the first non-newline character of the match.
+            $at = $hit.Index
+            while ($at -lt $body.Length -and ($body[$at] -eq "`n" -or $body[$at] -eq "`r")) { $at++ }
+            $lineStart = $body.LastIndexOf("`n", [Math]::Min($at, $body.Length - 1)) + 1
+            $lineEnd = $body.IndexOf("`n", $lineStart)
+            if ($lineEnd -lt 0) { $lineEnd = $body.Length }
+            $line = $body.Substring($lineStart, $lineEnd - $lineStart)
+            $found.Add([pscustomobject]@{
+                marcador = $m.id
+                cliente  = $m.client
+                trecho   = $hit.Value.Trim()
+                linha    = $line.Trim()
+                nomeado  = [bool]($line -match $inlineRx)
+            })
+        }
+    }
+
+    if ($found.Count -eq 0) { continue }
+
+    $undeclared = @($found | Where-Object { -not $_.nomeado })
+    $status = if ($undeclared.Count -eq 0) { 'declarado' }
+              elseif ($hasBlock)           { 'parcial' }
+              elseif ($declared.Count -gt 1) { 'CONFLITO' }
+              else                         { 'implicito' }
+
+    $rows.Add([pscustomobject]@{
+        skill        = $dir.Name
+        status       = $status
+        clientes_fm  = ($declared -join ',')
+        bloco        = $hasBlock
+        marcas       = $found.Count
+        nao_nomeadas = $undeclared.Count
+        tipos        = (($found.marcador | Select-Object -Unique) -join ',')
+        detalhe      = $found
+    })
+}
+
+$ordem = @{ 'CONFLITO' = 0; 'implicito' = 1; 'parcial' = 2; 'declarado' = 3 }
+$rows = $rows | Sort-Object { $ordem[$_.status] }, { -$_.nao_nomeadas }, skill
+
+if (-not $Quiet) {
+    Write-Host "`nskills analisadas: $(@($dirs).Count) · com marca de ferramenta: $($rows.Count)`n"
+    Write-Host 'status     significado'
+    Write-Host 'CONFLITO   declara varios clientes, mas tem instrucao de um so, sem bloco'
+    Write-Host 'implicito  nao declara cliente e nao isola a parte especifica'
+    Write-Host 'parcial    tem bloco por ferramenta, mas nem toda marca esta dentro dele'
+    Write-Host 'declarado  toda marca esta numa linha que nomeia o cliente'
+    Write-Host ''
+    $rows | Select-Object skill, status, nao_nomeadas, tipos, clientes_fm |
+        Format-Table -AutoSize | Out-String -Width 200 | Write-Host
+
+    foreach ($g in ($rows | Group-Object status | Sort-Object { $ordem[$_.Name] })) {
+        Write-Host ('{0,-10} {1,4} skills' -f $g.Name, $g.Count)
+    }
+}
+
+if ($Detail) {
+    foreach ($r in $rows) {
+        Write-Host "`n=== $($r.skill) [$($r.status)] ===" -ForegroundColor Cyan
+        foreach ($d in ($r.detalhe | Where-Object { -not $_.nomeado })) {
+            Write-Host ('  {0,-12} {1,-28} {2}' -f $d.marcador, $d.trecho,
+                        ($d.linha.Substring(0, [Math]::Min(90, $d.linha.Length))))
+        }
+    }
+}
+
+$problemas = @($rows | Where-Object status -in 'CONFLITO', 'implicito')
+if ($problemas.Count) {
+    if (-not $Quiet) { Write-Host "`n$($problemas.Count) skill(s) com acoplamento nao declarado." -ForegroundColor Yellow }
+    exit 1
+}
+exit 0
