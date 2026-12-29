@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 13 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 14 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -55,6 +55,11 @@ Sempre exclua a elipse de documentação (`.../arquivo`) ao varrer caminhos rela
 ### L-014 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
 Sempre preserve a newline final ao gravar backup e arquivo editado (`$lines -join` não a recoloca), porque restaurar do backup entrou num commit como "\ No newline at end of file" e só se corrigiu no commit seguinte.
 
+### L-015 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre gravar a saída de um script no `/output` do container (o diretório de
+`--output`) quando ele produzir mais de alguns KB, porque o workspace é montado
+read-only e o relatório do worker corta stdout em ~100 mil caracteres, truncando
+o JSON no meio sem acusar erro.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
