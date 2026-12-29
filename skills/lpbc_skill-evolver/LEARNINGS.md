@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 11 · Última evolução: 2026-12-28
+Nível: Júnior (0 regras promovidas) · Lições ativas: 12 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -48,6 +48,9 @@ Nunca interprete "arquivos modificados recentemente" como adoção do protocolo 
 
 ### L-012 🟡 [hits: 1] [criada: 2026-12-28] [último hit: 2026-12-28]
 Nunca declarar que um caminho quebrado "não tem destino no hub" sem testar o nome candidato com `Test-Path`: dito das 156 referências a pasta, 66 tinham `lpbc_<nome>` existente, e o usuário teve de perguntar para a verificação ser feita. Classificar como intratável custa mais que a checagem.
+
+### L-013 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre exclua a elipse de documentação (`.../arquivo`) ao varrer caminhos relativos em Markdown, porque `(\.\./)+` casa com o `../` de dentro de `...`: isso criou 20 falsos positivos (`.../onboard.py`) que quase viraram "script faltando" no relatório.
 
 ## Arquivo
 

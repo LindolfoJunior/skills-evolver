@@ -1,5 +1,66 @@
 # Memória — skills externas ainda não promovidas
 
+## Higiene de referências cruzadas — auditoria de 2026-12-29
+
+O rename em massa para o prefixo `lpbc_` (commit `8757eac`) quebrou as
+referências relativas entre skills. A auditoria fechou a parte mecânica e
+classificou o resto. Base: 468 referências relativas nos `SKILL.md` de
+`skills/`, das quais 297 resolvem hoje.
+
+**Corrigido (commit `4d99263`):** 90 referências em 29 `SKILL.md` que nomeavam
+uma skill já promovida — nome sem prefixo (`../compliance-readiness/`), pasta
+agrupadora que o hub nunca teve (`../../../ra-qm-team/skills/qms-audit-expert/`)
+ou profundidade errada. Todas repontadas para a pasta `lpbc_` real e validadas
+em disco. Não resta nenhuma referência quebrada que nomeie uma skill promovida
+pelo próprio nome dela.
+
+**Pendente de decisão — 57 referências quebradas, em 5 classes.** Nenhuma delas
+aguarda promoção em `work/`: a varredura recursiva não achou **nenhum**
+`cs-*.md`, **nenhum** `*megaprompt*`, nem `llm-wiki-bridge.md` /
+`persona-voices.md` em toda a árvore de `work/`. Esses arquivos pertenciam aos
+pacotes originais e nunca entraram no hub — só a parte `skills/` deles foi
+promovida.
+
+| Classe | Ocorr. | O que é | Contrapartida já promovida | Tratamento indicado |
+|---|---:|---|---|---|
+| `agents/cs-*.md` | 27 | definição de subagente do pacote c-level | **sim, 22/22** sob outro nome (`cs-cdo-advisor` → `lpbc_chief-data-officer-advisor`, `cs-dpo-gdpr` → `lpbc_gdpr-dsgvo-expert` etc.) | repontar para a skill promovida |
+| `megaprompts/NN-*.md` | 13 | megaprompt do pacote, um por skill | não existe em lugar nenhum | remover a referência |
+| `references/llm-wiki-bridge.md` | 8 | ponte de memória persistente | sim — `lpbc_llm-wiki` | repontar |
+| pastas agrupadoras | 5 | `business-growth/`, `ra-qm-team/`, `marketing-skill/` | sim — `lpbc_business-growth-skills`, `lpbc_ra-qm-skills`, `lpbc_marketing-skills` | repontar |
+| `references/persona-voices.md` (2), `commands/cs-grill-with-docs.md` (1), `../../../CLAUDE.md` (1) | 4 | recursos soltos do pacote | grill-with-docs e CLAUDE.md sim (`lpbc_grill-with-docs`, `global/CLAUDE.md`); persona-voices não | repontar 2, internalizar ou remover persona-voices |
+
+**Nenhuma skill nova se justifica para essas 57.** 42 têm capacidade já
+promovida sob outro nome — é repontar, não criar. As 15 restantes (13
+megaprompts + 2 persona-voices) apontam para conteúdo que não existe no hub nem
+em `work/`; o tratamento é retirar a referência, não reconstruir o arquivo.
+Isso exige editar a prosa de skills promovidas e ficou aguardando decisão.
+
+**Fora da contagem:** 17 ocorrências são exemplo de código ou prosa
+(`../src/lib/auth`, `../out.docx`, `../../../etc/passwd` num exemplo de path
+traversal) e 103 usam `./`, todas do mesmo tipo. Não são referências a skill.
+A elipse de documentação (`.../onboard.py`) casa com `(\.\./)+` e gera falso
+positivo — excluir sempre na varredura.
+
+### Skill-índice única — medição de 2026-12-29
+
+Viável, mas **não** criando mais uma skill. O catálogo custa ~50 mil tokens por
+sessão: 482 skills de topo × 414 caracteres de `description` em média (199.663
+no total; 226 delas passam de 400 caracteres). O host enumera o frontmatter de
+toda skill instalada, então acrescentar um índice ao topo **soma** ao catálogo
+em vez de reduzi-lo.
+
+O que reduz é o padrão que o hub já usa em `escritorio-juridico`: 1.551
+sub-skills vivem em `escritorio-juridico/referencias/` e não aparecem no
+catálogo — só os 23 roteadores `escritorio-*` aparecem, e cada um declara que as
+sub-skills são conteúdo de referência lido sob demanda com o Read. Replicar isso
+no resto do hub levaria o topo de 482 para ~40 entradas (~5 mil tokens). Já
+existem 15 roteadores de área (`lpbc_*-skills`, `lpbc_agenthub`,
+`lpbc_operation-router`) para servir de base.
+
+Custo: mover ~440 pastas quebra de novo todas as referências relativas — o
+problema que acabou de ser corrigido. Fazer só depois de fechar a higiene de
+referências, e reescrever os caminhos no mesmo movimento, automatizado.
+
 ## Critério de curadoria reafirmado em 2026-12-23
 
 `work/` abriga fontes, documentos e skills candidatas para análise, além dos
