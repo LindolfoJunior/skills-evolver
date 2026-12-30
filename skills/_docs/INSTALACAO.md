@@ -46,9 +46,24 @@ Além das skills, o instalador liga o arquivo de regras globais de cada cliente
 | Kimi | `~/.agents/AGENTS.md` | `global/AGENTS.md` |
 
 Com isso, regra alterada no hub vale para todos os clientes sem recópia. Edite
-sempre em `global/`, nunca na cópia instalada. Os dois arquivos de `global/`
-têm o mesmo conteúdo e diferem apenas no título; `global/AGENTS.md` é gerado a
-partir de `global/CLAUDE.md`.
+sempre em `global/`, nunca na cópia instalada.
+
+**Codex e Kimi compartilham a mesma fonte de propósito.** Nenhuma regra global
+diverge entre os dois clientes: o que diverge é só o destino do link
+(`~/.codex/AGENTS.md` contra `~/.agents/AGENTS.md` — repare que o Kimi lê de
+`.agents`, embora suas skills fiquem em `.kimi-code/skills`) e a pasta de
+skills, e ambos o instalador já resolve. Não existe `AGENTS_CODEX.md` nem
+`AGENTS_KIMI.md`, e não convém criá-los: antes da unificação de 2026-12-28 cada
+cliente tinha a sua cópia e elas divergiram em silêncio — a escala de níveis das
+skills, por exemplo, chegou a valer `0–4/5–14/15–29/30+` numa cópia e
+`0–50/51–100/101–200/201+` na outra. Se algum dia uma regra precisar valer só
+para um cliente, escreva a condição dentro da própria regra em vez de duplicar o
+arquivo.
+
+Os dois arquivos de `global/` são o mesmo texto sob nomes diferentes: só variam
+no título e na linha que cita o próprio nome. O instalador compara os dois a
+cada execução, ignorando o nome do arquivo, e emite aviso se divergirem em mais
+que isso.
 
 O que o instalador faz com um arquivo que já existe no cliente:
 
@@ -64,8 +79,9 @@ aviso: ela funciona, mas precisa de nova execução a cada mudança no hub. As
 skills não têm essa limitação, pois usam junction de diretório. Em Linux e
 macOS o link simbólico é criado sem privilégio adicional.
 
-Qwen não tem arquivo global mapeado; acrescente-o em `$globalRuleFiles` no
-instalador se precisar.
+O Qwen recebe as skills, mas nenhum arquivo de regras: ele não está instalado
+nesta máquina e o nome que lê não foi confirmado. Para ligá-lo, acrescente a
+entrada em `$globalRuleFiles` no instalador apontando para `global/AGENTS.md`.
 
 ## Atualizações e conflitos
 

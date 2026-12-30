@@ -35,6 +35,11 @@ if (Test-Path -LiteralPath $dependencyManifest) {
 }
 $clientDirs = @{ Claude = '.claude'; Codex = '.codex'; Kimi = '.kimi-code'; Qwen = '.qwen' }
 # Where each client reads its global rule file, and which hub file feeds it.
+# Codex and Kimi share one source on purpose: no rule differs between them, so
+# a file per client would only add copies that drift apart. Note Kimi reads
+# ~/.agents/AGENTS.md, not ~/.kimi-code/AGENTS.md, even though its skills live
+# under .kimi-code. Qwen gets skills but no rule file: add an entry here once
+# it is installed and the name it reads is confirmed.
 $globalRuleFiles = @{
     Claude = @{ Path = '.claude/CLAUDE.md'; Source = 'global/CLAUDE.md' }
     Codex  = @{ Path = '.codex/AGENTS.md'; Source = 'global/AGENTS.md' }
@@ -163,6 +168,24 @@ foreach ($client in $Clients) {
         }
     } else {
         $ruleResults.Add([pscustomobject]@{ Client=$client; File=$map.Path; Action='would-link'; Detail=$source })
+    }
+}
+# The per-client rule files are one text under two names: the only intended
+# difference is which file name each one calls itself by. A silent divergence
+# between them is exactly what moving the rules into the hub set out to stop,
+# so compare the sources and say so instead of linking two different rulebooks.
+$ruleSources = @($globalRuleFiles.Values | ForEach-Object { $_.Source } | Sort-Object -Unique)
+if ($ruleSources.Count -gt 1) {
+    $bodies = foreach ($relative in $ruleSources) {
+        $path = Join-Path $hubRoot $relative
+        if (-not (Test-Path -LiteralPath $path)) { continue }
+        [pscustomobject]@{
+            Source = $relative
+            Body   = ([IO.File]::ReadAllText($path) -replace 'CLAUDE\.md|AGENTS\.md', '<RULES>')
+        }
+    }
+    if (@($bodies.Body | Sort-Object -Unique).Count -gt 1) {
+        Write-Warning ("Global rule files diverge beyond their own file name ({0}). They are meant to be one text: reconcile them in the hub before relying on either." -f ($bodies.Source -join ' vs '))
     }
 }
 $results | Group-Object Client,Action | Select-Object Count,Name | Format-Table -AutoSize

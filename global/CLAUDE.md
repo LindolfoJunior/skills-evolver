@@ -7,6 +7,13 @@ específicas de um repositório ficam no `CLAUDE.md`/`AGENTS.md` dele.
 > até a pasta do cliente pelo instalador (`scripts/install-skills.ps1`). Edite
 > no hub, nunca na cópia instalada. Este arquivo descreve apenas regras
 > universais: nada aqui depende da estrutura interna do hub.
+>
+> O mesmo texto é instalado como `~/.claude/CLAUDE.md` (Claude Code),
+> `~/.codex/AGENTS.md` (Codex) e `~/.agents/AGENTS.md` (Kimi Code):
+> **nenhuma regra aqui diverge por cliente**. Entre eles diverge só o destino do
+> link e a pasta de skills, e isso o instalador resolve. Se algum dia uma regra
+> precisar valer só para um cliente, acrescente a condição na própria regra; não
+> duplique o arquivo, porque cópias divergem em silêncio.
 
 ## Idioma
 
@@ -182,7 +189,14 @@ skill certa for escolhida.
      Windows (PowerShell):
 
      ```powershell
-     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } else { Join-Path $HOME '.claude/skills' }
+     $SkillsRoot = if ($env:AI_SKILLS_HOME) { $env:AI_SKILLS_HOME } else {
+       $dir = @('.claude','.codex','.kimi-code','.agents','.qwen') |
+         ForEach-Object { Join-Path $HOME "$_/skills" } |
+         Where-Object { Test-Path -LiteralPath $_ } | Select-Object -First 1
+       $link = Get-ChildItem -LiteralPath $dir -Directory -Force |
+         Where-Object { $_.Target } | Select-Object -First 1
+       if ($link) { Split-Path ([string]$link.Target) -Parent } else { $dir }
+     }
      Get-ChildItem -LiteralPath $SkillsRoot -Recurse -Filter LEARNINGS.md |
        ForEach-Object { '{0}: {1}' -f $_.Directory.Name, (Get-Content -LiteralPath $_.FullName -TotalCount 2)[1] }
      ```
@@ -190,18 +204,25 @@ skill certa for escolhida.
      Linux e macOS (bash/zsh):
 
      ```bash
-     SKILLS_ROOT="${AI_SKILLS_HOME:-$HOME/.claude/skills}"
+     SKILLS_ROOT="$AI_SKILLS_HOME"
+     if [ -z "$SKILLS_ROOT" ]; then
+       for d in .claude .codex .kimi-code .agents .qwen; do
+         dir="$HOME/$d/skills"; [ -d "$dir" ] || continue
+         link=$(find "$dir" -maxdepth 1 -type l -print -quit)
+         if [ -n "$link" ]; then SKILLS_ROOT=$(dirname "$(readlink -f "$link")"); else SKILLS_ROOT="$dir"; fi
+         break
+       done
+     fi
      find "$SKILLS_ROOT" -name LEARNINGS.md -print0 |
        while IFS= read -r -d '' f; do printf '%s: %s\n' "$(basename "$(dirname "$f")")" "$(sed -n '2p' "$f")"; done
      ```
 
-     Troque `.claude` pela pasta do cliente em uso (`.codex`, `.kimi-code`,
-     `.agents`, `.qwen`) quando `AI_SKILLS_HOME` não estiver definida. Essas
-     pastas costumam ser junctions/symlinks para o hub e algumas ferramentas
-     de busca não as atravessam: prefira sempre o caminho real resolvido em
-     `AI_SKILLS_HOME`. Se o comando não retornar nada, REPORTAR a
-     discrepância e mostrar o comando executado e a raiz resolvida — NUNCA
-     concluir que não há lições sem confirmar com o comando acima.
+     Sem `AI_SKILLS_HOME`, o trecho acima acha a pasta de skills do cliente em
+     uso e **resolve o alvo real do link** — não troque caminho à mão. Buscar
+     direto na pasta do cliente devolve zero: cada skill ali é um symlink que
+     `-Recurse` e `find` não atravessam. Se o comando não retornar nada,
+     REPORTAR a discrepância e mostrar o comando executado e a raiz resolvida —
+     NUNCA concluir que não há lições sem confirmar com o comando acima.
    - "consolide a skill X" = curadoria: dedup, promover maduras (`hits >= 3`),
      arquivar mortas, reescrever confusas.
    - "aprenda com isso" = registrar imediatamente a lição do erro/correção
