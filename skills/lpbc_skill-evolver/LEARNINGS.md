@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 22 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 22 · Última evolução: 2026-12-30
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -99,11 +99,14 @@ Nunca colocar texto acentuado como agulha de busca num script passado por
 heredoc a `python -` no Windows, porque a entrada padrão é lida em cp1252 e a
 agulha corrompida casa zero vezes; grave o script em arquivo com `# -*- coding:
 utf-8 -*-` e rode-o pelo caminho.
-### L-023 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
-Sempre reler o verificador antes de escrever a marcação que ele deve aceitar,
-porque ele lê estruturas parciais: a nota de portabilidade era casada só na
-primeira linha, então 28 notas corretas não declararam nada e os `~/.codex/`
-delas viraram marcas novas — a nota piorou o placar antes de melhorá-lo.
+### L-023 🟡 [hits: 2] [criada: 2026-12-29] [último hit: 2026-12-30]
+Sempre reler o verificador antes de escrever a marcação que ele deve aceitar
+e antes de crer no zero que ele reporta, porque ele lê estruturas parciais: a
+nota de portabilidade era casada só na primeira linha, então 28 notas corretas
+não declararam nada e os `~/.codex/` delas viraram marcas novas — a nota
+piorou o placar antes de melhorá-lo; e `find_missing.py`, que só casa links
+markdown `](../x/SKILL.md)` e crases `` `lpbc_x` ``, reportou "ausentes do
+hub: 0" com 373 caminhos upstream quebrados no acervo.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
