@@ -1055,3 +1055,32 @@ Persegui-las exigiria lista de nomes, que criaria falso negativo em `/eval` e
 
 **Decisão do usuário (2026-12-29):** scripts de análise e de aplicação passam a
 ser escritos em Python, rodados pelo Document Lab, não em PowerShell.
+
+## 2026-12-29 — convenção aplicada às skills de comando próprio
+
+Seis skills embrulham trabalho próprio atrás de um slash: `a11y-audit`,
+`code-to-prd`, `self-eval`, `adversarial-reviewer`, `claude-api` e
+`security-guidance`. O caminho portável de cada uma é curto e real — os dois
+scripts, o nome da própria skill, o subcomando em prosa — então a convenção
+coube direto. **Cinco ficaram `declarado`.**
+
+`security-guidance` é a exceção declarada: é um hook `PreToolUse` do Claude
+Code, `/plugin install` é comando do próprio Claude Code, e os `~/.claude/...`
+são estado que o hook dela escreve. Nomear pasta por cliente seria ficção,
+porque o hook não roda em lugar nenhum fora do Claude Code; a nota manda ler o
+catálogo de anti-padrões e aplicá-lo à mão.
+
+`claude-api` segue `implicito` com 8 marcas de `WebFetch` — ferramenta do
+cliente, não comando com script atrás, e essa classe ainda não tem convenção.
+
+O lint ganhou a regra de fence: a prosa que introduz um bloco vale para todas
+as linhas dentro dele, como já valia para o cabeçalho de tabela. Medida antes
+e depois nas 483: **o placar não se moveu**, então nenhuma skill estava sendo
+acusada à toa.
+
+Três enganos meus nesta etapa, todos pegos por conferir o resultado em vez de
+confiar na aplicação: escrevi "where **the command** is registered" em vez de
+`where registered`; parti `where registered` no fim da linha; e deixei
+`Portable (any client)` a 4 linhas do bloco, fora da janela de 3.
+
+Placar do hub: **122 → 105 skills `implicito`**, 69 → 74 `declarado`.
