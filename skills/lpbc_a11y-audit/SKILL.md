@@ -5,6 +5,8 @@ description: "Accessibility audit skill for scanning, fixing, and verifying WCAG
 
 # Accessibility Audit
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 WCAG 2.2 Accessibility Audit and Remediation Skill
 
 ## Description

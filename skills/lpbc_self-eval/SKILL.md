@@ -6,6 +6,8 @@ license: "MIT"
 
 # Self-Eval: Honest Work Evaluation
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ultrathink
 
 **Tier:** STANDARD

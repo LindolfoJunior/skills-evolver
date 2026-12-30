@@ -21,6 +21,8 @@ Reverse-engineer any frontend, backend, or fullstack codebase into a complete Pr
 
 # Code → PRD: Reverse-Engineer Any Codebase into Product Requirements
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 ## Features
 
 - **3-phase workflow**: global scan → page-by-page analysis → structured document generation

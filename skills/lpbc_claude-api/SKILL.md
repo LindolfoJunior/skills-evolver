@@ -6,6 +6,8 @@ license: Complete terms in LICENSE.txt
 
 # Building LLM-Powered Applications with Claude
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 This skill helps you build LLM-powered applications with Claude. Choose the right surface based on your needs, detect the project language, then read the relevant language-specific documentation.
 
 ## Before You Start
