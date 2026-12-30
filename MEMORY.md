@@ -1084,3 +1084,45 @@ confiar na aplicação: escrevi "where **the command** is registered" em vez de
 `Portable (any client)` a 4 linhas do bloco, fora da janela de 3.
 
 Placar do hub: **122 → 105 skills `implicito`**, 69 → 74 `declarado`.
+
+## 2026-12-29 — caminhos de cliente: 28 skills, quatro tratamentos
+
+Não eram 15. O número vinha do levantamento das 66, onde contei skills que
+*têm* marca de caminho; pelo lint são **28** — 3 só de caminho, 25 misturadas
+com comandos `/cs:`, que seguem travados.
+
+E não dava para repetir o tratamento das 38, porque **metade compartilha um
+armazenamento só**: `~/.claude/company-context.md` é declarado "single source of
+truth for all C-suite skills. Do not move it", e o layout sob
+`~/.claude/decisions/` é canônico para a suíte inteira, definido pela
+`lpbc_agent-protocol`. Repetir o mapeamento por cliente em cada uma é como se
+fragmenta um armazenamento compartilhado — foi o erro cometido em
+`.claude/product-marketing-context.md`. A `lpbc_site-architecture` lê esse mesmo
+caminho do marketing.
+
+Os quatro tratamentos:
+
+| Tier | Skills | Nota |
+|---|---|---|
+| Dono do armazenamento | `cs-onboard`, `agent-protocol` | declara o mapeamento uma vez |
+| Irmã da suíte | 12 | aponta para o dono |
+| Estrutura só do Claude Code | 6 | diz que não há equivalente |
+| Caminho independente | 7 | mapeamento simples, como nas 38 |
+| Canônico do marketing | `site-architecture` | aponta para `marketing-context` |
+
+`.claude/projects/`, `.claude/rules/` e `.claude/workflows/` são do próprio
+Claude Code e não têm equivalente: a nota manda trabalhar a partir da sessão em
+mãos, em vez de inventar pasta.
+
+**Defeito do lint que isso revelou:** a nota era casada só na primeira linha,
+mas os nomes dos clientes caem na segunda ou terceira. As 28 notas corretas não
+declararam nada e os `~/.codex/` delas viraram marcas novas — `boardroom` subiu
+de 23 para 24. Uma citação é uma estrutura só, como tabela e fence; o padrão
+agora vai até o fim dela. Registrado como L-023.
+
+Ferramenta nova: `tools/skill-audit/inspect_paths.py`, que imprime todo caminho
+de uma skill junto de qualquer afirmação de canonicidade por perto. Foi ela que
+pegou a suíte C-level.
+
+Placar: marcas não declaradas nas 28 de **306 → 207**; hub de **105 → 102**
+`implicito` e **74 → 77** `declarado`.
