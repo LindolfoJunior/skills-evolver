@@ -394,5 +394,5 @@ const example = "code here";
 
 ## Related Skills
 
-- **Jira Expert** (`project-management/jira-expert/`) — Jira issue macros and linking complement Confluence docs
-- **Atlassian Templates** (`project-management/atlassian-templates/`) — Template patterns for Confluence content creation
+- **Jira Expert** (`lpbc_jira-expert`) — Jira issue macros and linking complement Confluence docs
+- **Atlassian Templates** (`lpbc_atlassian-templates`) — Template patterns for Confluence content creation

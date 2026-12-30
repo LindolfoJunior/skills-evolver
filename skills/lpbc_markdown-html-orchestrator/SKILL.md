@@ -35,7 +35,7 @@ This orchestrator forks context, classifies the input markdown deterministically
 
 ## Routing logic (deterministic)
 
-Two-signal threshold pattern lifted from `research-ops/skills/research-ops-skills/SKILL.md`. Filename hint = 2 points; each content signal = 1 point. Silent-route allowed when winner ≥ 3 AND (runner-up = 0 OR winner ≥ 2× runner-up). Below threshold → one clarifying question with a recommended answer.
+Two-signal threshold pattern lifted from `../lpbc_research-ops-skills/SKILL.md`. Filename hint = 2 points; each content signal = 1 point. Silent-route allowed when winner ≥ 3 AND (runner-up = 0 OR winner ≥ 2× runner-up). Below threshold → one clarifying question with a recommended answer.
 
 ### Signal table
 
@@ -101,7 +101,7 @@ Walk these one at a time, with a recommended answer per question, citing the can
 4. **Where does the output save, and will it overwrite anything?**
    Recommended: the configured `default_output_dir` with `--on-collision suffix`. Canon: Matt Pocock `handoff` skill — never silently overwrite a working artifact.
 5. **Document type confidence — silent-route or one question?**
-   Recommended: silent-route only when the classifier's verdict is one of `document/review/slides` AND `silent_route_allowed: true`. Otherwise ask. Canon: research-ops two-signal threshold (`research-ops/skills/research-ops-skills/SKILL.md` §"Routing logic").
+   Recommended: silent-route only when the classifier's verdict is one of `document/review/slides` AND `silent_route_allowed: true`. Otherwise ask. Canon: research-ops two-signal threshold (`../lpbc_research-ops-skills/SKILL.md` §"Routing logic").
 
 Never run a sub-skill before the lane is locked.
 
@@ -114,7 +114,7 @@ Never run a sub-skill before the lane is locked.
 
 ## Non-goals
 
-- Not a landing-page generator (use `marketing/landing/`).
+- Not a landing-page generator (use `lpbc_landing`).
 - Not an interactive prompt-tuning playground (use Anthropic's official `playground` plugin).
 - Not a static-site generator (no multi-file output, no site index).
 - Not a PDF generator (slides use `@media print`; user prints from browser).
@@ -123,8 +123,8 @@ Never run a sub-skill before the lane is locked.
 ## Distinct from
 
 - **Anthropic Playground plugin** (`/playground`, where registered) — builds interactive controls (sliders, knobs, drag-drop) for prompt tuning, with a copy-prompt-back loop. This plugin converts existing markdown documents to HTML. Different tools for different jobs.
-- **`marketing/landing/`** — generates landing pages from scratch (Phase-0 intake → 3 sections → branded TSX/HTML). This plugin converts an existing markdown file you already have.
-- **`engineering/handoff/` + `productivity/handoff/`** — preserve session continuity between Claude conversations. Different artifact type (handoff brief vs. document conversion).
+- **`lpbc_landing`** — generates landing pages from scratch (Phase-0 intake → 3 sections → branded TSX/HTML). This plugin converts an existing markdown file you already have.
+- **`lpbc_handoff` + `lpbc_handoff`** — preserve session continuity between Claude conversations. Different artifact type (handoff brief vs. document conversion).
 
 ## Output artifacts
 
@@ -146,8 +146,8 @@ Never run a sub-skill before the lane is locked.
 ## References
 
 - Spec: Thariq Shihipar — "Claude Code HTML output" (Medium, 2026)
-- Forking pattern: `research-ops/skills/research-ops-skills/SKILL.md` (`context: fork`, two-signal routing)
-- Customization pattern: `research-ops/skills/clinical-research/scripts/` (`onboard.py`, `config_loader.py`)
+- Forking pattern: `../lpbc_research-ops-skills/SKILL.md` (`context: fork`, two-signal routing)
+- Customization pattern: `../lpbc_clinical-research/scripts/` (`onboard.py`, `config_loader.py`)
 - Brand palette math: `marketing/landing/skills/landing/scripts/brand_palette_validator.py` (WCAG + HSL derive)
 - Information-density canon: Tufte; Shihipar's `thariqs.github.io/html-effectiveness/` gallery; Wattenberger interactive essays; Maggie Appleton digital gardens
 

@@ -166,11 +166,11 @@ Never run a sub-skill until the lane-defining decision is locked.
 
 ## Distinct from
 
-- **`business-growth/sales-engineer`** — that's the **technical sale** (demos, POCs). Commercial is **economic shape** of the deal.
-- **`business-growth/revenue-operations`** — that's **process** (lead routing, SDR motion). Commercial is **per-deal economics + policy**.
-- **`business-growth/contract-and-proposal-writer`** — that's **authoring** prose. Commercial is **decision logic + structured response**.
-- **`c-level-advisor/cro-advisor`** — that's strategic CRO judgment ("when do we hire VP Sales?"). Commercial is tactical ("approve this discount").
-- **`finance/financial-analysis`** — that's **close + report**. Commercial is **forecast + per-deal economics**.
+- **`lpbc_sales-engineer`** — that's the **technical sale** (demos, POCs). Commercial is **economic shape** of the deal.
+- **`lpbc_revenue-operations`** — that's **process** (lead routing, SDR motion). Commercial is **per-deal economics + policy**.
+- **`lpbc_contract-and-proposal-writer`** — that's **authoring** prose. Commercial is **decision logic + structured response**.
+- **`lpbc_cro-advisor`** — that's strategic CRO judgment ("when do we hire VP Sales?"). Commercial is tactical ("approve this discount").
+- **`lpbc_financial-analyst`** — that's **close + report**. Commercial is **forecast + per-deal economics**.
 
 ## Output artifacts
 

@@ -33,9 +33,9 @@ The skill emits **per-channel verdicts** (DOUBLE-DOWN / MAINTAIN / DEFUND / EXIT
 
 **Do not use for:**
 - Designing partner tiers, joint GTM motion, revshare splits → `lpbc_partnerships-architect`
-- SDR-to-AE routing, lead scoring, MQL definitions → `business-growth/revenue-operations`
-- Strategic CRO decisions ("should we hire a VP Sales?", comp plan design) → `c-level-advisor/cro-advisor`
-- Quarterly close, GAAP revenue recognition, channel-level P&L for historical reporting → `finance/financial-analysis`
+- SDR-to-AE routing, lead scoring, MQL definitions → `lpbc_revenue-operations`
+- Strategic CRO decisions ("should we hire a VP Sales?", comp plan design) → `lpbc_cro-advisor`
+- Quarterly close, GAAP revenue recognition, channel-level P&L for historical reporting → `lpbc_financial-analyst`
 - Per-deal discount approval → `lpbc_deal-desk`
 - Pricing model design → `lpbc_pricing-strategist`
 

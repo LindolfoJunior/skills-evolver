@@ -21,7 +21,7 @@ Strategic data leadership for startup CDOs and founders without one. **Four deci
 3. **What is our customer data worth?** — strategic value + M&A multiplier + productization paths
 4. **What data role do we hire next?** — stage-to-role map, centralize-vs-embed trigger
 
-This skill does **not** cover tactical data engineering. For schema design, observability, query optimization, RAG, or ML platform implementation, see `engineering/database-designer/`, `engineering/observability-designer/`, `engineering/data-quality-auditor/`, `engineering/sql-database-assistant/`, `engineering/rag-architect/`, `engineering/llm-cost-optimizer/`.
+This skill does **not** cover tactical data engineering. For schema design, observability, query optimization, RAG, or ML platform implementation, see `lpbc_database-designer`, `lpbc_observability-designer`, `lpbc_data-quality-auditor`, `lpbc_sql-database-assistant`, `lpbc_rag-architect`, `lpbc_llm-cost-optimizer`.
 
 ## Keywords
 
@@ -182,14 +182,14 @@ python scripts/data_product_strategy_picker.py profile.json
 
 ## Adjacent Skills
 
-- `c-level-advisor/skills/cto-advisor/` — architecture capacity, scaling cliffs
-- `c-level-advisor/skills/ciso-advisor/` — data security, threat modeling for productized data
-- `c-level-advisor/skills/general-counsel-advisor/` — contractual constraints, DPA, training-data rights
-- `c-level-advisor/skills/cfo-advisor/` — build-vs-buy TCO, M&A valuation math
-- `c-level-advisor/skills/chro-advisor/` — data team hiring, leveling, comp
-- `engineering/skills/database-designer/` — tactical schema design
-- `engineering/skills/rag-architect/` — tactical AI/RAG implementation
-- `engineering/llm-cost-optimizer/` — model cost management
+- `lpbc_cto-advisor` — architecture capacity, scaling cliffs
+- `lpbc_ciso-advisor` — data security, threat modeling for productized data
+- `lpbc_general-counsel-advisor` — contractual constraints, DPA, training-data rights
+- `lpbc_cfo-advisor` — build-vs-buy TCO, M&A valuation math
+- `lpbc_chro-advisor` — data team hiring, leveling, comp
+- `lpbc_database-designer` — tactical schema design
+- `lpbc_rag-architect` — tactical AI/RAG implementation
+- `lpbc_llm-cost-optimizer` — model cost management
 
 ## References
 

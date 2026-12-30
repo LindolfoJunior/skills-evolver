@@ -256,6 +256,6 @@ You are likely reviewing code you just wrote or just read. Your brain (weights) 
 
 ## Cross-References
 
-- Related: `engineering-team/senior-security` — deep security analysis
-- Related: `engineering-team/code-reviewer` — general code quality review
+- Related: `lpbc_senior-security` — deep security analysis
+- Related: `lpbc_code-reviewer` — general code quality review
 - Complementary: `ra-qm-team/` — quality management workflows

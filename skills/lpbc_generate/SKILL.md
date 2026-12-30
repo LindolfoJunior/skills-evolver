@@ -48,15 +48,15 @@ Check `templates/` in this plugin for matching patterns:
 | If testing... | Load template from |
 |---|---|
 | Login/auth flow | `../lpbc_pw/templates/auth/login.md` |
-| CRUD operations | `templates/crud/` |
-| Checkout/payment | `templates/checkout/` |
-| Search/filter UI | `templates/search/` |
-| Form submission | `templates/forms/` |
-| Dashboard/data | `templates/dashboard/` |
-| Settings page | `templates/settings/` |
-| Onboarding flow | `templates/onboarding/` |
-| API endpoints | `templates/api/` |
-| Accessibility | `templates/accessibility/` |
+| CRUD operations | `../lpbc_pw/templates/crud/` |
+| Checkout/payment | `../lpbc_pw/templates/checkout/` |
+| Search/filter UI | `../lpbc_pw/templates/search/` |
+| Form submission | `../lpbc_pw/templates/forms/` |
+| Dashboard/data | `../lpbc_pw/templates/dashboard/` |
+| Settings page | `../lpbc_pw/templates/settings/` |
+| Onboarding flow | `../lpbc_pw/templates/onboarding/` |
+| API endpoints | `../lpbc_pw/templates/api/` |
+| Accessibility | `../lpbc_pw/templates/accessibility/` |
 
 Adapt the template to the specific app — replace `{{placeholders}}` with actual selectors, URLs, and data.
 

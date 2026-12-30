@@ -16,7 +16,7 @@ Turn a natural-language project specification into a complete, runnable starter 
 - User says "build me an app that...", "scaffold this", "bootstrap a project"
 - User wants a working starter repo, not just a file tree
 
-**Not this skill** when the user wants a SaaS app with Stripe + Auth specifically — use `product-team/saas-scaffolder` instead.
+**Not this skill** when the user wants a SaaS app with Stripe + Auth specifically — use `lpbc_saas-scaffolder` instead.
 
 ## Core Workflow
 
@@ -270,10 +270,10 @@ Ask the user after MVP: "Core is working. Want me to add auth/polish/deploy next
 
 ## Cross-References
 
-- Related: `product-team/saas-scaffolder` — SaaS-specific scaffolding (Next.js + Stripe + Auth)
-- Related: `engineering/spec-driven-workflow` — spec-first development methodology
-- Related: `engineering/database-designer` — database schema design patterns
-- Related: `engineering-team/senior-fullstack` — full-stack implementation patterns
+- Related: `lpbc_saas-scaffolder` — SaaS-specific scaffolding (Next.js + Stripe + Auth)
+- Related: `lpbc_spec-driven-workflow` — spec-first development methodology
+- Related: `lpbc_database-designer` — database schema design patterns
+- Related: `lpbc_senior-fullstack` — full-stack implementation patterns
 
 ## More in this skill
 

@@ -73,11 +73,11 @@ What that demands of a Business & Growth deliverable:
   message leaving the organization waits for the user's explicit yes.
 - **Separate the signal from the gate.** The thing that triggers a pass is not
   the thing that accepts it; verification is independent of the actor.
-This plugin bundles **4 skills** (this router is the 5th folder under `business-growth/skills/`). Each skill is self-contained.
+This plugin bundles **4 skills** (this router is the 5th folder under `skills/`). Each skill is self-contained.
 
 ## Routing table
 
-Match the request, then load `business-growth/skills/<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
+Match the request, then load `../lpbc_<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
 
 | Request signals | Skill | Path |
 |---|---|---|
@@ -90,7 +90,7 @@ Match the request, then load `business-growth/skills/<skill>/SKILL.md`. If multi
 
 ```bash
 # Example: route an account-health request
-cat business-growth/skills/customer-success-manager/SKILL.md
+cat ../lpbc_customer-success-manager/SKILL.md
 python3 business-growth/skills/customer-success-manager/scripts/health_score_calculator.py --help
 ```
 

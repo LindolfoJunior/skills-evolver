@@ -46,7 +46,7 @@ python ../lpbc_cto-advisor/scripts/team_scaling_calculator.py
 ### 5. SLO / Reliability
 **What are the SLOs for this system and what's the current error budget burn?**
 - Without an SLO, you can't reason about reliability tradeoffs.
-- See `engineering/slo-architect` for SLO design.
+- See `lpbc_slo-architect` for SLO design.
 
 ### 6. Security & Compliance Surface
 **What does this expose, and has cs-ciso-advisor signed off?**

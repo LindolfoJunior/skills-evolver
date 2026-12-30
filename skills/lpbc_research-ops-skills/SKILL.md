@@ -161,7 +161,7 @@ Each sub-skill has its **own** question set (clinical: area/alpha/power/dropout/
 
 ## Autoresearch handoff (isolated, opt-in)
 
-Each sub-skill ships its own `skills/<sub-skill>/scripts/ar_evaluator.py` — an **isolated** bridge to `engineering/autoresearch-agent`. Invoke autoresearch **only when the user explicitly asks** to "optimize", "improve", or "run a loop". The handoff is per-skill (no shared coupling): the loop edits the skill's input file and the evaluator scores it (clinical → `feasibility_composite` higher; finance → `runway_months` higher; market → `tam_divergence` lower; product → `validated_insights` higher). Never auto-start a loop; never let the loop edit the evaluator.
+Each sub-skill ships its own `skills/<sub-skill>/scripts/ar_evaluator.py` — an **isolated** bridge to `lpbc_autoresearch-agent`. Invoke autoresearch **only when the user explicitly asks** to "optimize", "improve", or "run a loop". The handoff is per-skill (no shared coupling): the loop edits the skill's input file and the evaluator scores it (clinical → `feasibility_composite` higher; finance → `runway_months` higher; market → `tam_divergence` lower; product → `validated_insights` higher). Never auto-start a loop; never let the loop edit the evaluator.
 
 ## Assumptions
 
@@ -179,8 +179,8 @@ Each sub-skill ships its own `skills/<sub-skill>/scripts/ar_evaluator.py` — an
 
 - **`research/` (academic)** — that domain **finds** literature, grants, and patents. This domain **plans, funds, scopes, and synthesizes** research.
 - **`ra-qm-team`** — that's **regulatory/QM submission** (ISO 13485/14971, MDR, FDA 510(k)/PMA/QSR). clinical-research designs the **study**; it routes submission out to ra-qm-team.
-- **`finance/financial-analysis`** — that's **corporate close + valuation**. research-finance manages **R&D program/portfolio spend**.
-- **`research/grants`** — that's **funding discovery**. research-finance manages **money already won**.
+- **`lpbc_financial-analyst`** — that's **corporate close + valuation**. research-finance manages **R&D program/portfolio spend**.
+- **`lpbc_grants`** — that's **funding discovery**. research-finance manages **money already won**.
 - **`product-team`** — that's **persona/journey artifacts, discovery sprints, and live A/B experiments**. product-research is the **method + repository discipline**.
 - **`marketing-skill`** — that's **campaign analytics and demand-gen**. market-research is **upstream methodology**.
 

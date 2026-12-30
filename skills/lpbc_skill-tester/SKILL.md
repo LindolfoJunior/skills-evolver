@@ -16,7 +16,7 @@ Meta-skill that validates, tests, and scores skills in this repository. Four too
 3. **`scripts/quality_scorer.py`** — multi-dimensional scoring with letter grade
 4. **`scripts/security_scorer.py`** — security posture scoring (also available via `quality_scorer.py --include-security`)
 
-> **Scope note:** this skill's tier line-count minimums measure *legacy* skills. For authoring *new* skills, `engineering/write-a-skill` (SKILL.md under ~100 lines, Matt Pocock doctrine) is the binding standard — do not pad a new skill to satisfy a tier minimum here.
+> **Scope note:** this skill's tier line-count minimums measure *legacy* skills. For authoring *new* skills, `lpbc_write-a-skill` (SKILL.md under ~100 lines, Matt Pocock doctrine) is the binding standard — do not pad a new skill to satisfy a tier minimum here.
 
 ## Quick Start (exact, runnable from repo root)
 

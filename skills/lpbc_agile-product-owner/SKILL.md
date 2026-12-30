@@ -405,5 +405,5 @@ Story is complete when:
 
 ## Related Skills
 
-- **Scrum Master** (`project-management/scrum-master/`) — Velocity data and sprint ceremonies complement backlog management
-- **Product Manager Toolkit** (`product-team/product-manager-toolkit/`) — RICE prioritization feeds backlog ordering
+- **Scrum Master** (`lpbc_scrum-master`) — Velocity data and sprint ceremonies complement backlog management
+- **Product Manager Toolkit** (`lpbc_product-manager-toolkit`) — RICE prioritization feeds backlog ordering

@@ -223,5 +223,5 @@ See `references/examples/sample_growth_okrs.json` for a complete example.
 
 ## Related Skills
 
-- **Senior PM** (`project-management/senior-pm/`) — Portfolio management and risk analysis inform strategic planning
-- **Competitive Teardown** (`product-team/competitive-teardown/`) — Competitive intelligence feeds product strategy
+- **Senior PM** (`lpbc_senior-pm`) — Portfolio management and risk analysis inform strategic planning
+- **Competitive Teardown** (`lpbc_competitive-teardown`) — Competitive intelligence feeds product strategy

@@ -105,7 +105,7 @@ python product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py
 
 - Agent: `cs-cpo-advisor` — persona wrapper not promoted to the hub; the skill below covers this role
 - Skill: [`lpbc_cpo-advisor`](../lpbc_cpo-advisor/SKILL.md)
-- Execution: `product-team/skills/product-manager-toolkit/`
+- Execution: `lpbc_product-manager-toolkit`
 
 ---
 

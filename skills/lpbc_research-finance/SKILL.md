@@ -33,7 +33,7 @@ Invoke this skill when:
 - Finance asks whether a development cost can be capitalized and you need a defensible first routing.
 - You are preparing a portfolio review and need per-program burn consistency.
 
-**Do NOT use this skill to**: run corporate DCF / valuation / close (use `finance/financial-analysis`), discover or position grants (use `research/grants`), or make the final accounting determination (that is the controller's + auditor's call — this tool only routes).
+**Do NOT use this skill to**: run corporate DCF / valuation / close (use `lpbc_financial-analyst`), discover or position grants (use `lpbc_grants`), or make the final accounting determination (that is the controller's + auditor's call — this tool only routes).
 
 ## Workflow
 
@@ -68,7 +68,7 @@ Answers are saved to `~/.config/research-ops/research-finance.json` (global) or 
 
 ## Optimize with autoresearch (opt-in)
 
-This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize" / "extend runway" / "run a loop" does an autoresearch experiment iteratively improve a program plan against this skill's runway metric. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `runway_months: <float>` (higher is better).
+This skill ships an **isolated, opt-in** bridge to `lpbc_autoresearch-agent`. Only when you ask to "optimize" / "extend runway" / "run a loop" does an autoresearch experiment iteratively improve a program plan against this skill's runway metric. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `runway_months: <float>` (higher is better).
 
 ```bash
 # portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
@@ -109,8 +109,8 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 
 | Sibling / neighbor | Scope | Difference |
 |---|---|---|
-| `finance/financial-analysis` | Corporate DCF, ratios, close, rolling forecast, SaaS metrics | That is **company-level**; this is **R&D-program-level** |
-| `research/grants` | NIH funding discovery + positioning | That **finds funding**; this **manages money already won** |
+| `lpbc_financial-analyst` | Corporate DCF, ratios, close, rolling forecast, SaaS metrics | That is **company-level**; this is **R&D-program-level** |
+| `lpbc_grants` | NIH funding discovery + positioning | That **finds funding**; this **manages money already won** |
 | `lpbc_clinical-research` (sibling) | Study design + feasibility + budget gate-check | That **scopes** the study; this **funds + tracks** the program |
 | `ra-qm-team` | Regulatory/QM submission | Unrelated — no financial scope |
 

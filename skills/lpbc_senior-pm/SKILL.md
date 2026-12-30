@@ -404,5 +404,5 @@ Reference: `references/portfolio-kpis.md` for full definitions and measurement g
 
 ## Related Skills
 
-- **Product Strategist** (`product-team/product-strategist/`) — Product OKRs align with portfolio objectives
-- **Scrum Master** (`project-management/scrum-master/`) — Sprint velocity data feeds project health dashboards
+- **Product Strategist** (`lpbc_product-strategist`) — Product OKRs align with portfolio objectives
+- **Scrum Master** (`lpbc_scrum-master`) — Sprint velocity data feeds project health dashboards

@@ -367,13 +367,13 @@ This skill does NOT reimplement scope owned by the POWERFUL-tier specialists. It
 
 | Concern | Fork into |
 |---|---|
-| API contract review | `engineering/skills/api-design-reviewer/` |
-| Database schema design | `engineering/skills/database-designer/` |
-| Reliability / SLO design | `engineering/slo-architect/` |
-| CI/CD pipeline | `engineering/skills/ci-cd-pipeline-builder/` |
-| Performance profiling | `engineering/skills/performance-profiler/` |
-| Pre-commit Karpathy review | `engineering/karpathy-coder/` |
-| Pre-flight architecture grill | `engineering/grill-me/` |
+| API contract review | `lpbc_api-design-reviewer` |
+| Database schema design | `lpbc_database-designer` |
+| Reliability / SLO design | `lpbc_slo-architect` |
+| CI/CD pipeline | `lpbc_ci-cd-pipeline-builder` |
+| Performance profiling | `lpbc_performance-profiler` |
+| Pre-commit Karpathy review | `lpbc_karpathy-coder` |
+| Pre-flight architecture grill | `lpbc_grill-me` |
 
 The `cs-fullstack-engineer` agent (in `agents/engineering/cs-fullstack-engineer.md`) orchestrates these forks via `context: fork`. Invoke it from another agent with `Agent({subagent_type: "cs-fullstack-engineer", prompt: "..."})` or via the slash command `/cs:fullstack-review <your problem>`.
 

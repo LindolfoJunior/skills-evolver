@@ -134,7 +134,7 @@ Save to `.tours/<persona>-<focus>.tour`.
 
 ## Cross-References
 
-- Related: `engineering/codebase-onboarding` — for broader onboarding beyond tours
-- Related: `engineering/pr-review-expert` — for automated PR review workflows
+- Related: `lpbc_codebase-onboarding` — for broader onboarding beyond tours
+- Related: `lpbc_pr-review-expert` — for automated PR review workflows
 - CodeTour extension: [microsoft/codetour](https://github.com/microsoft/codetour)
 - Real-world tours: [coder/code-server](https://github.com/coder/code-server/blob/main/.tours/contributing.tour)

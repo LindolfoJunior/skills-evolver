@@ -61,7 +61,7 @@ If the user hasn't connected Slack, Gmail, Drive, or Calendar, don't stall. Ask 
 
 | Skill | Relationship |
 |-------|-------------|
-| `project-management/senior-pm` | Broader PM scope — status reports feed into PM reporting |
-| `project-management/meeting-analyzer` | Meeting insights can feed into 3P updates and status reports |
-| `project-management/confluence-expert` | Publish comms as Confluence pages for permanent record |
-| `marketing-skill/content-production` | External comms — use for public-facing content, not internal |
+| `lpbc_senior-pm` | Broader PM scope — status reports feed into PM reporting |
+| `lpbc_meeting-analyzer` | Meeting insights can feed into 3P updates and status reports |
+| `lpbc_confluence-expert` | Publish comms as Confluence pages for permanent record |
+| `lpbc_content-production` | External comms — use for public-facing content, not internal |

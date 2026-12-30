@@ -32,9 +32,9 @@ The skill recommends **three forecast numbers + an explicit assumption block**. 
 - You're being asked for a "single number" and you need the structured answer that surfaces the assumption
 
 **Do not use for:**
-- Backward-looking financial close + reporting → `finance/financial-analysis`
-- Strategic financial planning (multi-year, scenario, fundraise) → `c-level-advisor/cfo-advisor`
-- "Should we hire a VP Sales?" / territory design / comp plan → `c-level-advisor/cro-advisor`
+- Backward-looking financial close + reporting → `lpbc_financial-analyst`
+- Strategic financial planning (multi-year, scenario, fundraise) → `lpbc_cfo-advisor`
+- "Should we hire a VP Sales?" / territory design / comp plan → `lpbc_cro-advisor`
 - Setting prices → sibling `lpbc_pricing-strategist` (projects revenue *at* prices already set)
 - Per-deal discount approval → sibling `lpbc_deal-desk`
 
@@ -112,9 +112,9 @@ All scripts: stdlib only. `--help` and `--sample` work on all three.
 
 ## Distinct from
 
-- **`finance/financial-analysis`** — backward-looking financial close, GAAP/IFRS reporting, variance vs. budget. commercial-forecaster is forward-looking pipeline math.
-- **`c-level-advisor/cfo-advisor`** — strategic multi-year financial planning, fundraise scenarios, runway. commercial-forecaster is one input to the CFO, not the strategy.
-- **`c-level-advisor/cro-advisor`** — strategic CRO judgment: "do we hire a VP Sales?", territory design, comp plan, when to add a sales engineer. commercial-forecaster is the math the CRO uses; cro-advisor is the judgment the CRO applies.
+- **`lpbc_financial-analyst`** — backward-looking financial close, GAAP/IFRS reporting, variance vs. budget. commercial-forecaster is forward-looking pipeline math.
+- **`lpbc_cfo-advisor`** — strategic multi-year financial planning, fundraise scenarios, runway. commercial-forecaster is one input to the CFO, not the strategy.
+- **`lpbc_cro-advisor`** — strategic CRO judgment: "do we hire a VP Sales?", territory design, comp plan, when to add a sales engineer. commercial-forecaster is the math the CRO uses; cro-advisor is the judgment the CRO applies.
 - **sibling `lpbc_pricing-strategist`** — sets the price (model + range). commercial-forecaster *projects revenue at those prices*. Pricing comes first; forecast comes after.
 - **sibling `lpbc_deal-desk`** — per-deal scoring + discount approval routing. commercial-forecaster aggregates the pipeline that deal-desk operates on day-by-day.
 

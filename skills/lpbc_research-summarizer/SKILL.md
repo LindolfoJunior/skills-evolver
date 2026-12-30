@@ -23,10 +23,10 @@ Not a generic "summarize this" — a repeatable framework that extracts what mat
 
 This skill summarizes **documents the user already has** (papers, articles, reports pasted or attached). It performs no web search and needs no MCP server. It is NOT:
 
-- `research/litreview` — academic literature *discovery* and review-guide generation (finds papers via Consensus/academic APIs)
-- `research/dossier` — entity due-diligence built from live web research
-- `research/notebooklm` — drives Google's NotebookLM product UI
-- `research/research` — the router for open-ended "research [topic]" requests that require searching
+- `lpbc_litreview` — academic literature *discovery* and review-guide generation (finds papers via Consensus/academic APIs)
+- `lpbc_dossier` — entity due-diligence built from live web research
+- `lpbc_notebooklm` — drives Google's NotebookLM product UI
+- `lpbc_research` — the router for open-ended "research [topic]" requests that require searching
 
 If the user asks you to *find* sources rather than digest supplied ones, route to the research/ domain instead.
 

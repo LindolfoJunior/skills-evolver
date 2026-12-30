@@ -81,7 +81,7 @@ What that demands of a Engineering (advanced tier) deliverable:
 
 ### Claude Code
 ```
-/read engineering/skills/agent-designer/SKILL.md
+/read ../lpbc_agent-designer/SKILL.md
 ```
 
 ### Codex CLI

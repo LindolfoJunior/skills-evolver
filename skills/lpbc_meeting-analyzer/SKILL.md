@@ -249,7 +249,7 @@ Recommend `YYYY-MM-DD - Meeting Name.ext` naming convention for easy chronologic
 
 | Skill | Relationship |
 |-------|-------------|
-| `project-management/senior-pm` | Broader PM scope — use for project planning, risk, stakeholders |
-| `project-management/scrum-master` | Agile ceremonies — pairs with meeting-analyzer for retro quality |
-| `project-management/confluence-expert` | Store meeting analysis outputs as Confluence pages |
-| `c-level-advisor/executive-mentor` | Executive communication coaching — complementary perspective |
+| `lpbc_senior-pm` | Broader PM scope — use for project planning, risk, stakeholders |
+| `lpbc_scrum-master` | Agile ceremonies — pairs with meeting-analyzer for retro quality |
+| `lpbc_confluence-expert` | Store meeting analysis outputs as Confluence pages |
+| `lpbc_executive-mentor` | Executive communication coaching — complementary perspective |

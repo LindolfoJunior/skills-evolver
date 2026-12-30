@@ -74,11 +74,11 @@ What that demands of a Project Management deliverable:
   message leaving the organization waits for the user's explicit yes.
 - **Separate the signal from the gate.** The thing that triggers a pass is not
   the thing that accepts it; verification is independent of the actor.
-This plugin bundles **8 PM skills** (this router is the 9th folder under `project-management/skills/`). Each skill is self-contained. The bundled `.mcp.json` wires the Atlassian Remote MCP (`https://mcp.atlassian.com/v1/sse`, OAuth handled by Claude Code).
+This plugin bundles **8 PM skills** (this router is the 9th folder under `skills/`). Each skill is self-contained. The bundled `.mcp.json` wires the Atlassian Remote MCP (`https://mcp.atlassian.com/v1/sse`, OAuth handled by Claude Code).
 
 ## Routing table
 
-Match the request, then load `project-management/skills/<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
+Match the request, then load `../lpbc_<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
 
 | Request signals | Skill | Path |
 |---|---|---|
@@ -95,7 +95,7 @@ Match the request, then load `project-management/skills/<skill>/SKILL.md`. If mu
 
 ```bash
 # Example: route a sprint-health request
-cat project-management/skills/scrum-master/SKILL.md
+cat ../lpbc_scrum-master/SKILL.md
 ls project-management/skills/scrum-master/scripts/
 ```
 

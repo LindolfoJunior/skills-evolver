@@ -75,11 +75,11 @@ What that demands of a Regulatory Affairs & Quality deliverable:
   message leaving the organization waits for the user's explicit yes.
 - **Separate the signal from the gate.** The thing that triggers a pass is not
   the thing that accepts it; verification is independent of the actor.
-This plugin bundles **15 compliance skills** for HealthTech/MedTech organizations (this router is the 16th folder under `ra-qm-team/skills/`). Each skill is self-contained.
+This plugin bundles **15 compliance skills** for HealthTech/MedTech organizations (this router is the 16th folder under `skills/`). Each skill is self-contained.
 
 ## Routing table
 
-Match the request, then load `ra-qm-team/skills/<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
+Match the request, then load `../lpbc_<skill>/SKILL.md`. If multiple rows match, ask one clarifying question first.
 
 | Request signals | Skill | Path |
 |---|---|---|
@@ -103,7 +103,7 @@ Match the request, then load `ra-qm-team/skills/<skill>/SKILL.md`. If multiple r
 
 ```bash
 # Example: route a risk-analysis request
-cat ra-qm-team/skills/risk-management-specialist/SKILL.md
+cat ../lpbc_risk-management-specialist/SKILL.md
 python3 ra-qm-team/skills/risk-management-specialist/scripts/risk_matrix_calculator.py --help
 ```
 

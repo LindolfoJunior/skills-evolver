@@ -36,10 +36,10 @@ does **not** sign the deal. The human, after running this skill, decides.
 - You suspect "partner-sourced" deals are actually your own pipeline being skimmed for margin
 
 **Do not use for:**
-- Technical demos and POCs → `business-growth/sales-engineer`
+- Technical demos and POCs → `lpbc_sales-engineer`
 - Cost-to-serve and ROI math on existing channel → sibling `lpbc_channel-economics`
-- Whole-company revenue strategy → `c-level-advisor/cro-advisor`
-- Acquiring a company instead of partnering → `c-level-advisor/ma-playbook`
+- Whole-company revenue strategy → `lpbc_cro-advisor`
+- Acquiring a company instead of partnering → `lpbc_ma-playbook`
 - Per-deal discount approval inside a signed partner contract → `lpbc_deal-desk`
 
 ## Workflow

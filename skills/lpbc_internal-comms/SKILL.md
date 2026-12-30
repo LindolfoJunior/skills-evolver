@@ -36,8 +36,8 @@ This skill produces the four artifacts above with deterministic logic anchored o
 ## When NOT to use
 
 - Customer-facing launch comms / press release / blog post → `marketing-skill/*`
-- Strategic narrative framing for a transformation arc → `c-level-advisor/internal-narrative`
-- Executive change-strategy design (sponsor coalition, change-saturation analysis) → `c-level-advisor/change-management`
+- Strategic narrative framing for a transformation arc → `lpbc_internal-narrative`
+- Executive change-strategy design (sponsor coalition, change-saturation analysis) → `lpbc_change-management`
 - All-hands deck visual design / slide template → (future skill, not this one)
 - HR policy authoring itself (the legal/compliance text of the new policy) → outside scope; this skill assumes the policy decision is made
 
@@ -96,10 +96,10 @@ cd business-operations/skills/internal-comms && python3 scripts/comms_template_f
 ## Distinct from
 
 - **`marketing-skill/*`** — external / customer-facing comms. Internal-comms is for employees, not press or customers. Different audience, different trust model, different success metric.
-- **`c-level-advisor/internal-narrative`** — strategic narrative framing across quarters / years (the *story arc* of a transformation). Internal-comms is the *tactical authoring* of one announcement within that arc.
-- **`c-level-advisor/change-management`** — executive change strategy: sponsor coalition design, change-saturation analysis, ADKAR diagnostics across portfolio. Internal-comms is the deliverable for one event, not the strategy.
+- **`lpbc_internal-narrative`** — strategic narrative framing across quarters / years (the *story arc* of a transformation). Internal-comms is the *tactical authoring* of one announcement within that arc.
+- **`lpbc_change-management`** — executive change strategy: sponsor coalition design, change-saturation analysis, ADKAR diagnostics across portfolio. Internal-comms is the deliverable for one event, not the strategy.
 - **`business-growth/*`** — outbound sales / customer-success motion. Different audience, different goal.
-- **`engineering/handoff`** — conversation-continuity for AI sessions. Same word "handoff", different domain.
+- **`lpbc_handoff`** — conversation-continuity for AI sessions. Same word "handoff", different domain.
 
 ## Forcing-question library (Matt Pocock grill discipline)
 

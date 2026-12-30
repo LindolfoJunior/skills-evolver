@@ -338,8 +338,8 @@ mcp__atlassian__createIssueLink (cloudId, link type from mcp__atlassian__getIssu
 
 ## Related Skills
 
-- **Confluence Expert** (`project-management/confluence-expert/`) — Documentation complements Jira workflows
-- **Atlassian Admin** (`project-management/atlassian-admin/`) — Permission and user management for Jira projects
+- **Confluence Expert** (`lpbc_confluence-expert`) — Documentation complements Jira workflows
+- **Atlassian Admin** (`lpbc_atlassian-admin`) — Permission and user management for Jira projects
 
 ## More in this skill
 

@@ -105,7 +105,7 @@ Production applications should never read secrets from `.env` files or environme
 3. **Init container** — a Kubernetes init container fetches secrets before the main container starts.
 4. **CSI driver** — secrets mount as a filesystem volume via the Secrets Store CSI Driver.
 
-> **Cross-reference:** See `engineering/secrets-vault-manager` for production vault infrastructure patterns, HA deployment, and disaster recovery procedures.
+> **Cross-reference:** See `lpbc_secrets-vault-manager` for production vault infrastructure patterns, HA deployment, and disaster recovery procedures.
 
 ---
 
@@ -253,8 +253,8 @@ This skill covers env hygiene and secret detection. For deeper coverage of relat
 
 | Skill | Path | Relationship |
 |-------|------|-------------|
-| **Secrets Vault Manager** | `engineering/secrets-vault-manager` | Production vault infrastructure, HA deployment, DR |
-| **Senior SecOps** | `engineering/senior-secops` | Security operations perspective, incident response |
-| **CI/CD Pipeline Builder** | `engineering/ci-cd-pipeline-builder` | Pipeline architecture, secret injection patterns |
-| **Infrastructure as Code** | `engineering/infrastructure-as-code` | Terraform/Pulumi secret backend configuration |
-| **Container Orchestration** | `engineering/container-orchestration` | Kubernetes secret mounting, sealed secrets |
+| **Secrets Vault Manager** | `lpbc_secrets-vault-manager` | Production vault infrastructure, HA deployment, DR |
+| **Senior SecOps** | `lpbc_senior-secops` | Security operations perspective, incident response |
+| **CI/CD Pipeline Builder** | `lpbc_ci-cd-pipeline-builder` | Pipeline architecture, secret injection patterns |
+| **Infrastructure as Code** | `lpbc_terraform-engineer` | Terraform/Pulumi secret backend configuration |
+| **Container Orchestration** | `lpbc_kubernetes-specialist` | Kubernetes secret mounting, sealed secrets |

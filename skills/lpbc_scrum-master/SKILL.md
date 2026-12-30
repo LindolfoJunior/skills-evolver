@@ -216,8 +216,8 @@ Apply stage-specific facilitation (details in `references/team-dynamics-framewor
 
 ## Related Skills
 
-- **Agile Product Owner** (`product-team/agile-product-owner/`) — User stories and backlog feed sprint planning
-- **Senior PM** (`project-management/senior-pm/`) — Portfolio health context informs sprint priorities
+- **Agile Product Owner** (`lpbc_agile-product-owner`) — User stories and backlog feed sprint planning
+- **Senior PM** (`lpbc_senior-pm`) — Portfolio health context informs sprint priorities
 
 ---
 

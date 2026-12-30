@@ -20,7 +20,7 @@ Product researchers, ResearchOps teams, and PMs running discovery need method ri
 
 Three deterministic tools:
 
-1. `study_designer.py` — Maps (research goal × product stage) to an appropriate method and emits a method-matched plan skeleton (objective, participant criteria, guide structure, success criteria). Redirects live A/B to `product-team/experiment-designer`.
+1. `study_designer.py` — Maps (research goal × product stage) to an appropriate method and emits a method-matched plan skeleton (objective, participant criteria, guide structure, success criteria). Redirects live A/B to `lpbc_experiment-designer`.
 2. `saturation_planner.py` — Method-based sample guidance with an explicit **confidence label**: Nielsen problem-discovery (5/segment), Guest et al. thematic saturation (~12), and evaluative coverage. Never claims a prevalence rate from a small-n usability test.
 3. `insight_synthesizer.py` — Clusters coded observations by tag, counts distinct participants, ranks by cross-participant recurrence, and flags any candidate below the source threshold as an **ANECDOTE**, never promoting it to an insight.
 
@@ -33,7 +33,7 @@ Invoke this skill when:
 - You have raw coded observations and need to synthesize insights without over-claiming.
 - You are setting up or auditing a research repository and need the insight-vs-observation discipline.
 
-**Do NOT use this skill to**: generate personas / journey maps (use `product-team/ux-researcher-designer`), plan a discovery sprint or validate an opportunity (use `product-team/product-discovery`), design or analyze a live product A/B experiment (use `product-team/experiment-designer`), or do market sizing / surveys (use the `lpbc_market-research` sibling).
+**Do NOT use this skill to**: generate personas / journey maps (use `lpbc_ux-researcher-designer`), plan a discovery sprint or validate an opportunity (use `lpbc_product-discovery`), design or analyze a live product A/B experiment (use `lpbc_experiment-designer`), or do market sizing / surveys (use the `lpbc_market-research` sibling).
 
 ## Workflow
 
@@ -68,7 +68,7 @@ Answers are saved to `~/.config/research-ops/product-research.json` (global) or 
 
 ## Optimize with autoresearch (opt-in)
 
-This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize the synthesis" / "run a loop" does an autoresearch experiment iteratively refine the coding/clustering of a fixed evidence set so more cross-participant patterns surface. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `validated_insights: <int>` (higher is better). It optimizes the **coding**, never fabricates evidence.
+This skill ships an **isolated, opt-in** bridge to `lpbc_autoresearch-agent`. Only when you ask to "optimize the synthesis" / "run a loop" does an autoresearch experiment iteratively refine the coding/clustering of a fixed evidence set so more cross-participant patterns surface. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `validated_insights: <int>` (higher is better). It optimizes the **coding**, never fabricates evidence.
 
 ```bash
 # portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
@@ -109,9 +109,9 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 
 | Neighbor | Scope | Difference |
 |---|---|---|
-| `product-team/ux-researcher-designer` | Personas, journey maps, usability frameworks tied to design output | That produces **artifacts**; this is **method + repository discipline** |
-| `product-team/product-discovery` | Opportunity validation, discovery-sprint planning | That plans **discovery sprints**; this designs and synthesizes the **research** |
-| `product-team/experiment-designer` | Live product A/B hypothesis + sample size | That runs **live experiments**; this runs **qualitative/evaluative research** |
+| `lpbc_ux-researcher-designer` | Personas, journey maps, usability frameworks tied to design output | That produces **artifacts**; this is **method + repository discipline** |
+| `lpbc_product-discovery` | Opportunity validation, discovery-sprint planning | That plans **discovery sprints**; this designs and synthesizes the **research** |
+| `lpbc_experiment-designer` | Live product A/B hypothesis + sample size | That runs **live experiments**; this runs **qualitative/evaluative research** |
 | `lpbc_market-research` (sibling) | Market sizing, surveys, segmentation | That studies **the market**; this studies **users** |
 
 ## Quick examples

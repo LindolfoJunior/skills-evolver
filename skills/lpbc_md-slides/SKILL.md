@@ -87,7 +87,7 @@ python3 markdown-html/skills/md-slides/scripts/deck_html_renderer.py \
 
 - **`lpbc_md-document`** — that's one continuous document. This is N discrete slides.
 - **`lpbc_md-review`** — that renders diff hunks + annotations. This renders prose slides.
-- **`marketing/landing/`** — that's a landing page, not a deck.
+- **`lpbc_landing`** — that's a landing page, not a deck.
 - **Keynote / PowerPoint** — those are graphic-design tools. This is for markdown-authored decks projected from a browser.
 
 ## Output artifact

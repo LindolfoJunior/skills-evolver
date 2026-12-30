@@ -50,7 +50,7 @@ The throughput-first VPE pressure-tests any plan touching eng operations. Six qu
 **Level 1-5; aim for Level 3 at growth stage.**
 - On-call rotation ≥ 6 people
 - Severity-defined incident response with blameless postmortems
-- SLOs on customer-facing services (pair with `engineering/slo-architect/`)
+- SLOs on customer-facing services (pair with `lpbc_slo-architect`)
 - Continuous deployment OR scheduled — not "usually one, sometimes the other"
 
 ### 6. Are we adding a VPE separately, or is CTO doing both?

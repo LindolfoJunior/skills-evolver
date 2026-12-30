@@ -33,7 +33,7 @@ Invoke this skill when:
 - A study plan needs a feasibility read before a phase-gate review.
 - You are pressure-testing whether the planned enrollment is achievable given the eligible population and sites.
 
-**Do NOT use this skill to**: prepare a regulatory submission or clinical evaluation report (use `ra-qm-team`), find or position a grant (use `research/grants`), design a live product A/B experiment (use `product-team/experiment-designer`), or replace a biostatistician's final sample-size justification.
+**Do NOT use this skill to**: prepare a regulatory submission or clinical evaluation report (use `ra-qm-team`), find or position a grant (use `lpbc_grants`), design a live product A/B experiment (use `lpbc_experiment-designer`), or replace a biostatistician's final sample-size justification.
 
 ## Workflow
 
@@ -68,7 +68,7 @@ Answers are saved to `~/.config/research-ops/clinical-research.json` (global) or
 
 ## Optimize with autoresearch (opt-in)
 
-This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize" / "run a loop" does an autoresearch experiment iteratively improve a study plan against this skill's own feasibility score. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `feasibility_composite: <0-100>` (higher is better).
+This skill ships an **isolated, opt-in** bridge to `lpbc_autoresearch-agent`. Only when you ask to "optimize" / "run a loop" does an autoresearch experiment iteratively improve a study plan against this skill's own feasibility score. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `feasibility_composite: <0-100>` (higher is better).
 
 ```bash
 # portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
@@ -110,8 +110,8 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 | Sibling / neighbor | Scope | Difference |
 |---|---|---|
 | `ra-qm-team` | ISO 13485 QMS, ISO 14971 risk, EU MDR tech docs + clinical evaluation, FDA 510(k)/PMA/De Novo/QSR submission | That is the **submission**; clinical-research designs the **study** beforehand |
-| `research/grants` | NIH funding discovery + positioning | That **finds funding**; this **designs the trial** |
-| `product-team/experiment-designer` | Live product A/B hypothesis + sample size | That is a **product experiment**; this is a **clinical trial** |
+| `lpbc_grants` | NIH funding discovery + positioning | That **finds funding**; this **designs the trial** |
+| `lpbc_experiment-designer` | Live product A/B hypothesis + sample size | That is a **product experiment**; this is a **clinical trial** |
 | `lpbc_research-finance` (sibling) | R&D program budget + burn | That **funds** the program; this **scopes** the study |
 
 ## Quick examples

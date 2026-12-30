@@ -277,11 +277,11 @@ Surface these issues without being asked when you notice them in context:
 
 | Skill | Relationship |
 |-------|-------------|
-| `engineering/sql-database-assistant` | General SQL patterns — use for non-Snowflake databases |
-| `engineering/database-designer` | Schema design — use for data modeling before Snowflake implementation |
-| `engineering-team/senior-data-engineer` | Broader data engineering — pipelines, Spark, Airflow, data quality |
-| `engineering-team/senior-data-scientist` | Analytics and ML — use alongside Snowpark for feature engineering |
-| `engineering-team/senior-devops` | CI/CD for Snowflake deployments (Terraform, GitHub Actions) |
+| `lpbc_sql-database-assistant` | General SQL patterns — use for non-Snowflake databases |
+| `lpbc_database-designer` | Schema design — use for data modeling before Snowflake implementation |
+| `lpbc_senior-data-engineer` | Broader data engineering — pipelines, Spark, Airflow, data quality |
+| `lpbc_senior-data-scientist` | Analytics and ML — use alongside Snowpark for feature engineering |
+| `lpbc_senior-devops` | CI/CD for Snowflake deployments (Terraform, GitHub Actions) |
 
 ---
 

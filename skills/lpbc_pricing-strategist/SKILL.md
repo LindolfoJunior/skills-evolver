@@ -33,9 +33,9 @@ The skill recommends **a model and a range**. The human picks the number, owns t
 
 **Do not use for:**
 - Per-deal discount approval → `lpbc_deal-desk`
-- Strategic CMO positioning, brand, category creation → `c-level-advisor/cmo-advisor`
-- Whole-company revenue strategy → `c-level-advisor/cro-advisor`
-- Technical-sale enablement → `business-growth/sales-engineer`
+- Strategic CMO positioning, brand, category creation → `lpbc_cmo-advisor`
+- Whole-company revenue strategy → `lpbc_cro-advisor`
+- Technical-sale enablement → `lpbc_sales-engineer`
 
 ## Workflow
 

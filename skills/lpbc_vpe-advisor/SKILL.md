@@ -145,7 +145,7 @@ Production discipline is the operating model that lets the team sleep. Four pill
 - **On-call rotation:** broad enough to avoid burnout (≥ 6 people per rotation; primary + secondary)
 - **Incident response:** runbooks, severity definitions, blameless postmortems
 - **Deployment cadence:** continuous deployment OR scheduled releases; both work; surprise releases don't
-- **SLO discipline:** every customer-facing service has documented SLOs + error budgets (pair with `engineering/slo-architect/`)
+- **SLO discipline:** every customer-facing service has documented SLOs + error budgets (pair with `lpbc_slo-architect`)
 
 See `references/production_discipline.md` for the full operating model.
 
@@ -193,7 +193,7 @@ python ../../skills/lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team
 **Goal:** Confirm operating model can scale through current growth.
 
 1. Inventory: on-call coverage, incident frequency by severity, MTTR trend
-2. Confirm every customer-facing service has SLOs (pair with `engineering/slo-architect/`)
+2. Confirm every customer-facing service has SLOs (pair with `lpbc_slo-architect`)
 3. Review last 5 postmortems — are they blameless? Are action items closed?
 4. Cross-check deployment cadence against DORA verdict
 5. Output: production-discipline maturity score + 90-day improvement plan
@@ -210,13 +210,13 @@ python ../../skills/lpbc_vpe-advisor/scripts/eng_team_structure_designer.py team
 
 ## Adjacent Skills
 
-- `c-level-advisor/skills/cto-advisor/` — Architecture, scaling cliffs, tech debt strategy (CTO decides what to build; VPE decides how to ship)
-- `c-level-advisor/skills/chro-advisor/` — Hiring systems (ladders, bands, leveling rubrics company-wide); VPE owns eng-specific funnel execution
-- `c-level-advisor/skills/coo-advisor/` — Operating cadence company-wide; VPE owns eng-specific cadence
-- `engineering/skills/slo-architect/` — SLO design (tactical; VPE owns the policy that SLOs are required)
-- `engineering/skills/chaos-engineering/` — Chaos experiment design (tactical resilience)
-- `engineering/skills/feature-flags-architect/` — Progressive delivery (tactical deployment)
-- `engineering/skills/kubernetes-operator/` — K8s operator pattern (tactical infra)
+- `lpbc_cto-advisor` — Architecture, scaling cliffs, tech debt strategy (CTO decides what to build; VPE decides how to ship)
+- `lpbc_chro-advisor` — Hiring systems (ladders, bands, leveling rubrics company-wide); VPE owns eng-specific funnel execution
+- `lpbc_coo-advisor` — Operating cadence company-wide; VPE owns eng-specific cadence
+- `lpbc_slo-architect` — SLO design (tactical; VPE owns the policy that SLOs are required)
+- `lpbc_chaos-engineering` — Chaos experiment design (tactical resilience)
+- `lpbc_feature-flags-architect` — Progressive delivery (tactical deployment)
+- `lpbc_kubernetes-operator` — K8s operator pattern (tactical infra)
 - `cs-engineering-lead` agent — Day-to-day incident + on-call coordination (VPE owns the operating model that engineering-lead executes)
 
 ## References

@@ -169,8 +169,8 @@ Navigation: global search, keyboard shortcuts, in-app help.
 
 ## Related Skills
 
-- **Product Strategist** (`product-team/product-strategist/`) — Competitive insights feed OKR and strategy planning
-- **Landing Page Generator** (`product-team/landing-page-generator/`) — Competitive positioning informs landing page messaging
+- **Product Strategist** (`lpbc_product-strategist`) — Competitive insights feed OKR and strategy planning
+- **Landing Page Generator** (`lpbc_landing-page-generator`) — Competitive positioning informs landing page messaging
 
 ## More in this skill
 

@@ -143,13 +143,13 @@ sources. Top eight:
 
 ## Distinct from
 
-- **`c-level-advisor/vpe-advisor`** measures *engineering* throughput
+- **`lpbc_vpe-advisor`** measures *engineering* throughput
   via DORA 4 metrics, story points, deployment frequency, and cycle
   time bottlenecks. It is for engineering teams shipping code. This
   skill is for ops teams handling tickets/cases. Different unit of
   work, different math (Erlang-C vs. DORA), different bottleneck
   (queueing-blind staffing vs. WIP + lead time).
-- **`c-level-advisor/chro-advisor`** does *strategic* workforce
+- **`lpbc_chro-advisor`** does *strategic* workforce
   planning (1-5 year capability portfolios, talent supply, leadership
   succession). This skill does *operational* 0-12 month capacity
   sizing against demand. Per Lawler: conflating them gets you hired
@@ -161,10 +161,6 @@ sources. Top eight:
   *sizes the team around* a known bottleneck. Order of operations:
   process-mapper first → capacity-planner second. Hiring around the
   wrong constraint wastes the hires.
-- **`business-growth/cs-coverage`** (if it exists) sizes Customer
-  Success coverage by ARR/CSM ratio and segment. This skill sizes by
-  queued work volume (tickets, cases, escalations). For a CS team
-  that handles both relationship work AND a ticket queue, run both.
 
 ## Forcing-question library (Matt Pocock grill discipline)
 

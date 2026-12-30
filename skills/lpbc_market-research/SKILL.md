@@ -33,7 +33,7 @@ Invoke this skill when:
 - You have a list of candidate segments and need to know which are real markets vs demographic slices.
 - You are synthesizing competitive intelligence and need a methodological backbone.
 
-**Do NOT use this skill to**: measure a live campaign (attribution, ROAS, CPA → `marketing-skill/campaign-analytics`), build demand-gen / paid-media plans (`marketing-skill/marketing-demand-acquisition`), set positioning / GTM strategy (`marketing-skill/marketing-strategy-pmm`), or set pricing (`commercial/pricing-strategist`).
+**Do NOT use this skill to**: measure a live campaign (attribution, ROAS, CPA → `lpbc_campaign-analytics`), build demand-gen / paid-media plans (`lpbc_marketing-demand-acquisition`), set positioning / GTM strategy (`lpbc_marketing-strategy-pmm`), or set pricing (`lpbc_pricing-strategist`).
 
 ## Workflow
 
@@ -68,7 +68,7 @@ Answers are saved to `~/.config/research-ops/market-research.json` (global) or `
 
 ## Optimize with autoresearch (opt-in)
 
-This skill ships an **isolated, opt-in** bridge to `engineering/autoresearch-agent`. Only when you ask to "optimize" / "reconcile the sizing" / "run a loop" does an autoresearch experiment iteratively reconcile your market model so top-down and bottoms-up triangulate. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `tam_divergence: <fraction>` (**lower** is better).
+This skill ships an **isolated, opt-in** bridge to `lpbc_autoresearch-agent`. Only when you ask to "optimize" / "reconcile the sizing" / "run a loop" does an autoresearch experiment iteratively reconcile your market model so top-down and bottoms-up triangulate. `scripts/ar_evaluator.py` is the ground-truth evaluator; it prints `tam_divergence: <fraction>` (**lower** is better).
 
 ```bash
 # portable (any client): setup_experiment.py from lpbc_autoresearch-agent/scripts/
@@ -109,10 +109,10 @@ Isolated: no hard dependency — autoresearch runs only on demand, and the loop 
 
 | Neighbor | Scope | Difference |
 |---|---|---|
-| `marketing-skill/campaign-analytics` | Attribution, ROAS, CPA, funnel of a live campaign | That **measures spend deployed**; this is **upstream methodology** |
-| `marketing-skill/marketing-demand-acquisition` | Demand-gen, paid media, channel mix | That **runs acquisition**; this **builds the evidence** |
-| `marketing-skill/marketing-strategy-pmm` | Positioning, GTM, category | That **sets strategy**; this **sizes and segments the market** |
-| `commercial/pricing-strategist` | Pricing model + WTP + packaging | That **sets price**; this **sizes the market** |
+| `lpbc_campaign-analytics` | Attribution, ROAS, CPA, funnel of a live campaign | That **measures spend deployed**; this is **upstream methodology** |
+| `lpbc_marketing-demand-acquisition` | Demand-gen, paid media, channel mix | That **runs acquisition**; this **builds the evidence** |
+| `lpbc_marketing-strategy-pmm` | Positioning, GTM, category | That **sets strategy**; this **sizes and segments the market** |
+| `lpbc_pricing-strategist` | Pricing model + WTP + packaging | That **sets price**; this **sizes the market** |
 | `lpbc_product-research` (sibling) | User/product discovery methods | That studies **users**; this studies **the market** |
 
 ## Quick examples

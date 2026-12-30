@@ -528,12 +528,12 @@ This skill does NOT reimplement scope owned by the POWERFUL-tier specialists. It
 
 | Concern | Fork into |
 |---|---|
-| WCAG audit, contrast, screen-reader | `engineering-team/skills/a11y-audit/` |
-| Bundle profiling + runtime perf | `engineering/skills/performance-profiler/` |
-| Cinematic / scroll-storytelling landing | `engineering-team/skills/epic-design/` |
-| Apple HIG (iOS / macOS / visionOS) | `product-team/skills/apple-hig-expert/` |
-| Pre-commit Karpathy review | `engineering/karpathy-coder/` |
-| Pre-flight architecture grill | `engineering/grill-me/` |
+| WCAG audit, contrast, screen-reader | `lpbc_a11y-audit` |
+| Bundle profiling + runtime perf | `lpbc_performance-profiler` |
+| Cinematic / scroll-storytelling landing | `lpbc_epic-design` |
+| Apple HIG (iOS / macOS / visionOS) | `lpbc_apple-hig-expert` |
+| Pre-commit Karpathy review | `lpbc_karpathy-coder` |
+| Pre-flight architecture grill | `lpbc_grill-me` |
 
 The `cs-frontend-engineer` agent orchestrates these forks via `context: fork`. Invoke it from another agent with `Agent({subagent_type: "cs-frontend-engineer", prompt: "..."})` or via `/cs:frontend-review <your problem>`.
 

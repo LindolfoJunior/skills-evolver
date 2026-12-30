@@ -74,11 +74,11 @@ What that demands of a Product deliverable:
   message leaving the organization waits for the user's explicit yes.
 - **Separate the signal from the gate.** The thing that triggers a pass is not
   the thing that accepts it; verification is independent of the actor.
-This plugin bundles **12 product skills** (this router is the 13th folder under `product-team/skills/`). Each skill is self-contained: read its `SKILL.md`, run its `scripts/`, apply its `references/` and `assets/`.
+This plugin bundles **12 product skills** (this router is the 13th folder under `skills/`). Each skill is self-contained: read its `SKILL.md`, run its `scripts/`, apply its `references/` and `assets/`.
 
 ## Routing table
 
-Match the request against the signals below, then load `product-team/skills/<skill>/SKILL.md`. If two or more rows match, ask the user one clarifying question before loading anything.
+Match the request against the signals below, then load `../lpbc_<skill>/SKILL.md`. If two or more rows match, ask the user one clarifying question before loading anything.
 
 | Request signals | Skill | Path |
 |---|---|---|
@@ -99,16 +99,16 @@ Match the request against the signals below, then load `product-team/skills/<ski
 
 ```bash
 # Example: route a prioritization request
-cat product-team/skills/product-manager-toolkit/SKILL.md
+cat ../lpbc_product-manager-toolkit/SKILL.md
 python3 product-team/skills/product-manager-toolkit/scripts/rice_prioritizer.py --help
 ```
 
 ## Related product-team plugins (packaged separately, not in this bundle)
 
-- `product-team/agile-product-owner/` — user stories, sprint capacity
-- `product-team/code-to-prd/` — reverse-engineer a PRD from a codebase
-- `product-team/apple-hig-expert/` — Apple HIG audits (Liquid Glass era)
-- `product-team/research-summarizer/` — document summarization with citation extraction
+- `lpbc_agile-product-owner` — user stories, sprint capacity
+- `lpbc_code-to-prd` — reverse-engineer a PRD from a codebase
+- `lpbc_apple-hig-expert` — Apple HIG audits (Liquid Glass era)
+- `lpbc_research-summarizer` — document summarization with citation extraction
 
 ## Rules
 

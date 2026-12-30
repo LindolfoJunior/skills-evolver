@@ -177,9 +177,9 @@ Never run a sub-skill until the lane-defining decision is locked.
 ## Distinct from
 
 - **`business-growth/*`** — that's the **external sales motion** (CSM, sales engineering, RevOps). BizOps is **internal**.
-- **`c-level-advisor/coo-advisor`** — that's strategic COO judgment ("should we restructure?"). BizOps is tactical ("here's the process map with bottlenecks").
-- **`engineering/slo-architect`** — that's system reliability with SLO/SLI/error budgets. `lpbc_process-mapper` is **business process** reliability, not system reliability.
-- **`engineering/llm-wiki`** — that's a **personal** PKM (Karpathy's pattern). `lpbc_knowledge-ops` is **company-wide** SOP authoring.
+- **`lpbc_coo-advisor`** — that's strategic COO judgment ("should we restructure?"). BizOps is tactical ("here's the process map with bottlenecks").
+- **`lpbc_slo-architect`** — that's system reliability with SLO/SLI/error budgets. `lpbc_process-mapper` is **business process** reliability, not system reliability.
+- **`lpbc_llm-wiki`** — that's a **personal** PKM (Karpathy's pattern). `lpbc_knowledge-ops` is **company-wide** SOP authoring.
 
 ## Output artifacts
 
@@ -194,5 +194,5 @@ Every sub-skill produces at least one artifact (markdown, CSV, or JSON) saved to
 
 ## References
 
-- See `c-level-advisor/coo-advisor` for strategic COO framing
+- See `lpbc_coo-advisor` for strategic COO framing
 - Path-B build pattern: `documentation/implementation/bizops-commercial-expansion-plan.md`

@@ -237,12 +237,12 @@ Phase 6: Self-Review     ──→  REFACTOR: Clean up internals
 
 **The handoff:** Spec-driven workflow produces the test stubs (Phase 4). TDD takes over from there. The spec tells you WHAT to test. TDD tells you HOW to implement.
 
-Use `engineering-team/tdd-guide` for:
+Use `lpbc_tdd-guide` for:
 - Red-green-refactor cycle discipline
 - Coverage analysis and gap detection
 - Framework-specific test patterns (Jest, Pytest, JUnit)
 
-Use `engineering/spec-driven-workflow` for:
+Use `lpbc_spec-driven-workflow` for:
 - Defining what to build before building it
 - Acceptance criteria authoring
 - Completeness validation
@@ -304,9 +304,9 @@ A complete worked example (Password Reset spec with extracted test cases) is ava
 
 ## Cross-References
 
-- **`engineering-team/tdd-guide`** — Red-green-refactor cycle, test generation, coverage analysis. Use after Phase 4 of this workflow.
-- **`engineering/focused-fix`** — Deep-dive feature repair. When a spec-driven implementation has systemic issues, use focused-fix for diagnosis.
-- **`engineering/rag-architect`** — If the feature involves retrieval or knowledge systems, use rag-architect for the technical design within the spec.
+- **`lpbc_tdd-guide`** — Red-green-refactor cycle, test generation, coverage analysis. Use after Phase 4 of this workflow.
+- **`lpbc_focused-fix`** — Deep-dive feature repair. When a spec-driven implementation has systemic issues, use focused-fix for diagnosis.
+- **`lpbc_rag-architect`** — If the feature involves retrieval or knowledge systems, use rag-architect for the technical design within the spec.
 - **`references/spec_format_guide.md`** — Complete template with section-by-section explanations.
 - **`references/bounded_autonomy_rules.md`** — Full decision matrix for when to stop vs. continue.
 - **`references/acceptance_criteria_patterns.md`** — Pattern library for writing Given/When/Then criteria.

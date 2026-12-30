@@ -238,7 +238,7 @@ Each acceptance criterion in a spec maps to at least one test:
 
 **Tip:** Number your acceptance criteria in the spec. Reference the number in the test docstring for traceability (`# AC-3: Account locks after 5 failed attempts`).
 
-> **Cross-reference:** See `engineering/spec-driven-workflow` for the full spec methodology, including spec templates and review checklists.
+> **Cross-reference:** See `lpbc_spec-driven-workflow` for the full spec methodology, including spec templates and review checklists.
 
 ---
 
@@ -476,11 +476,11 @@ After the tests go green, scan the new code for these before moving to the next 
 
 | Skill | Relationship |
 |-------|-------------|
-| `engineering/spec-driven-workflow` | Spec → acceptance criteria → test extraction pipeline |
-| `engineering-team/focused-fix` | Phase 5 (Verify) uses TDD to confirm the fix with a regression test |
-| `engineering-team/senior-qa` | Broader QA strategy; TDD is one layer in the test pyramid |
-| `engineering-team/code-reviewer` | Review generated tests for assertion quality and coverage completeness |
-| `engineering-team/senior-fullstack` | Project scaffolders include testing infrastructure compatible with TDD workflows |
+| `lpbc_spec-driven-workflow` | Spec → acceptance criteria → test extraction pipeline |
+| `lpbc_focused-fix` | Phase 5 (Verify) uses TDD to confirm the fix with a regression test |
+| `lpbc_senior-qa` | Broader QA strategy; TDD is one layer in the test pyramid |
+| `lpbc_code-reviewer` | Review generated tests for assertion quality and coverage completeness |
+| `lpbc_senior-fullstack` | Project scaffolders include testing infrastructure compatible with TDD workflows |
 
 ---
 

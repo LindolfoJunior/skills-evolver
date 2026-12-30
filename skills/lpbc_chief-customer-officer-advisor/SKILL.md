@@ -21,7 +21,7 @@ Strategic customer leadership for startup CCOs and founders without one. **Four 
 3. **What's the CS team's coverage model — and when do we go pooled vs named?** — coverage ratio calculator + transition thresholds
 4. **What CS role do we hire next?** — stage-to-role map (CS ≠ Support ≠ AM ≠ Implementation)
 
-This skill does **not** cover tactical CS implementation. For health-score tooling, CRM workflows, NPS survey infrastructure, or onboarding automation, see `business-growth/customer-success-management/` and adjacent tactical skills.
+This skill does **not** cover tactical CS implementation. For health-score tooling, CRM workflows, NPS survey infrastructure, or onboarding automation, see `lpbc_customer-success-manager` and adjacent tactical skills.
 
 ## Keywords
 
@@ -189,11 +189,11 @@ python scripts/cs_coverage_calculator.py book.json
 
 ## Adjacent Skills
 
-- `c-level-advisor/skills/cro-advisor/` — Revenue math, NRR, expansion comp (CCO owns customer experience; CRO owns revenue math; clean split)
-- `c-level-advisor/skills/cpo-advisor/` — Product strategy, JTBD (CCO surfaces product gaps; CPO decides roadmap)
-- `c-level-advisor/skills/cmo-advisor/` — Customer marketing, advocacy, references
-- `c-level-advisor/skills/cfo-advisor/` — CS team cost, retention-impact-on-revenue math
-- `c-level-advisor/skills/chro-advisor/` — CS team hiring + leveling
+- `lpbc_cro-advisor` — Revenue math, NRR, expansion comp (CCO owns customer experience; CRO owns revenue math; clean split)
+- `lpbc_cpo-advisor` — Product strategy, JTBD (CCO surfaces product gaps; CPO decides roadmap)
+- `lpbc_cmo-advisor` — Customer marketing, advocacy, references
+- `lpbc_cfo-advisor` — CS team cost, retention-impact-on-revenue math
+- `lpbc_chro-advisor` — CS team hiring + leveling
 - `business-growth/` — Tactical CS execution: health scores, CRM workflows, onboarding tooling
 
 ## References

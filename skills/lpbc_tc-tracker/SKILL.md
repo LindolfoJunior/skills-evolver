@@ -19,8 +19,8 @@ A Technical Change (TC) is a structured record that captures **what** changed, *
 - Asks for `/tc init`, `/tc create`, `/tc update`, `/tc status`, `/tc resume`, or `/tc close`
 
 **Do NOT use this skill when:**
-- The user only wants a changelog from git history (use `engineering/changelog-generator`)
-- The user only wants to track tech debt items (use `engineering/tech-debt-tracker`)
+- The user only wants a changelog from git history (use `lpbc_changelog-generator`)
+- The user only wants to track tech debt items (use `lpbc_tech-debt-tracker`)
 - The change is trivial (typo, formatting) and won't affect behavior
 
 ## Storage Layout
@@ -194,11 +194,11 @@ For onboarding an existing project with undocumented history, build a `retro_cha
 
 ## Cross-References
 
-- `engineering/changelog-generator` — Generates Keep-a-Changelog release notes from Conventional Commits. Pair it with TC tracker: TC for the granular per-change audit trail, changelog for user-facing release notes.
-- `engineering/tech-debt-tracker` — For tracking long-lived debt items rather than discrete code changes.
-- `engineering/focused-fix` — When a bug fix needs systematic feature-wide repair, run `/focused-fix` first then capture the result as a TC.
-- `project-management/decision-log` — Architectural decisions made inside a TC's `decisions_made` block can also be promoted to a project-wide decision log.
-- `engineering-team/code-reviewer` — Pre-merge review fits naturally into the `tested -> deployed` transition; capture the reviewer in `approval.approved_by`.
+- `lpbc_changelog-generator` — Generates Keep-a-Changelog release notes from Conventional Commits. Pair it with TC tracker: TC for the granular per-change audit trail, changelog for user-facing release notes.
+- `lpbc_tech-debt-tracker` — For tracking long-lived debt items rather than discrete code changes.
+- `lpbc_focused-fix` — When a bug fix needs systematic feature-wide repair, run `/focused-fix` first then capture the result as a TC.
+- `lpbc_decision-logger` — Architectural decisions made inside a TC's `decisions_made` block can also be promoted to a project-wide decision log.
+- `lpbc_code-reviewer` — Pre-merge review fits naturally into the `tested -> deployed` transition; capture the reviewer in `approval.approved_by`.
 
 ## References in This Skill
 

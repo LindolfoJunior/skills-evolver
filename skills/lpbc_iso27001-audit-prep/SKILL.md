@@ -25,7 +25,7 @@ The ISO 27001 ISMS auditor pressure-tests any ISMS work. Six sample-driven quest
 ### 1. What's the audit scope, and is rolling 3-year coverage on track?
 **No 3-year coverage discipline, no defensible programme.**
 - Every Clause 4-10 + every applicable Annex A control must be audited at least once per 3-year cycle
-- Run `isms_audit_scheduler.py` in `ra-qm-team/skills/isms-audit-expert/`
+- Run `isms_audit_scheduler.py` in `lpbc_isms-audit-expert`
 - Confirm auditor independence — no self-audit on any sample
 
 ### 2. When was the risk register last refreshed, and are treatments linked to Annex A controls?

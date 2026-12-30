@@ -121,5 +121,5 @@ file /tmp/screenshot.png
 
 ## Cross-References
 
-- [`engineering/browser-automation`](../lpbc_browser-automation/SKILL.md) — General browser automation patterns via CDP/Playwright
-- [`engineering/performance-profiler`](../lpbc_performance-profiler/SKILL.md) — Performance analysis that may complement visual captures
+- [`lpbc_browser-automation`](../lpbc_browser-automation/SKILL.md) — General browser automation patterns via CDP/Playwright
+- [`lpbc_performance-profiler`](../lpbc_performance-profiler/SKILL.md) — Performance analysis that may complement visual captures

@@ -73,7 +73,7 @@ What that demands of a Finance deliverable:
   message leaving the organization waits for the user's explicit yes.
 - **Separate the signal from the gate.** The thing that triggers a pass is not
   the thing that accepts it; verification is independent of the actor.
-This plugin bundles **2 finance skills** (this router is the 3rd folder under `finance/skills/`). Each skill is self-contained.
+This plugin bundles **2 finance skills** (this router is the 3rd folder under `skills/`). Each skill is self-contained.
 
 ## Routing table
 
@@ -88,7 +88,7 @@ If both match (e.g., "value my SaaS company"), ask whether the user wants statem
 
 ```bash
 # Example: route a statement-analysis request
-cat finance/skills/financial-analyst/SKILL.md
+cat ../lpbc_financial-analyst/SKILL.md
 python3 finance/skills/financial-analyst/scripts/ratio_calculator.py --help
 
 # Or a SaaS metrics request
@@ -97,7 +97,7 @@ python3 finance/skills/saas-metrics-coach/scripts/metrics_calculator.py --help
 
 ## Related (packaged separately, not in this bundle)
 
-- `finance/business-investment-advisor/` — investment thesis evaluation, ROI modeling (prompt-only skill, separate nested plugin)
+- `lpbc_business-investment-advisor` — investment thesis evaluation, ROI modeling (prompt-only skill, separate nested plugin)
 - Root commands `/financial-health` and `/saas-health` wrap these skills' scripts, where registered. Portable (any client): call the scripts directly.
 
 ## Rules

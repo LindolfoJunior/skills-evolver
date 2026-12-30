@@ -81,7 +81,7 @@ What that demands of a Engineering deliverable:
 
 ### Claude Code
 ```
-/read engineering-team/skills/senior-fullstack/SKILL.md
+/read ../lpbc_senior-fullstack/SKILL.md
 ```
 
 ### Codex CLI

@@ -29,10 +29,10 @@ A typical mid-stage company carries 80-200 SaaS subscriptions and dozens of oper
 
 ## When NOT to use
 
-- Negotiating new contract terms → `c-level-advisor/general-counsel-advisor`
-- Writing an outbound proposal or RFP response → `business-growth/contract-and-proposal-writer`
+- Negotiating new contract terms → `lpbc_general-counsel-advisor`
+- Writing an outbound proposal or RFP response → `lpbc_contract-and-proposal-writer`
 - Categorizing software spend or finding duplicate SaaS → sibling `lpbc_procurement-optimizer`
-- Designing internal system SLOs/error budgets → `engineering/slo-architect`
+- Designing internal system SLOs/error budgets → `lpbc_slo-architect`
 
 ## Workflow
 
@@ -143,10 +143,10 @@ cd business-operations/skills/vendor-management && python3 scripts/vendor_scorer
 
 ## Distinct from
 
-- **`business-growth/contract-and-proposal-writer`** — that's writing outbound proposals to win customers. This is scoring inbound vendors you already pay.
-- **`c-level-advisor/general-counsel-advisor`** — that's contract law (indemnity, liquidated damages, IP). This is operational performance against an existing contract.
+- **`lpbc_contract-and-proposal-writer`** — that's writing outbound proposals to win customers. This is scoring inbound vendors you already pay.
+- **`lpbc_general-counsel-advisor`** — that's contract law (indemnity, liquidated damages, IP). This is operational performance against an existing contract.
 - **Sibling `lpbc_procurement-optimizer`** — that's spend categorization, supplier rationalization, finding duplicate SaaS. This is performance scoring of the vendors you've already decided to keep paying.
-- **`engineering/slo-architect`** — that's internal SLO/error-budget discipline for systems you operate. This is contractual SLA tracking for systems someone else operates on your behalf.
+- **`lpbc_slo-architect`** — that's internal SLO/error-budget discipline for systems you operate. This is contractual SLA tracking for systems someone else operates on your behalf.
 
 ## Forcing-question library (Matt Pocock grill discipline)
 

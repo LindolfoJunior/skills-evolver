@@ -21,7 +21,7 @@ Strategic AI leadership for startup CAIOs and founders without one. **Four decis
 3. **When do we switch from API to self-hosted, and at what cost?** — token economics with breakeven analysis
 4. **What AI role do we hire next?** — stage-to-role map (AI engineer ≠ ML engineer ≠ research scientist)
 
-This skill does **not** cover tactical AI/ML engineering. For RAG implementation, agent design, prompt engineering, eval infrastructure, model deployment, or cost optimization, see `engineering/rag-architect/`, `engineering/agent-designer/`, `engineering/prompt-governance/`, `engineering/self-eval/`, `engineering/llm-cost-optimizer/`.
+This skill does **not** cover tactical AI/ML engineering. For RAG implementation, agent design, prompt engineering, eval infrastructure, model deployment, or cost optimization, see `lpbc_rag-architect`, `lpbc_agent-designer`, `lpbc_prompt-governance`, `lpbc_self-eval`, `lpbc_llm-cost-optimizer`.
 
 ## Keywords
 
@@ -210,17 +210,17 @@ python scripts/ai_cost_economics.py workload.json
 
 ## Adjacent Skills
 
-- `c-level-advisor/skills/chief-data-officer-advisor/` — Training data rights, data product strategy (chains directly to model decisions)
-- `c-level-advisor/skills/cto-advisor/` — Architecture capacity, scaling cliffs (esp. for self-hosted inference)
-- `c-level-advisor/skills/ciso-advisor/` — Threat modeling for AI (prompt injection, jailbreak, training data poisoning)
-- `c-level-advisor/skills/general-counsel-advisor/` — AI contracts (vendor liability, output ownership, training-data licensing)
-- `c-level-advisor/skills/cfo-advisor/` — Build-vs-buy TCO math, multi-year vendor commitments
-- `c-level-advisor/skills/chro-advisor/` — AI team hiring + comp
-- `engineering/skills/rag-architect/` — Tactical RAG implementation
-- `engineering/skills/agent-designer/` — Tactical agent architecture
-- `engineering/prompt-governance/` — Tactical prompt management
-- `engineering/skills/self-eval/` — Tactical eval infrastructure
-- `engineering/llm-cost-optimizer/` — Tactical inference cost optimization
+- `lpbc_chief-data-officer-advisor` — Training data rights, data product strategy (chains directly to model decisions)
+- `lpbc_cto-advisor` — Architecture capacity, scaling cliffs (esp. for self-hosted inference)
+- `lpbc_ciso-advisor` — Threat modeling for AI (prompt injection, jailbreak, training data poisoning)
+- `lpbc_general-counsel-advisor` — AI contracts (vendor liability, output ownership, training-data licensing)
+- `lpbc_cfo-advisor` — Build-vs-buy TCO math, multi-year vendor commitments
+- `lpbc_chro-advisor` — AI team hiring + comp
+- `lpbc_rag-architect` — Tactical RAG implementation
+- `lpbc_agent-designer` — Tactical agent architecture
+- `lpbc_prompt-governance` — Tactical prompt management
+- `lpbc_self-eval` — Tactical eval infrastructure
+- `lpbc_llm-cost-optimizer` — Tactical inference cost optimization
 
 ## References
 

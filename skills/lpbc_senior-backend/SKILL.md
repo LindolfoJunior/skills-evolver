@@ -421,16 +421,16 @@ This skill does NOT reimplement scope owned by the POWERFUL-tier specialists. It
 
 | Concern | Fork into |
 |---|---|
-| API contract / breaking-change risk | `engineering/skills/api-design-reviewer/` |
-| Schema design + ERD + indexing | `engineering/skills/database-designer/` |
-| Zero-downtime schema migration | `engineering/skills/migration-architect/` |
-| SLO + SLI + error-budget | `engineering/slo-architect/` |
-| Observability / golden signals | `engineering/skills/observability-designer/` |
-| CI/CD pipeline | `engineering/skills/ci-cd-pipeline-builder/` |
-| Security / threat model | `engineering-team/skills/senior-security/`, `lpbc_adversarial-reviewer` |
+| API contract / breaking-change risk | `lpbc_api-design-reviewer` |
+| Schema design + ERD + indexing | `lpbc_database-designer` |
+| Zero-downtime schema migration | `lpbc_migration-architect` |
+| SLO + SLI + error-budget | `lpbc_slo-architect` |
+| Observability / golden signals | `lpbc_observability-designer` |
+| CI/CD pipeline | `lpbc_ci-cd-pipeline-builder` |
+| Security / threat model | `lpbc_senior-security`, `lpbc_adversarial-reviewer` |
 | Compliance evidence (HIPAA / ISO 27001) | `ra-qm-team/` |
-| Pre-commit Karpathy review | `engineering/karpathy-coder/` |
-| Pre-flight architecture grill | `engineering/grill-me/` |
+| Pre-commit Karpathy review | `lpbc_karpathy-coder` |
+| Pre-flight architecture grill | `lpbc_grill-me` |
 
 The `cs-backend-engineer` agent orchestrates these forks via `context: fork`. Invoke it from another agent with `Agent({subagent_type: "cs-backend-engineer", prompt: "..."})` or via `/cs:backend-review <your problem>`.
 

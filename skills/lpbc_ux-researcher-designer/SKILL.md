@@ -415,5 +415,5 @@ Detailed reference guides in `references/`:
 
 ## Related Skills
 
-- **UI Design System** (`product-team/ui-design-system/`) — Research findings inform design system decisions
-- **Product Manager Toolkit** (`product-team/product-manager-toolkit/`) — Customer interview analysis complements persona research
+- **UI Design System** (`lpbc_ui-design-system`) — Research findings inform design system decisions
+- **Product Manager Toolkit** (`lpbc_product-manager-toolkit`) — Customer interview analysis complements persona research

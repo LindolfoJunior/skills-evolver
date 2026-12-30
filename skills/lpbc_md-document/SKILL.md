@@ -91,7 +91,7 @@ Out of scope: nested lists, HTML inlines, footnotes, definition lists, task list
 
 - **`lpbc_md-review`** — that converter renders diff blocks + severity-tagged margin annotations. This one renders prose + tables + code + callouts.
 - **`lpbc_md-slides`** — that converter splits on `---` boundaries into slides. This one renders one continuous document.
-- **`marketing/landing/`** — that generates landing pages from scratch (no markdown input). This converts existing markdown.
+- **`lpbc_landing`** — that generates landing pages from scratch (no markdown input). This converts existing markdown.
 
 ## Output artifact
 

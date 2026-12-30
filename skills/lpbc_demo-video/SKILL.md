@@ -106,5 +106,5 @@ See [references/scene-design-system.md](references/scene-design-system.md) for t
 
 ## Cross-References
 
-- Related: `engineering/browser-automation` — for playwright-based browser workflows
+- Related: `lpbc_browser-automation` — for playwright-based browser workflows
 - See also: [framecraft](https://github.com/vaddisrinivas/framecraft) — open-source scene rendering pipeline
