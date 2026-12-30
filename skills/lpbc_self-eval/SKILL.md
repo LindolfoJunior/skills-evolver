@@ -30,13 +30,15 @@ The core insight: AI self-assessment converges to "everything is a 4" because a 
 
 ## Usage
 
-After completing work in a Claude Code session:
+After completing work in a session. Portable in any client: ask for this skill
+by name. The slash form is a shortcut, where registered.
 
 ```
 /self-eval
 ```
 
-With context about what to evaluate:
+With context about what to evaluate (shortcut, where registered; portable: name
+the skill and the work in the same sentence):
 
 ```
 /self-eval the authentication refactor we just completed
@@ -47,6 +49,8 @@ The skill reviews the conversation history, identifies what was accomplished, sc
 ## Examples
 
 ### Example 1: Feature Implementation
+
+Shortcut, where registered; portable: ask for the skill by name.
 
 ```
 /self-eval added pagination to the user list API
@@ -69,6 +73,8 @@ Output:
 ```
 
 ### Example 2: Bug Fix
+
+Shortcut, where registered; portable: ask for the skill by name.
 
 ```
 /self-eval

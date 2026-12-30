@@ -7,6 +7,11 @@ description: PreToolUse security-anti-pattern hook for Claude Code. Catches 12 c
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** this skill is a Claude Code `PreToolUse` hook, and every
+> `~/.claude/...` path below is state that its own hook writes. In Codex, Kimi,
+> Qwen or Gemini the hook never runs, so there is nothing to relocate: read the
+> catalogue of anti-patterns as guidance and apply it deliberately.
+
 **A PreToolUse hook that blocks 12 common security anti-patterns before Claude Code writes them.**
 
 This skill is a **hook**, not a slash command. Once installed, it runs automatically before every `Edit`, `Write`, or `MultiEdit` operation and warns + blocks if it detects a known dangerous pattern.
@@ -49,7 +54,13 @@ The hook scans both:
 
 ## Installation
 
-This plugin ships as a Claude Code plugin with `hooks.json` wiring:
+This plugin ships as a Claude Code plugin with `hooks.json` wiring. The two
+commands below are Claude Code's own and available nowhere else: the guidance
+still reads in any client, but no hook fires there, so the warnings have to be
+applied deliberately rather than automatically.
+
+Portable (any client): copy this skill folder into the client's skills
+directory. Shortcut, where registered:
 
 ```bash
 # In Claude Code:

@@ -42,13 +42,16 @@ Reverse-engineer any frontend, backend, or fullstack codebase into a complete Pr
 python3 scripts/codebase_analyzer.py /path/to/project -o analysis.json
 python3 scripts/prd_scaffolder.py analysis.json -o prd/ -n "My App"
 
-# Or use the slash command
+# Or use the slash command, where registered -- it wraps the two scripts above
 /code-to-prd /path/to/project
 ```
 
 ## Examples
 
 ### Frontend (React)
+
+Shortcut, where registered; portable: the two scripts in Quick Start.
+
 ```bash
 /code-to-prd ./src
 # → Scans components, routes, API calls, state management
@@ -56,6 +59,9 @@ python3 scripts/prd_scaffolder.py analysis.json -o prd/ -n "My App"
 ```
 
 ### Backend (Django)
+
+Shortcut, where registered; portable: the two scripts in Quick Start.
+
 ```bash
 /code-to-prd ./myproject
 # → Detects Django via manage.py, scans urls.py, views.py, models.py
@@ -63,6 +69,9 @@ python3 scripts/prd_scaffolder.py analysis.json -o prd/ -n "My App"
 ```
 
 ### Fullstack (Next.js)
+
+Shortcut, where registered; portable: the two scripts in Quick Start.
+
 ```bash
 /code-to-prd .
 # → Analyzes both app/ pages and api/ routes

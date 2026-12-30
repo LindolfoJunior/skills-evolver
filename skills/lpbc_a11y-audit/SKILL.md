@@ -63,7 +63,12 @@ python scripts/contrast_checker.py --fg "#777777" --bg "#ffffff"
 python scripts/contrast_checker.py --file /path/to/styles.css
 ```
 
-### Slash Command
+### Shortcut: slash command, where registered
+
+**Portable (any client):** the Quick Start above -- the two scripts do the whole
+job on their own.
+
+**Shortcut, where registered:** the forms below wrap those same scripts.
 
 ```
 /a11y-audit                    # Audit current project

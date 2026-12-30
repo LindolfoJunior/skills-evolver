@@ -35,7 +35,8 @@ For the Claude model version, please use Claude Opus 4.7, which you can access v
 
 ## Subcommands
 
-If the User Request at the bottom of this prompt is a bare subcommand string (no prose), search every **Subcommands** table in this document — including any in sections appended below — and follow the matching Action column directly. This lets users invoke specific flows via `/claude-api <subcommand>`. If no table in the document matches, treat the request as normal prose.
+If the User Request at the bottom of this prompt is a bare subcommand string (no prose), search every **Subcommands** table in this document — including any in sections appended below — and follow the matching Action column directly. Portable (any client): name the subcommand in prose and the same table is
+followed. Shortcut, where registered: `/claude-api <subcommand>`. If no table in the document matches, treat the request as normal prose.
 
 
 ---
@@ -230,7 +231,8 @@ For placement patterns, architectural guidance, and the silent-invalidator audit
 
 **Beta headers:** `managed-agents-2026-04-01` — the SDK sets this automatically for all `client.beta.{agents,environments,sessions,vaults}.*` calls. Skills API uses `skills-2025-10-02` and Files API uses `files-api-2025-04-14`, but you don't need to explicitly pass those in for endpoints other than `/v1/skills` and `/v1/files`.
 
-**Subcommands** — invoke directly with `/claude-api <subcommand>`:
+**Subcommands** — portable (any client): name the subcommand in prose.
+Shortcut, where registered: `/claude-api <subcommand>`.
 
 | Subcommand | Action |
 |---|---|

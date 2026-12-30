@@ -27,6 +27,10 @@ Adversarial code review skill that forces genuine perspective shifts through thr
 
 ## Usage
 
+Portable in any client: ask for this skill by name and say what to review (the
+staged diff, a range of commits, a file). The slash forms below are a shortcut,
+where registered.
+
 ```
 /adversarial-review              # Review staged/unstaged changes
 /adversarial-review --diff HEAD~3  # Review last 3 commits
@@ -36,6 +40,9 @@ Adversarial code review skill that forces genuine perspective shifts through thr
 ## Examples
 
 ### Example: Reviewing a PR Before Merge
+
+Shortcut, where registered; portable (any client): ask for the skill by name
+and give it the same range.
 
 ```
 /adversarial-review --diff main...HEAD
@@ -61,6 +68,9 @@ This skill forces a genuine perspective shift by requiring you to adopt adversar
 
 ## Quick Start
 
+Shortcut, where registered; portable: ask for the skill by name with the same
+target.
+
 ```
 /adversarial-review              # Review staged/unstaged changes
 /adversarial-review --diff HEAD~3  # Review last 3 commits
@@ -84,7 +94,9 @@ If no changes are found, stop and report: "Nothing to review."
 For every file in the diff:
 1. Read the **full file** (not just the changed lines) — bugs hide in how new code interacts with existing code.
 2. Identify the **purpose** of the change: bug fix, new feature, refactor, config change, test.
-3. Note any **project conventions** from CLAUDE.md, .editorconfig, linting configs, or existing patterns.
+3. Note any **project conventions** from the client's own instruction file --
+   `CLAUDE.md` in Claude Code, `AGENTS.md` in Codex, Kimi and Qwen -- plus
+   `.editorconfig`, linting configs, or existing patterns.
 
 ### Step 3: Run All Three Personas
 
