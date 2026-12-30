@@ -188,6 +188,31 @@ foreach ($dir in $dirs) {
                 }
             }
 
+            # A fenced block is one structure too, and the prose that introduces
+            # it speaks for every line inside. Without this a note above a block
+            # of five commands would cover the first three and leave the rest
+            # reported, pushing the skill toward a marker on each line.
+            $fenceOpen = -1
+            $scan = 0
+            while ($true) {
+                $f = $body.IndexOf('```', $scan)
+                if ($f -lt 0 -or $f -ge $lineStart) { break }
+                $closeAt = $body.IndexOf('```', $f + 3)
+                if ($closeAt -lt 0) { $fenceOpen = $f; break }
+                if ($closeAt -gt $lineStart) { $fenceOpen = $f; break }
+                $scan = $closeAt + 3
+            }
+            if ($fenceOpen -ge 0) {
+                $head = $body.LastIndexOf("`n", [Math]::Max(0, $fenceOpen - 1)) + 1
+                for ($b = 0; $b -lt $ctxLines -and $head -gt 0; $b++) {
+                    $head = $body.LastIndexOf("`n", [Math]::Max(0, $head - 2)) + 1
+                }
+                if ($head -lt $ctxStart) {
+                    $openEnd = $body.IndexOf("`n", $fenceOpen); if ($openEnd -lt 0) { $openEnd = $body.Length }
+                    $context = $body.Substring($head, $openEnd - $head) + "`n" + $context
+                }
+            }
+
             $found.Add([pscustomobject]@{
                 marcador = $m.id
                 cliente  = $m.client
