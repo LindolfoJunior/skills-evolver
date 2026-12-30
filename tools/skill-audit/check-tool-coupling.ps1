@@ -114,7 +114,12 @@ $ctxLines = 3
 # marks. The note must name the clients, or it declares nothing.
 # Accepts the colon inside or outside the bold: both are written in the wild,
 # and an earlier version of this pattern matched only one of them.
-$pathNoteRx = '(?mi)^>\s*\*\*(Portability|Portabilidade):?\*\*:?.*$'
+# A blockquote is one structure, like a table and a fenced block: the note runs
+# until the quote ends, and the client names usually sit on its second or third
+# line. Reading only the first line made a correct four-line note declare
+# nothing, while its own `~/.codex/` and `~/.qwen/` lines counted as new marks --
+# the note made the score worse.
+$pathNoteRx = '(?mi)^>\s*\*\*(Portability|Portabilidade):?\*\*:?.*(?:\r?\n>.*)*$'
 $pathMarkers = @('claude-path', 'codex-path', 'gemini-path')
 
 $dirs = Get-ChildItem -LiteralPath $skillsRoot -Directory |
