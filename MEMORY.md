@@ -1027,3 +1027,31 @@ marcas), travada até resolver a sintaxe e portar as `commands/`; e as 6 de
 ferramenta MCP (`jira-expert`, `confluence-expert`, `atlassian-*`,
 `browserstack`, `testrail`, 83 marcas), que precisam de convenção própria —
 `mcp__atlassian__*` não é comando com script atrás.
+
+## 2026-12-29 — padrão de `/comando` estreitado por medição
+
+A regra deixou de ser escolhida por intuição. `tools/skill-audit/try_rules.py`
+pontua cada candidata contra os 483 `SKILL.md` antes de adotá-la: quanto tira
+de falso positivo × quanto custa de comando real.
+
+Adotadas (custo zero): aspas (`'` `"`) ou pontuação (`)` `>` `]` `*` `,`) antes
+da barra; `?` ou `=` depois dela. Recusadas pela medição: rejeitar barra dentro
+de fence (custaria **73** comandos reais) e exigir crase em célula de tabela
+(custaria `/cs:setup` e `/cs:unfreeze`, que o hub escreve sem crase).
+
+Efeito no hub, sem editar skill nenhuma: 727 → 698 marcas, 122 → 110 skills
+`implicito`. O único "comando" perdido foi `ENTRYPOINT ["/server"]`, caminho de
+Dockerfile.
+
+Os três scripts Python de `tools/skill-audit/` leem o padrão de dentro do
+próprio `check-tool-coupling.ps1` (`slash_pattern.py`), porque cópia do padrão
+já fez o teste de guarda acusar falha que o lint não tinha.
+
+Residuo conhecido: 37 marcas de falso positivo que o formato não distingue de
+comando — `WORKDIR /app` (8x), rotas em prosa (`/login`, `/dashboard`,
+`/settings`), nomes de método do CDP (`/eval`, `/screenshot`, `/scroll`).
+Persegui-las exigiria lista de nomes, que criaria falso negativo em `/eval` e
+`/memory`, que são comandos reais noutras skills.
+
+**Decisão do usuário (2026-12-29):** scripts de análise e de aplicação passam a
+ser escritos em Python, rodados pelo Document Lab, não em PowerShell.
