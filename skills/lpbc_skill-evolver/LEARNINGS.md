@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 19 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 21 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -89,6 +89,16 @@ Sempre pontuar cada regra candidata de um padrão contra o acervo inteiro (quant
 tira de falso positivo × quanto custa de acerto) antes de adotá-la, porque a
 regra que parece óbvia é a cara: rejeitar barra dentro de fence parecia limpar
 47 ruídos e custaria 73 comandos reais.
+### L-021 🔴 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre escrever a declaração com o vocabulário literal da convenção e na linha
+do comando ou nas 3 acima, porque o verificador procura frases exatas numa
+janela curta: "where the command is registered" e "where registered" partido no
+fim da linha passam para humano e falham no lint, e eu tive de refazer 3 skills.
+### L-022 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Nunca colocar texto acentuado como agulha de busca num script passado por
+heredoc a `python -` no Windows, porque a entrada padrão é lida em cp1252 e a
+agulha corrompida casa zero vezes; grave o script em arquivo com `# -*- coding:
+utf-8 -*-` e rode-o pelo caminho.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
