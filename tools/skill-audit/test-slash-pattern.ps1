@@ -22,14 +22,22 @@ $src = [IO.File]::ReadAllText($checker)
 # The list is a concatenation that grows a part at a time, so read every
 # quoted literal of the assignment and join them. An earlier version of this
 # test hard-coded two parts and silently dropped the third.
-$assign = [regex]::Match($src, "(?s)\`$posixRoot = (.*?)\r?\n\`$slashRx")
+# Match the assignment itself, not everything up to the next variable: comments
+# now sit between them, and their apostrophes used to be read as list parts.
+$assign = [regex]::Match($src, "(?s)\`$posixRoot = ((?:'[^']*'\s*\+\s*\r?\n\s*)*'[^']*')")
 if (-not $assign.Success) { throw "Nao achei a atribuicao de \$posixRoot em $checker" }
 $parts = [regex]::Matches($assign.Groups[1].Value, "'([^']*)'") | ForEach-Object { $_.Groups[1].Value }
 if (-not $parts) { throw "Nao achei literais em \$posixRoot" }
 $posixRoot = -join $parts
-$rxM = [regex]::Match($src, '(?m)^\$slashRx = "(.*)"$')
+# The lookbehind is its own single-quoted variable, so a double quote can sit
+# in its character class without escaping games.
+$lbM = [regex]::Match($src, "(?m)^\`$lookbehind = '(.*)'$")
+if (-not $lbM.Success) { throw "Nao achei \$lookbehind em $checker" }
+$lookbehind = $lbM.Groups[1].Value -replace "''", "'"
+
+$rxM = [regex]::Match($src, '(?m)^\$slashRx = \$lookbehind \+ "(.*)"$')
 if (-not $rxM.Success) { throw "Nao achei \$slashRx em $checker" }
-$slashRx = $rxM.Groups[1].Value -replace '\$posixRoot', $posixRoot
+$slashRx = $lookbehind + ($rxM.Groups[1].Value -replace '\$posixRoot', $posixRoot)
 
 $cases = @(
     # commands a client has to register -- these must be caught
@@ -56,6 +64,18 @@ $cases = @(
     @{ text = 'rode em C:/Users/lindo/skills';                      expect = $false }
     @{ text = 'monte o volume em /mnt/data';                        expect = $false }
     @{ text = 'leia /proc/mounts';                                  expect = $false }
+
+    # quoted strings and punctuation: a route or a path, measured as such
+    @{ text = 'router = APIRouter(prefix="/users", tags=["users"])';   expect = $false }
+    @{ text = "revalidatePath('/products')";                           expect = $false }
+    @{ text = 'redirect("/billing?reason=subscription_required")';     expect = $false }
+    @{ text = 'ENTRYPOINT ["/server"]';                                expect = $false }
+    @{ text = 'leia /proc/*/cmdline';                                  expect = $false }
+    @{ text = '[RATE]/hr para horas excedentes';                       expect = $false }
+    @{ text = 'pays [AMOUNT]/month platform fee';                      expect = $false }
+
+    # but a command in parentheses is still a command: `(` stays allowed
+    @{ text = '- **Playground plugin** (`/playground`) builds controls'; expect = $true }
 
     # kubernetes probe endpoints -- never a command
     @{ text = 'a concrete observable ("HTTP 200 from `/healthz`")';   expect = $false }

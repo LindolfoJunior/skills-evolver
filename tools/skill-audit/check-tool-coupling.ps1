@@ -59,7 +59,21 @@ $skillsRoot = Join-Path $HubRoot 'skills'
 $posixRoot = 'tmp|dev|usr|etc|var|opt|home|root|bin|sbin|lib|lib64|mnt|media|' +
              'proc|sys|srv|run|workspace|output|path|mingw64|ucrt64|c|d|' +
              'healthz|livez|readyz'
-$slashRx = "(?<![\w~./<}-])/(?!(?:$posixRoot)(?![\w:-]))[a-z][a-z0-9-]+(?::[a-z0-9-]+)?(?![\w/.:-])"
+
+# What may NOT sit immediately before the slash. Every character here was
+# scored against all 483 skills by try_rules.py before being added, because the
+# last two narrowings each traded one wrong reading for another:
+#   a quote    ('  ")      -- 15 false positives, 0 real commands lost
+#   punctuation () > ] * ,) -- 14 false positives, 0 real commands lost
+# `(` is deliberately absent: it precedes 3 real commands and 1 path.
+# Rejecting a slash inside a fence, or in a table cell without backticks, was
+# measured and refused: the first would have cost 73 real commands, the second
+# 2 (`/cs:setup` and `/cs:unfreeze`, written bare in a table).
+# What may not FOLLOW it, on the same measurement: `?` starts a query string
+# (`/search?q=...`), `=` an attribute or a regex literal (`/href="..."`). Three
+# and one false positive, no real command either way.
+$lookbehind = '(?<![\w~./<}>\]*,''"-])'
+$slashRx = $lookbehind + "/(?!(?:$posixRoot)(?![\w:-]))[a-z][a-z0-9-]+(?::[a-z0-9-]+)?(?![\w/.:?=-])"
 
 # A marker and what it ties the skill to. Keep the list honest: a pattern that
 # fires on ordinary prose is worse than no pattern at all.
