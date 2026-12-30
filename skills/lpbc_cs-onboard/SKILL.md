@@ -15,6 +15,13 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `company-context.md` is this suite's single store and this
+> skill owns it. Its root is the client's own folder:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> The file name never changes, and every C-suite skill resolves it the same way,
+> so it is never split per skill.
+
 Structured founder interview that builds the company context file powering every C-suite advisor. One 45-minute conversation. Persistent context across all roles.
 
 ## Commands

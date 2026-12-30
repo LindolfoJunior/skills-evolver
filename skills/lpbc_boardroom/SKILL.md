@@ -7,6 +7,14 @@ description: "/cs:boardroom <brief> — 6-phase multi-role deliberation across t
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the `~/.claude/...` paths below belong to the C-suite suite's
+> shared store, whose layout [`lpbc_agent-protocol`](../lpbc_agent-protocol/SKILL.md)
+> defines. Take the root from the client in use:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> Keep every file name as written, so each skill of the suite reads what the
+> others wrote.
+
 **Command:** `/cs:boardroom <brief-path>`
 
 Runs the `lpbc_board-meeting` skill protocol across the C-suite for a single strategy brief. This is the **heart of the plugin** — the multi-role deliberation that gstack's review chain only approximates.

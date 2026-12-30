@@ -7,6 +7,11 @@ description: "/cs:cross-eval <memo> — Multi-model consensus on a board memo or
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** this skill writes under the client's own folder:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen),
+> keeping `cross-eval/` and the file names as written.
+
 **Command:** `/cs:cross-eval <memo-or-brief>`
 
 Runs the same memo through multiple model providers and reconciles divergences. Use for **high-stakes, irreversible decisions** where single-model bias is too costly: M&A, major fundraises, layoffs, strategic pivots, regulatory commitments.

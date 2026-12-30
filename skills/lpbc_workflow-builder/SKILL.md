@@ -12,6 +12,11 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/workflows/` and the Workflow tool are Claude Code's
+> own and exist nowhere else. In Codex, Kimi, Qwen or Gemini there is no workflow
+> runner to target: the design in this skill still holds, but it has to be carried
+> out as ordinary steps rather than as a script the client executes.
+
 Author runnable workflow scripts for Claude Code's Workflow tool: deterministic multi-agent orchestration files (`.js`) that fan work out to fresh-context sub-agents under plain JavaScript control flow. Only leaf `agent()` calls spend tokens, so the main session stays clean and the whole run is resumable.
 
 ## ALWAYS start every session with intake (non-negotiable)

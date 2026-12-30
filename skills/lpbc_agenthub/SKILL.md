@@ -13,6 +13,11 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the skills folder is the client's own -- `~/.claude/skills/` in
+> Claude Code, `~/.codex/skills/` in Codex, `~/.agents/skills/` in Kimi,
+> `~/.qwen/skills/` in Qwen. In this hub all four are junctions to one folder, so
+> the skill is found under whichever root the client in use reads.
+
 Spawn N parallel AI agents that compete on the same task. Each agent works in an isolated git worktree. The coordinator evaluates results and merges the winner.
 
 ## Slash Commands

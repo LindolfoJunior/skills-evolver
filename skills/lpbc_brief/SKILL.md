@@ -7,6 +7,14 @@ description: "/cs:brief <topic> — Generate a one-page strategy brief from an o
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the `~/.claude/...` paths below belong to the C-suite suite's
+> shared store, whose layout [`lpbc_agent-protocol`](../lpbc_agent-protocol/SKILL.md)
+> defines. Take the root from the client in use:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> Keep every file name as written, so each skill of the suite reads what the
+> others wrote.
+
 **Command:** `/cs:brief <topic>` or `/cs:brief <office-hours-output>`
 
 Turns intake (raw question or office-hours output) into a one-page strategy brief that the boardroom can deliberate on. This is **Step 1** of the strategic sprint pipeline.

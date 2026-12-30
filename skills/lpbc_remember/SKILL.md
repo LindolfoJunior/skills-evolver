@@ -7,6 +7,12 @@ description: "Explicitly save important knowledge to auto-memory with timestamp 
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/projects/` is Claude Code's own transcript store and
+> has no equivalent elsewhere; where it is absent, remember from the session at
+> hand. The user-level instruction file is the client's own -- `~/.claude/CLAUDE.md`
+> in Claude Code, `~/.codex/AGENTS.md` in Codex, `~/.agents/AGENTS.md` in Kimi,
+> `~/.qwen/AGENTS.md` in Qwen.
+
 Writes an explicit entry to auto-memory when something is important enough that you don't want to rely on Claude noticing it automatically.
 
 ## Usage

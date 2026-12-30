@@ -8,6 +8,10 @@ license: MIT
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/projects` is Claude Code's own transcript store and
+> has no equivalent in Codex, Kimi, Qwen or Gemini; where it is absent, read the
+> session at hand instead.
+
 Surfaces AI collaboration evidence the developer didn't consciously record.
 Vela 3-layer pipeline × ADHD 4-frame reasoning — prompt-native, zero dependencies.
 

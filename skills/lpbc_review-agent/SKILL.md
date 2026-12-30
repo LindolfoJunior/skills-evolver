@@ -7,6 +7,9 @@ description: Perform a read-only, defect-first review of a specified code change
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the project instruction file is the client's own: `AGENTS.md` in
+> Codex, Kimi and Qwen, `CLAUDE.md` in Claude Code.
+
 Inspect the requested target directly and return every finding that the author would likely fix.
 Do not modify files, create commits, push branches, post review comments, or delegate the review
 to another agent.

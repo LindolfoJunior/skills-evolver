@@ -7,6 +7,11 @@ description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.m
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/projects/` is Claude Code's own transcript store and
+> has no equivalent elsewhere; where it is absent, promote from the session at
+> hand. The instruction file (`CLAUDE.md` here, `AGENTS.md` in Codex, Kimi and
+> Qwen) and `.claude/rules/` are each the client's own.
+
 Moves a proven pattern from Claude's auto-memory into the project's rule system, where it becomes an enforced instruction rather than a background note.
 
 ## Usage

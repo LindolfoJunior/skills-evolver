@@ -7,6 +7,9 @@ description: Plan, coordinate, implement, validate, and review software engineer
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the project instruction file is the client's own: `AGENTS.md` in
+> Codex, Kimi and Qwen, `CLAUDE.md` in Claude Code.
+
 Coordinate engineering work while preserving repository rules and user-owned changes.
 
 ## Workflow

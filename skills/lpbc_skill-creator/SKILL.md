@@ -7,6 +7,9 @@ description: Create new skills, modify and improve existing skills, and measure 
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the project instruction file is the client's own: `AGENTS.md` in
+> Codex, Kimi and Qwen, `CLAUDE.md` in Claude Code.
+
 A skill for creating new skills and iteratively improving them.
 
 At a high level, the process of creating a skill goes like this:

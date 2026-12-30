@@ -7,6 +7,10 @@ description: "Turn a proven pattern or debugging solution into a standalone reus
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/projects/` is Claude Code's own transcript store and
+> has no equivalent in Codex, Kimi, Qwen or Gemini; where it is absent, extract
+> from the session at hand rather than reading the folder.
+
 Transforms a recurring pattern or debugging solution into a standalone, portable skill that can be installed in any project.
 
 ## Usage

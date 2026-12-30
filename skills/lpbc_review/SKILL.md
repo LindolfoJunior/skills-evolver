@@ -7,6 +7,12 @@ description: "Analyze auto-memory for promotion candidates, stale entries, conso
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/projects/` is Claude Code's own transcript store and
+> has no equivalent in Codex, Kimi, Qwen or Gemini; where it is absent, work from
+> the session at hand instead of looking for the folder. The instruction file is
+> the client's own (`CLAUDE.md` in Claude Code, `AGENTS.md` in Codex, Kimi and
+> Qwen), and `.claude/rules/` likewise maps to the client's rules folder.
+
 Performs a comprehensive audit of Claude Code's auto-memory and produces actionable recommendations.
 
 ## Usage

@@ -15,6 +15,13 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the decision-memory layout below is canonical for the whole
+> suite. Its root is the client's own folder:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> Every path under it keeps its name, and sibling skills resolve it from here
+> rather than each deciding on its own.
+
 How C-suite agents talk to each other. Rules that prevent chaos, loops, and circular reasoning.
 
 ## Keywords

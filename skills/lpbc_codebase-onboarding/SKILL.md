@@ -7,6 +7,9 @@ description: "Analyze a codebase and generate onboarding documentation for engin
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the project instruction file is the client's own: `AGENTS.md` in
+> Codex, Kimi and Qwen, `CLAUDE.md` in Claude Code.
+
 **Tier:** POWERFUL  
 **Category:** Engineering  
 **Domain:** Documentation / Developer Experience

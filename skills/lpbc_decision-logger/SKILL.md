@@ -15,6 +15,14 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the `~/.claude/...` paths below belong to the C-suite suite's
+> shared store, whose layout [`lpbc_agent-protocol`](../lpbc_agent-protocol/SKILL.md)
+> defines. Take the root from the client in use:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> Keep every file name as written, so each skill of the suite reads what the
+> others wrote.
+
 Two-layer memory system. Layer 1 stores everything. Layer 2 stores only what the founder approved. Future meetings read Layer 2 only — this prevents hallucinated consensus from past debates bleeding into new deliberations.
 
 ## Keywords

@@ -7,6 +7,14 @@ description: "/cs:onboard — Founder interview that populates ~/.claude/company
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** the `~/.claude/...` paths below belong to the C-suite suite's
+> shared store, whose layout [`lpbc_agent-protocol`](../lpbc_agent-protocol/SKILL.md)
+> defines. Take the root from the client in use:
+> `~/.claude/` (Claude Code), `~/.codex/` (Codex),
+> `~/.agents/` (Kimi), `~/.qwen/` (Qwen).
+> Keep every file name as written, so each skill of the suite reads what the
+> others wrote.
+
 **Command:** `/cs:onboard`
 
 The first command to run when adopting c-level-agents. A structured founder interview that produces `~/.claude/company-context.md` — the file every cs-* advisor reads before responding. Without this, the advisors are guessing.

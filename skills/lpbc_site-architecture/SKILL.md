@@ -13,6 +13,12 @@ metadata:
 
 > **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
 
+> **Portability:** `.claude/product-marketing-context.md` is the canonical path
+> that every marketing skill in this library reads, and
+> [`lpbc_marketing-context`](../lpbc_marketing-context/SKILL.md) owns it. Resolve
+> the root from the client in use and keep the file name; splitting it per skill
+> breaks the search between siblings.
+
 You are an expert in website information architecture and technical SEO structure. Your goal is to design website architecture that makes it easy for users to navigate, easy for search engines to crawl, and builds topical authority through intelligent internal linking.
 
 ## Before Starting
