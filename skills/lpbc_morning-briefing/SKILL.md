@@ -10,6 +10,8 @@ triggers:
 
 # Morning Briefing
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 A daily industry scan that surfaces the top content opportunities in your niche, scored and ranked with urgency levels so you know exactly what to film today.
 
 ## Instructions

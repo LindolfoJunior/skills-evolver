@@ -5,6 +5,8 @@ description: "Explicitly save important knowledge to auto-memory with timestamp 
 
 # /si:remember — Save Knowledge Explicitly
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Writes an explicit entry to auto-memory when something is important enough that you don't want to rely on Claude noticing it automatically.
 
 ## Usage

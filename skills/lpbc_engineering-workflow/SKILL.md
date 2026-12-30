@@ -5,6 +5,8 @@ description: Plan, coordinate, implement, validate, and review software engineer
 
 # Engineering Workflow
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Coordinate engineering work while preserving repository rules and user-owned changes.
 
 ## Workflow

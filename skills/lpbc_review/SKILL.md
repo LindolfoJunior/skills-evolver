@@ -5,6 +5,8 @@ description: "Analyze auto-memory for promotion candidates, stale entries, conso
 
 # /si:review — Analyze Auto-Memory
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Performs a comprehensive audit of Claude Code's auto-memory and produces actionable recommendations.
 
 ## Usage

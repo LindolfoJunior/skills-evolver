@@ -5,6 +5,8 @@ description: "Turn a proven pattern or debugging solution into a standalone reus
 
 # /si:extract — Create Skills from Patterns
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Transforms a recurring pattern or debugging solution into a standalone, portable skill that can be installed in any project.
 
 ## Usage

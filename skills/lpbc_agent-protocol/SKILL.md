@@ -13,6 +13,8 @@ metadata:
 
 # Inter-Agent Protocol
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 How C-suite agents talk to each other. Rules that prevent chaos, loops, and circular reasoning.
 
 ## Keywords

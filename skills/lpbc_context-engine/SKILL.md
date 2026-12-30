@@ -13,6 +13,8 @@ metadata:
 
 # Company Context Engine
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 The memory layer for C-suite advisors. Every advisor skill loads this first. Context is what turns generic advice into specific insight.
 
 ## Keywords

@@ -5,6 +5,8 @@ description: "Graduate a proven pattern from auto-memory (MEMORY.md) to CLAUDE.m
 
 # /si:promote — Graduate Learnings to Rules
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 Moves a proven pattern from Claude's auto-memory into the project's rule system, where it becomes an enforced instruction rather than a background note.
 
 ## Usage

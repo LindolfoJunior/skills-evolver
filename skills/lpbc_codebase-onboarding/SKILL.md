@@ -5,6 +5,8 @@ description: "Analyze a codebase and generate onboarding documentation for engin
 
 # Codebase Onboarding
 
+> **Antes de executar qualquer tarefa com esta skill, leia `LEARNINGS.md` nesta mesma pasta e aplique as lições ativas.**
+
 **Tier:** POWERFUL  
 **Category:** Engineering  
 **Domain:** Documentation / Developer Experience
