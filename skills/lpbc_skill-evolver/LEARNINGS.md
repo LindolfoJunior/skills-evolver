@@ -1,5 +1,5 @@
 # Learnings — lpbc_skill-evolver
-Nível: Júnior (0 regras promovidas) · Lições ativas: 17 · Última evolução: 2026-12-29
+Nível: Júnior (0 regras promovidas) · Lições ativas: 19 · Última evolução: 2026-12-29
 
 > Este arquivo é mantido pelo protocolo skill-evolver (Fez → Errou → Corrigiu → Aprendeu → Evoluiu).
 > Lições com hits >= 3 são promovidas para a seção "Regras aprendidas (promovidas)" do SKILL.md.
@@ -79,6 +79,16 @@ canônico, porque caminho fixo que a própria skill cria é portável e
 fragmentá-lo quebra a busca entre skills irmãs: `.claude/product-marketing-
 context.md` é "the canonical path every marketing skill in this library
 reads", e eu o dividi por cliente em 30 skills antes de ler isso.
+### L-019 🔴 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre escrever script de análise ou de aplicação em Python, rodando pelo
+Document Lab, e não em PowerShell, porque o usuário corrigiu isso depois de uma
+sessão inteira de defeitos de sintaxe PS: `$l` e `$L` são a mesma variável,
+`"$s:"` vira qualificador de drive, `cd` não muda o diretório do .NET.
+### L-020 🟡 [hits: 1] [criada: 2026-12-29] [último hit: 2026-12-29]
+Sempre pontuar cada regra candidata de um padrão contra o acervo inteiro (quanto
+tira de falso positivo × quanto custa de acerto) antes de adotá-la, porque a
+regra que parece óbvia é a cara: rejeitar barra dentro de fence parecia limpar
+47 ruídos e custaria 73 comandos reais.
 ## Arquivo
 
 ### L-011 [arquivada em 2026-12-28]
